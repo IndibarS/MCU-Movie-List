@@ -2,7 +2,7 @@
 
 Updated December 8, 2026. The six MCU phase groups cover all **38 released theatrical MCU films** through *Spider-Man: Brand New Day*. Selected series, specials and films from other continuities are included where they give context. The graph contains spoilers.
 
-Solid arrows mark shared characters, events or story context. Dotted arrows mark variants, announced cast or upcoming connections; they do not establish what happens in an unreleased movie.
+Arrows point from the original appearance or event to the later narrative callback. A flashback or time-travel visit points back to a specifically identified event; it does not put both films on one calendar or in one continuity. Solid arrows are callbacks within a continuity; dotted arrows are callbacks across continuities. A sequel or shared actor alone is not a connection. If the same two titles can be reached by a longer path, the shorter wire is omitted. For movie-to-movie links, that longer path must also be available in the movies-only Atlas. Upcoming titles remain listed, but announced casting is not a callback.
 
 ```mermaid
 graph LR
@@ -115,151 +115,146 @@ graph LR
   Amazing_Spider_Man_2012["The Amazing Spider-Man (2012)"]
   Amazing_Spider_Man_2_2014["The Amazing Spider-Man 2 (2014)"]
 
-  %% All Connections
+  %% Early MCU and Avengers callbacks
+  Iron_Man_2008 -->|Tony's public identity reveal is replayed for Ivan Vanko| Iron_Man_2_2010
+  Iron_Man_2_2010 -->|Coulson's New Mexico hammer tease pays off| Thor_2011
+  Thor_2011 -->|Loki returns after falling from the Bifrost| Avengers_2012
+  Incredible_Hulk_2008 -->|Bruce's Harlem incident is recalled| Avengers_2012
+  Captain_America_The_First_Avenger_2011 -->|Steve wakes in the present and the Tesseract resurfaces| Avengers_2012
+  Avengers_2012 -->|Tony's trauma from the Battle of New York| Iron_Man_3_2013
+  Avengers_2012 -->|Loki answers for the attack on Earth| Thor_The_Dark_World_2013
+  Avengers_2012 -->|Fury cites the Battle of New York when explaining Project Insight| Captain_America_The_Winter_Soldier_2014
+  Thor_The_Dark_World_2013 -->|The Collector returns; the Aether and Power Stone are distinct| Guardians_of_the_Galaxy_2014
+  Thor_The_Dark_World_2013 -->|Loki's impersonation of Odin is exposed| Thor_Ragnarok_2017
+  Avengers_Age_of_Ultron_2015 -->|Hulk returns after leaving Earth in the Quinjet| Thor_Ragnarok_2017
+  Avengers_Age_of_Ultron_2015 -->|Sokovia's destruction is shown in the Accords briefing| Captain_America_Civil_War_2016
+  Doctor_Strange_2016 -->|Strange and Thor's Sanctum meeting from the credits| Thor_Ragnarok_2017
+  Iron_Man_3_2013 -->|Harley Keener attends Tony's funeral| Avengers_Endgame_2019
+  Captain_Marvel_2019 -->|Carol answers Fury's pager and joins the Avengers| Avengers_Endgame_2019
+  Captain_America_The_Winter_Soldier_2014 -->|HYDRA's scepter and the Maximoff twins return after the credits tease| Avengers_Age_of_Ultron_2015
+  Thor_Ragnarok_2017 -->|Thanos intercepts the Asgardian refugees after the credits encounter| Avengers_Infinity_War_2018
 
-  %% Guardians of the Galaxy Universe Connections
-  Guardians_of_the_Galaxy_2014 --> I_Am_Groot_2022
-  I_Am_Groot_2022 --> Guardians_of_the_Galaxy_Vol2_2017
-  Thor_Love_and_Thunder_2022 -->|The Guardians part ways with Thor| Guardians_Holiday_Special_2022
-  Guardians_Holiday_Special_2022 -->|Knowhere and Star-Lord's family| Guardians_of_the_Galaxy_Vol3_2023
-  Guardians_of_the_Galaxy_Vol2_2017 -->|Rocket and the original team| Guardians_of_the_Galaxy_Vol3_2023
+  %% Ant-Man, Wakanda, and other MCU branches
+  Captain_America_The_Winter_Soldier_2014 -->|Sam Wilson returns as Falcon and encounters Scott| Ant_Man_2015
+  Ant_Man_2015 -->|Falcon's encounter with Scott pays off when he recruits him| Captain_America_Civil_War_2016
+  Avengers_Infinity_War_2018 -->|The Snap strands Scott in the Quantum Realm| Ant_Man_and_the_Wasp_2018
+  Ant_Man_and_the_Wasp_2018 -->|Scott returns from being stranded in the Quantum Realm| Avengers_Endgame_2019
+  Avengers_Endgame_2019 -->|Scott recounts helping save the world| Ant_Man_and_the_Wasp_Quantumania_2023
+  Captain_America_Civil_War_2016 -->|T'Chaka's death and T'Challa's return to Wakanda| Black_Panther_2018
+  Black_Panther_2018 -->|Bucky's Wakandan refuge leads into Wakanda's defense| Avengers_Infinity_War_2018
+  Black_Panther_2018 -->|Killmonger returns in Shuri's ancestral-plane vision| Black_Panther_Wakanda_Forever_2022
+  Avengers_Endgame_2019 -->|Thor's departure with the Guardians is picked up in Korg's recap| Thor_Love_and_Thunder_2022
+  Avengers_Endgame_2019 -->|The 2014 Gamora lives on; Quill's Gamora does not| Guardians_of_the_Galaxy_Vol3_2023
+  Guardians_Holiday_Special_2022 -->|The Guardians' Knowhere home and Mantis's relationship with Quill carry over| Guardians_of_the_Galaxy_Vol3_2023
+  Eternals_2021 -->|Tiamut's remains become Celestial Island, the source of adamantium| Captain_America_Brave_New_World_2025
+  Incredible_Hulk_2008 -->|Samuel Sterns, Betty Ross, and Thaddeus Ross return| Captain_America_Brave_New_World_2025
+  Ant_Man_and_the_Wasp_2018 -->|Ava Starr returns as Ghost| Thunderbolts_2025
+  Black_Widow_2021 -->|Yelena, Red Guardian, Taskmaster, and Val return| Thunderbolts_2025
+  Falcon_and_Winter_Soldier_2021 -->|John Walker returns as U.S. Agent| Thunderbolts_2025
+  Falcon_and_Winter_Soldier_2021 -->|Sam's Captain America mantle, Joaquín Torres, and Isaiah Bradley return| Captain_America_Brave_New_World_2025
+  Guardians_of_the_Galaxy_2014 -->|Baby Groot and Nebula return| Guardians_of_the_Galaxy_Vol2_2017
+  Guardians_of_the_Galaxy_Vol2_2017 -->|Gamora and Nebula's history with Thanos comes to a head| Avengers_Infinity_War_2018
 
-  %% Venom Universe Connections
-  Venom_2018 --> Venom_Let_There_Be_Carnage_2021
-  Spider_Man_No_Way_Home_2021 --> Venom_The_Last_Dance_2024
-  Venom_Let_There_Be_Carnage_2021 --> Spider_Man_No_Way_Home_2021
+  %% Spider-Man, adjacent heroes, and Sony crossovers
+  Captain_America_Civil_War_2016 -->|Peter's video diary revisits the airport battle| Spider_Man_Homecoming_2017
+  Spider_Man_Homecoming_2017 -->|Tony deploys the Iron Spider armor Peter previously declined| Avengers_Infinity_War_2018
+  Avengers_Endgame_2019 -->|The students memorialize Tony and the Avengers, and explain the Blip| Spider_Man_Far_From_Home_2019
+  Spider_Man_Far_From_Home_2019 -->|The news rebroadcasts Mysterio exposing Peter| Spider_Man_No_Way_Home_2021
+  Spider_Man_No_Way_Home_2021 -->|Peter confronts the lasting effects of Strange's memory spell| Spider_Man_Brand_New_Day_2026
+  Spider_Man_Homecoming_2017 -. Adrian Toomes returns in the credits; the transfer is unexplained .-> Morbius_2022
+  Spider_Man_No_Way_Home_2021 -->|Strange and Wong refer to the Spider-Man incident| Doctor_Strange_Multiverse_of_Madness_2022
+  Daredevil_2015 -->|Matt Murdock returns as Peter's lawyer| Spider_Man_No_Way_Home_2021
+  Daredevil_2015 -->|Frank Castle gets his own story after appearing in Daredevil season 2| Punisher_2017
+  Punisher_2017 -->|Frank Castle returns and confronts the use of his symbol| Daredevil_Born_Again_2025
+  Daredevil_Born_Again_2025 -->|Frank's solo special follows his return| Punisher_One_Last_Kill_2026
+  Punisher_One_Last_Kill_2026 -->|Frank Castle returns as the Punisher| Spider_Man_Brand_New_Day_2026
+  She_Hulk_2022 -->|Bruce Banner returns| Spider_Man_Brand_New_Day_2026
+  Thunderbolts_2025 -->|Yelena Belova returns as Black Widow| Spider_Man_Brand_New_Day_2026
+  Spider_Man_2002 -->|Norman appears to Harry, who discovers the Goblin equipment| Spider_Man_2_2004
+  Spider_Man_2_2004 -->|Harry takes up his father's Goblin legacy| Spider_Man_3_2007
+  Spider_Man_3_2007 -. Tobey's Peter and Flint Marko return .-> Spider_Man_No_Way_Home_2021
+  Amazing_Spider_Man_2012 -->|Peter is haunted by his promise to Captain Stacy| Amazing_Spider_Man_2_2014
+  Amazing_Spider_Man_2_2014 -. Andrew's Peter recalls Gwen's death, and Electro returns .-> Spider_Man_No_Way_Home_2021
+  Venom_2018 -->|The Cletus Kasady credits appearance pays off| Venom_Let_There_Be_Carnage_2021
+  Venom_Let_There_Be_Carnage_2021 -. Eddie's universe jump continues in the credits .-> Spider_Man_No_Way_Home_2021
+  Spider_Man_No_Way_Home_2021 -. Eddie's credits-scene return from the MCU is revisited .-> Venom_The_Last_Dance_2024
 
-  %% Spider-Verse Connections
-  Spider_Man_2002 -- Peter 2's appearance --> Spider_Man_2_2004
-  Spider_Man_2_2004 -- Peter 2's appearance --> Spider_Man_3_2007
-  Spider_Man_3_2007 -- Peter 2's appearance --> Spider_Man_No_Way_Home_2021
-  Amazing_Spider_Man_2012 -- Peter 3's appearance --> Amazing_Spider_Man_2_2014
-  Amazing_Spider_Man_2_2014 -- Peter 3's appearance --> Spider_Man_No_Way_Home_2021
+  %% Post-Blip, supernatural, and TV callbacks
+  Avengers_Endgame_2019 -->|Clint's Ronin past and Natasha's sacrifice return| Hawkeye_2021
+  Black_Widow_2021 -->|Yelena follows Val's lead about Clint| Hawkeye_2021
+  Avengers_Endgame_2019 -->|Vision's loss frames Wanda's creation of Westview| WandaVision_2021
+  Avengers_Endgame_2019 -->|Sam grapples with the shield Steve passed to him| Falcon_and_Winter_Soldier_2021
+  Avengers_Endgame_2019 -. The alternate 2012 Loki's escape with the Tesseract is revisited .-> Loki_2021
+  Loki_2021 -. He Who Remains and Kang are variants, not the same individual .-> Ant_Man_and_the_Wasp_Quantumania_2023
+  Loki_2021 -. The TVA and the Void return .-> Deadpool_3_2024
+  WandaVision_2021 -->|Wanda's children and the Darkhold return| Doctor_Strange_Multiverse_of_Madness_2022
+  WandaVision_2021 -->|Monica returns with powers acquired at Westview| The_Marvels_2023
+  Captain_Marvel_2019 -->|Carol's Kree past and her bond with Monica return| The_Marvels_2023
+  Captain_Marvel_2019 -->|Talos, Fury, and the search for a home for the Skrulls return| Secret_Invasion_2023
+  Ms_Marvel_2022 -->|Kamala's bangle and her switch with Carol return| The_Marvels_2023
+  Hawkeye_2021 -->|Kate Bishop returns when Kamala approaches her| The_Marvels_2023
+  Incredible_Hulk_2008 -->|Emil Blonsky returns as Abomination in Wong's fight| Shang_Chi_2021
+  Shang_Chi_2021 -->|Wong and Blonsky's fight is explained at the parole hearing| She_Hulk_2022
+  Shang_Chi_2021 -. Alternate Wenwu and the Ten Rings in Hela's branch .-> What_If_Season_2_2023
+  Thor_Ragnarok_2017 -. An alternate version of Hela's exile .-> What_If_Season_2_2023
+  Hawkeye_2021 -->|Maya's history with Ronin and Fisk is revisited| Echo_2024
+  Echo_2024 -->|Fisk's bid for political power follows his credits-scene interest in the mayoral race| Daredevil_Born_Again_2025
+  Avengers_Age_of_Ultron_2015 -. An alternate Ultron succeeds in taking Vision's body .-> What_If_2021
 
-  %% Phase 1 dependencies
-  Iron_Man_2008 -- Tony Stark's appearance --> Iron_Man_2_2010
-  Incredible_Hulk_2008 -- Bruce Banner's story context --> Avengers_2012
-  Iron_Man_2_2010 -- Mjolnir's appearance --> Thor_2011
-  Thor_2011 -- Thor's appearance --> Avengers_2012
-  Captain_America_The_First_Avenger_2011 -- Steve Roger's appearance --> Avengers_2012
-
-  %% Phase 2 dependencies
-  Avengers_2012 -- Tony Stark's appearance --> Iron_Man_3_2013
-  Avengers_2012 -- Thor's appearance --> Thor_The_Dark_World_2013
-  Avengers_2012 -- Steve Roger's appearance --> Captain_America_The_Winter_Soldier_2014
-  Avengers_2012 -- Thanos' appearance --> Guardians_of_the_Galaxy_2014
-  Iron_Man_3_2013 -- Tony Stark's appearance --> Avengers_Age_of_Ultron_2015
-  Thor_The_Dark_World_2013 -- Thor's appearance --> Avengers_Age_of_Ultron_2015
-  Captain_America_The_Winter_Soldier_2014 -- Steve Roger's appearance --> Avengers_Age_of_Ultron_2015
-  Avengers_Age_of_Ultron_2015 -- Sam Wilson and Avengers Tower's appearance --> Ant_Man_2015
-  Avengers_Age_of_Ultron_2015 -- Thor's appearance --> Thor_Ragnarok_2017
-
-  %% Phase 3 dependencies
-  Ant_Man_2015 -- Scott Lang's appearance --> Captain_America_Civil_War_2016
-  Captain_America_Civil_War_2016 -- Peter 1's appearance --> Spider_Man_Homecoming_2017
-  Captain_America_Civil_War_2016 -- T'Challa's appearance --> Black_Panther_2018
-  Captain_America_Civil_War_2016 -- Scott Lang's appearance --> Ant_Man_and_the_Wasp_2018
-  Doctor_Strange_2016 -- Dr. Steven Strange's appearance --> Avengers_Infinity_War_2018
-  Spider_Man_Homecoming_2017 -- Peter 1's appearance --> Avengers_Infinity_War_2018
-  Guardians_of_the_Galaxy_Vol2_2017 -- Peter Quill and others' appearance --> Avengers_Infinity_War_2018
-  Thor_Ragnarok_2017 -- Thor's appearance --> Avengers_Infinity_War_2018
-  Black_Panther_2018 -- T'Challa's appearance --> Avengers_Infinity_War_2018
-  Avengers_Infinity_War_2018 -- Avenger's appearance --> Avengers_Endgame_2019
-  Ant_Man_and_the_Wasp_2018 -- Scott Lang's appearance --> Avengers_Endgame_2019
-  Captain_Marvel_2019 -- Carol Danvers' appearance --> Avengers_Endgame_2019
-  Avengers_Endgame_2019 -- Peter 1's appearance --> Spider_Man_Far_From_Home_2019
-
-  %% Phase 4 dependencies (selected)
-  Avengers_Endgame_2019 -- Wanda Maximoff's appearance --> WandaVision_2021
-  Avengers_Endgame_2019 -- Sam Wilson and Bucky Barnes' appearance --> Falcon_and_Winter_Soldier_2021
-  Captain_America_Civil_War_2016 -->|Natasha goes on the run| Black_Widow_2021
-  Avengers_Endgame_2019 -- Loki escapes with the Tesseract during the time heist creating new time branch--> Loki_2021
-  Avengers_Endgame_2019 -->|Bruce Banner returns in the mid-credits scene| Shang_Chi_2021
-  Avengers_Endgame_2019 -- Thanos' snap and blip reference --> Eternals_2021
-  Avengers_Endgame_2019 -- Clint Barton's appearance --> Hawkeye_2021
-  Avengers_Endgame_2019 -- Blip reference in Kamala's world --> Ms_Marvel_2022
-  Avengers_Endgame_2019 -- Thor's appearance --> Thor_Love_and_Thunder_2022
-  Avengers_Endgame_2019 -- Okoye, Shuri, M'Baku appearance --> Black_Panther_Wakanda_Forever_2022
-  Spider_Man_Far_From_Home_2019 -- Peter 1's appearance --> Spider_Man_No_Way_Home_2021
-  Spider_Man_No_Way_Home_2021 -->|Matt Murdock| She_Hulk_2022
-  Shang_Chi_2021 -- Emil Blonsky's appearance --> She_Hulk_2022
-  Shang_Chi_2021 --> What_If_Season_2_2023
-  Eternals_2021 --> What_If_Season_2_2023
-  Spider_Man_No_Way_Home_2021 --> Doctor_Strange_Multiverse_of_Madness_2022
-  Thor_Love_and_Thunder_2022 --> What_If_Season_2_2023
-
-  %% MCU Web Series Connections
-  WandaVision_2021 --> Doctor_Strange_Multiverse_of_Madness_2022
-  WandaVision_2021 --> Secret_Invasion_2023
-  WandaVision_2021 --> The_Marvels_2023
-  Falcon_and_Winter_Soldier_2021 --> Captain_America_Brave_New_World_2025
-  Falcon_and_Winter_Soldier_2021 --> Thunderbolts_2025
-  Black_Widow_2021 --> Hawkeye_2021
-  Black_Widow_2021 --> What_If_Season_2_2023
-  Loki_2021 --> Loki_Season_2_2023
-  Loki_2021 --> What_If_2021
-  What_If_2021 --> What_If_Season_2_2023
-  Hawkeye_2021 --> Echo_2024
-  Hawkeye_2021 --> Thunderbolts_2025
-  Ms_Marvel_2022 --> The_Marvels_2023
-  Secret_Invasion_2023 --> The_Marvels_2023
-
-  %% Phase 5 film connections
-  Ant_Man_and_the_Wasp_2018 -->|Scott Lang, Hope and Janet van Dyne| Ant_Man_and_the_Wasp_Quantumania_2023
-  Loki_2021 -. Kang variant, not the same individual .-> Ant_Man_and_the_Wasp_Quantumania_2023
-  Avengers_Endgame_2019 -->|Gamora from the 2014 timeline| Guardians_of_the_Galaxy_Vol3_2023
-  Captain_Marvel_2019 -->|Carol Danvers and Monica Rambeau| The_Marvels_2023
-  Incredible_Hulk_2008 -->|Thaddeus Ross, Betty Ross and Samuel Sterns| Captain_America_Brave_New_World_2025
-  Black_Widow_2021 -->|Yelena, Red Guardian and Taskmaster| Thunderbolts_2025
-  Ant_Man_and_the_Wasp_2018 -->|Ava Starr / Ghost| Thunderbolts_2025
-
-  %% Spider-Man: Brand New Day connections
-  Spider_Man_No_Way_Home_2021 -->|Strange's memory spell; Peter, MJ and Ned| Spider_Man_Brand_New_Day_2026
-  Spider_Man_Homecoming_2017 -->|Mac Gargan returns as Scorpion| Spider_Man_Brand_New_Day_2026
-  Avengers_2012 -->|Bruce Banner / Hulk| Spider_Man_Brand_New_Day_2026
-  She_Hulk_2022 -->|Bruce Banner / Hulk| Spider_Man_Brand_New_Day_2026
-  Daredevil_2015 -->|Frank Castle debuts in season 2| Punisher_2017
-  Punisher_2017 -->|Frank Castle returns| Daredevil_Born_Again_2025
-  Daredevil_Born_Again_2025 -->|Frank Castle| Punisher_One_Last_Kill_2026
-  Punisher_One_Last_Kill_2026 -->|Frank Castle / Punisher| Spider_Man_Brand_New_Day_2026
-  Thunderbolts_2025 -->|Yelena Belova / Black Widow| Spider_Man_Brand_New_Day_2026
-  XMen_2000 -. Fox Jean Grey, not the same incarnation .-> Spider_Man_Brand_New_Day_2026
-
-  %% Announced cast and sequels, not confirmed plot events
-  Falcon_and_Winter_Soldier_2021 -. Sam Wilson and Bucky Barnes .-> Avengers_Doomsday_2026
-  Black_Panther_Wakanda_Forever_2022 -. Shuri, M'Baku and Namor .-> Avengers_Doomsday_2026
-  Shang_Chi_2021 -. Shang-Chi .-> Avengers_Doomsday_2026
-  Loki_Season_2_2023 -. Loki .-> Avengers_Doomsday_2026
-  Ant_Man_and_the_Wasp_Quantumania_2023 -. Scott Lang and Cassie Lang .-> Avengers_Doomsday_2026
-  Thunderbolts_2025 -. New Avengers cast .-> Avengers_Doomsday_2026
-  Fantastic_Four_MCU_2025 -. Reed, Sue, Johnny and Ben .-> Avengers_Doomsday_2026
-  XMen_2000 -. Returning Fox X-Men cast .-> Avengers_Doomsday_2026
-  Avengers_Doomsday_2026 -. Announced sequel .-> Avengers_Secret_Wars_2027
-
-  %% Additional crossovers (key merges)
-
-  %% X-Men Universe Connections
-  XMen_2000 --> X2_2003
-  X2_2003 --> XMen_The_Last_Stand_2006
-  XMen_The_Last_Stand_2006 --> The_Wolverine_2013
-  XMen_Origins_Wolverine_2009 --> The_Wolverine_2013
-  The_Wolverine_2013 --> XMen_Days_of_Future_Past_2014
-
-  XMen_First_Class_2011 --> XMen_Days_of_Future_Past_2014
-  XMen_Days_of_Future_Past_2014 --> XMen_Apocalypse_2016
-  XMen_Days_of_Future_Past_2014 --> Deadpool_2016
-  XMen_Days_of_Future_Past_2014 --> Logan_2017
-  XMen_Apocalypse_2016 --> XMen_Dark_Phoenix_2019
-
-  %% Deadpool Universe Connections
-  Deadpool_2016 --> Deadpool_2_2018
-  Deadpool_2_2018 --> Deadpool_3_2024
-  Logan_2017 --> Deadpool_3_2024
-  Loki_Season_2_2023 --> Deadpool_3_2024
-
-  %% Fantastic Four Connections
-  Fantastic_Four_2005 --> Fantastic_Four_Rise_2007
+  %% Fox branches and multiverse callbacks
+  XMen_The_Last_Stand_2006 -->|Logan is haunted by Jean Grey's death| The_Wolverine_2013
+  The_Wolverine_2013 -->|Xavier and Magneto's airport warning sets up the Sentinel crisis| XMen_Days_of_Future_Past_2014
+  XMen_First_Class_2011 -->|The earlier Xavier-Magneto split is revisited in the 1973 branch| XMen_Days_of_Future_Past_2014
+  XMen_Origins_Wolverine_2009 -. The revised timeline reimagines Wolverine's Weapon X escape .-> XMen_Apocalypse_2016
+  XMen_Days_of_Future_Past_2014 -->|Quicksilver returns, and his family connection to Magneto pays off| XMen_Apocalypse_2016
+  XMen_Apocalypse_2016 -. The younger X-Men cast appears in the mansion gag .-> Deadpool_2_2018
+  Logan_2017 -. The TVA storyline revisits Logan's 2029 death; Laura returns and Wade recruits a different Wolverine .-> Deadpool_3_2024
+  Deadpool_2016 -->|Dopinder, Blind Al and the original supporting cast return| Deadpool_2_2018
+  Deadpool_2_2018 -->|Peter and Wade's circle return; Wade is still dealing with Vanessa| Deadpool_3_2024
+  XMen_The_Last_Stand_2006 -. Kelsey Grammer returns as Beast in an alternate universe .-> The_Marvels_2023
+  XMen_2000 -->|Magneto's plastic prison and Stryker's interest in Wolverine's past| X2_2003
+  X2_2003 -->|Jean returns after her sacrifice at Alkali Lake| XMen_The_Last_Stand_2006
+  Fantastic_Four_2005 -->|Victor's apparent defeat is reversed when he returns as Doom| Fantastic_Four_Rise_2007
+  Fantastic_Four_Rise_2007 -. Chris Evans's Johnny Storm from the Fox films returns .-> Deadpool_3_2024
 ```
+
+## Why some direct links are omitted
+
+- **MCU Spider-Man:** *Homecoming* → *Infinity War* → *Ant-Man and the Wasp* (its credits scene revisits the Snap) → *Endgame* → *Far From Home* → *No Way Home* → *Brand New Day*. Mac Gargan's return as Scorpion is a real callback to *Homecoming*; it does not need a separate wire. The Raimi, Webb, and Venom crossovers join only where the films actually show them.
+- **Fox X-Men:** *Days of Future Past* revisits the original and younger casts and changes their history. It is not a confirmed direct lead-in to *Logan* or *Deadpool*. *Deadpool & Wolverine* explicitly revisits *Logan*; the Wolverine Wade recruits is a different version.
+- **Guardians:** *Vol. 3* follows the team’s move to Knowhere, covered in the *Holiday Special*, and revisits the 2014 Gamora brought forward in *Endgame*. The original Gamora did not return.
+- **No assumed universe merges:** the 2015 *Fantastic Four* is a separate reboot; the *First Steps* team is not the Fox team. Announcements and casting do not connect unreleased films.
+
+<details><summary>Other callbacks whose shorter lines are omitted</summary>
+
+- **Iron Man 2 → The Avengers:** Fury's Avengers Initiative and Natasha's recruitment.
+- **Captain America: The First Avenger → Captain America: The Winter Soldier:** Bucky survived his fall and returns as the Winter Soldier.
+- **The Avengers → Guardians of the Galaxy:** Thanos returns after his Avengers credits tease.
+- **The Avengers → Captain America: Civil War:** The New York attack is shown in the Accords briefing.
+- **Captain America: The Winter Soldier → Captain America: Civil War:** Bucky is hunted as the Winter Soldier, and his HYDRA conditioning resurfaces.
+- **The Avengers → Avengers: Endgame:** The Time Heist revisits the Battle of New York.
+- **Thor: The Dark World → Avengers: Endgame:** The Time Heist revisits Jane and the Aether on Asgard.
+- **Guardians of the Galaxy → Avengers: Endgame:** The Time Heist revisits Quill on Morag.
+- **Avengers: Infinity War → Avengers: Endgame:** The Snap is shown from Clint's point of view.
+- **The Avengers → Avengers: Age of Ultron:** Loki's scepter reappears in HYDRA's hands.
+- **Doctor Strange → Avengers: Infinity War:** The Time Stone that Strange used against Dormammu returns.
+- **Captain America: Civil War → Ant-Man and the Wasp:** Scott is under house arrest for his role in the airport fight.
+- **Ant-Man and the Wasp → Ant-Man and the Wasp: Quantumania:** Janet's missing years in the Quantum Realm are revealed.
+- **Thor: The Dark World → Thor: Love and Thunder:** Korg recounts Thor and Jane's history.
+- **Guardians of the Galaxy Vol. 2 → Guardians of the Galaxy Vol. 3:** The Ravagers return, now with the alternate Gamora.
+- **Spider-Man → Spider-Man: No Way Home:** Willem Dafoe's Green Goblin returns.
+- **Spider-Man 2 → Spider-Man: No Way Home:** Alfred Molina's Doctor Octopus returns.
+- **The Amazing Spider-Man → Spider-Man: No Way Home:** Curt Connors returns as the Lizard.
+- **The Avengers → Hawkeye:** Kate's opening flashback revisits the Battle of New York.
+- **Doctor Strange → Doctor Strange in the Multiverse of Madness:** Christine Palmer returns, including an alternate incarnation.
+- **The Incredible Hulk → She-Hulk: Attorney at Law:** Blonsky's earlier fight with Hulk comes up in his parole case.
+- **Daredevil → Daredevil: Born Again:** Matt, Fisk, Foggy, and Karen return from the original series.
+- **Captain America: The First Avenger → What If...?:** Peggy takes the super-soldier serum in the Captain Carter branch.
+- **X-Men: The Last Stand → X-Men: Days of Future Past:** The original cast returns; the rewritten future changes Jean's fate.
+- **X-Men Origins: Wolverine → Deadpool 2:** The credits deliberately revisit and parody the earlier Wade Wilson.
+- **Fantastic Four → Deadpool & Wolverine:** Chris Evans returns as Johnny Storm in the Void.
+
+</details>
 
 ## Upcoming MCU films
 
@@ -271,8 +266,11 @@ graph LR
 | [Ghost Rider](https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/) | 2028, exact date not listed in Disney’s announcement |
 | [Black Panther 3](https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/) | December 15, 2028 (U.S.) |
 
-## Sources for the recent additions
+## Continuity and release sources
 
 - [Disney’s MCU release and phase guide](https://www.disneyplus.com/explore/articles/marvel-movies-in-order) and [Sony’s July 31, 2026 release confirmation](https://www.sony.com/en/SonyInfo/blog/2026/08/04/) for *Brand New Day*.
 - [Sony’s Brand New Day film guide](https://www.sonypictures.com/movies/spidermanbrandnewday), [cast credits](https://www.rottentomatoes.com/m/spider_man_brand_new_day/cast-and-crew) and [Florence Pugh on returning as Yelena](https://au.variety.com/2026/film/news/florence-pugh-credits-tom-holland-spider-man-brand-new-day-40859/).
 - [Disney’s announced Doomsday cast](https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/) and [updated Comic-Con cast and release announcement](https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/). The older cast announcement lists superseded release dates.
+- [Sony: Homecoming](https://www.sonypictures.com/movies/spidermanhomecoming), [Far From Home](https://www.sonypictures.com/movies/spidermanfarfromhome), and [No Way Home](https://www.sonypictures.com/movies/spidermannowayhome), including the returning multiverse villains.
+- [Disney+: Countdown to Doomsday guide](https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday), [Fox's Days of Future Past synopsis](https://www.disneyplus.com/browse/entity-5b3d1005-eb3b-41bb-8ac6-a025263d8106), and [Disney on the Guardians Holiday Special and Vol. 3](https://thewaltdisneycompany.com/news/how-james-gunn-and-marvel-studios-crafted-the-perfect-finale-for-guardians-of-the-galaxy-vol-3/).
+- [Disney: The Marvels press kit](https://press.disney.co.uk/press-kit/the-marvels), [Marvel: Loki and the TVA](https://www.marvel.com/tv-shows/loki/1/episode-2/), and [Sony: The Last Dance](https://www.sonypictures.com/movies/venomthelastdance).
