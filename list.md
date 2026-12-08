@@ -1,3 +1,9 @@
+# MCU movie connections
+
+Updated December 8, 2026. The six MCU phase groups cover all **38 released theatrical MCU films** through *Spider-Man: Brand New Day*. Selected series, specials and films from other continuities are included where they give context. The graph contains spoilers.
+
+Solid arrows mark shared characters, events or story context. Dotted arrows mark variants, announced cast or upcoming connections; they do not establish what happens in an unreleased movie.
+
 ```mermaid
 graph LR
   %% MCU Phase 1
@@ -31,15 +37,25 @@ graph LR
 
   %% MCU Phase 4
   Black_Widow_2021["Black Widow (2021)"]
-  Shang_Chi_2021["Shang-Chi (2021)"]
+  Shang_Chi_2021["Shang-Chi and the Legend of the Ten Rings (2021)"]
   Eternals_2021["Eternals (2021)"]
   Spider_Man_No_Way_Home_2021["Spider-Man: No Way Home (2021)"]
   Doctor_Strange_Multiverse_of_Madness_2022["Doctor Strange in the Multiverse of Madness (2022)"]
   Thor_Love_and_Thunder_2022["Thor: Love and Thunder (2022)"]
   Black_Panther_Wakanda_Forever_2022["Black Panther: Wakanda Forever (2022)"]
+  %% MCU Phase 5
+  Ant_Man_and_the_Wasp_Quantumania_2023["Ant-Man and the Wasp: Quantumania (2023)"]
+  Guardians_of_the_Galaxy_Vol3_2023["Guardians of the Galaxy Vol. 3 (2023)"]
   The_Marvels_2023["The Marvels (2023)"]
+  Deadpool_3_2024["Deadpool & Wolverine (2024)"]
   Captain_America_Brave_New_World_2025["Captain America: Brave New World (2025)"]
-  Thunderbolts_2025["Thunderbolts (2025)"]
+  Thunderbolts_2025["Thunderbolts* (2025)"]
+
+  %% MCU Phase 6
+  Fantastic_Four_MCU_2025["The Fantastic Four: First Steps (2025)"]
+  Spider_Man_Brand_New_Day_2026["Spider-Man: Brand New Day (2026)"]
+  Avengers_Doomsday_2026["Avengers: Doomsday (2026, upcoming)"]
+  Avengers_Secret_Wars_2027["Avengers: Secret Wars (2027, upcoming)"]
 
   %% X-Men Universe (Fox)
   XMen_Origins_Wolverine_2009["X-Men Origins: Wolverine (2009)"]
@@ -53,17 +69,15 @@ graph LR
   XMen_Dark_Phoenix_2019["X-Men: Dark Phoenix (2019)"]
   Logan_2017["Logan (2017)"]
 
-  %% Deadpool Universe (Fox/X-Men)
+  %% Deadpool (Fox)
   Deadpool_2016["Deadpool (2016)"]
   Deadpool_2_2018["Deadpool 2 (2018)"]
-  Deadpool_3_2024["Deadpool & Wolverine (2024)"]
 
-  %% Fantastic Four (Fox & MCU)
+  %% Fantastic Four (Fox)
   Fantastic_Four_2005["Fantastic Four (2005)"]
   Fantastic_Four_Rise_2007["Fantastic Four: Rise of the Silver Surfer (2007)"]
   Fantastic_Four_2015["Fantastic Four (2015)"]
-  Fantastic_Four_MCU_2025["Fantastic Four (2025)"]
-  %% MCU Web Series
+  %% MCU series and specials (selected)
   WandaVision_2021["WandaVision (2021)"]
   Falcon_and_Winter_Soldier_2021["The Falcon and the Winter Soldier (2021)"]
   Loki_2021["Loki (2021)"]
@@ -78,12 +92,11 @@ graph LR
   Secret_Invasion_2023["Secret Invasion (2023)"]
   I_Am_Groot_2022["I Am Groot (2022)"]
   Echo_2024["Echo (2024)"]
-  The_Marvels_2023["The Marvels (2023)"]
-
-  %% Guardians of the Galaxy Universe
-  Guardians_of_the_Galaxy_2014["Guardians of the Galaxy (2014)"]
-  Guardians_of_the_Galaxy_Vol2_2017["Guardians of the Galaxy Vol. 2 (2017)"]
-  Guardians_of_the_Galaxy_Vol3_2023["Guardians of the Galaxy Vol. 3 (2023)"]
+  Daredevil_2015["Daredevil (2015–2018)"]
+  Punisher_2017["The Punisher (2017–2019)"]
+  Daredevil_Born_Again_2025["Daredevil: Born Again (2025–)"]
+  Punisher_One_Last_Kill_2026["The Punisher: One Last Kill (2026)"]
+  Guardians_Holiday_Special_2022["The Guardians of the Galaxy Holiday Special (2022)"]
 
   %% Tom Hardy's Venom Universe (Sony's Spider-Man Universe)
   Venom_2018["Venom (2018)"]
@@ -106,9 +119,10 @@ graph LR
 
   %% Guardians of the Galaxy Universe Connections
   Guardians_of_the_Galaxy_2014 --> I_Am_Groot_2022
-  Guardians_of_the_Galaxy_2014 --> Avengers_Age_of_Ultron_2015
   I_Am_Groot_2022 --> Guardians_of_the_Galaxy_Vol2_2017
-  Thor_Love_and_Thunder_2022 --> Guardians_of_the_Galaxy_Vol3_2023
+  Thor_Love_and_Thunder_2022 -->|The Guardians part ways with Thor| Guardians_Holiday_Special_2022
+  Guardians_Holiday_Special_2022 -->|Knowhere and Star-Lord's family| Guardians_of_the_Galaxy_Vol3_2023
+  Guardians_of_the_Galaxy_Vol2_2017 -->|Rocket and the original team| Guardians_of_the_Galaxy_Vol3_2023
 
   %% Venom Universe Connections
   Venom_2018 --> Venom_Let_There_Be_Carnage_2021
@@ -158,16 +172,16 @@ graph LR
   %% Phase 4 dependencies (selected)
   Avengers_Endgame_2019 -- Wanda Maximoff's appearance --> WandaVision_2021
   Avengers_Endgame_2019 -- Sam Wilson and Bucky Barnes' appearance --> Falcon_and_Winter_Soldier_2021
-  Avengers_Endgame_2019 -- Natasha Romanoff's --> Black_Widow_2021
+  Captain_America_Civil_War_2016 -->|Natasha goes on the run| Black_Widow_2021
   Avengers_Endgame_2019 -- Loki escapes with the Tesseract during the time heist creating new time branch--> Loki_2021
-  Avengers_Endgame_2019 -- Wong and Bruce's appearance --> Shang_Chi_2021
+  Avengers_Endgame_2019 -->|Bruce Banner returns in the mid-credits scene| Shang_Chi_2021
   Avengers_Endgame_2019 -- Thanos' snap and blip reference --> Eternals_2021
   Avengers_Endgame_2019 -- Clint Barton's appearance --> Hawkeye_2021
   Avengers_Endgame_2019 -- Blip reference in Kamala's world --> Ms_Marvel_2022
   Avengers_Endgame_2019 -- Thor's appearance --> Thor_Love_and_Thunder_2022
   Avengers_Endgame_2019 -- Okoye, Shuri, M'Baku appearance --> Black_Panther_Wakanda_Forever_2022
   Spider_Man_Far_From_Home_2019 -- Peter 1's appearance --> Spider_Man_No_Way_Home_2021
-  Spider_Man_Far_From_Home_2019 -- Matt Murdock's appearance --> She_Hulk_2022
+  Spider_Man_No_Way_Home_2021 -->|Matt Murdock| She_Hulk_2022
   Shang_Chi_2021 -- Emil Blonsky's appearance --> She_Hulk_2022
   Shang_Chi_2021 --> What_If_Season_2_2023
   Eternals_2021 --> What_If_Season_2_2023
@@ -184,12 +198,43 @@ graph LR
   Black_Widow_2021 --> What_If_Season_2_2023
   Loki_2021 --> Loki_Season_2_2023
   Loki_2021 --> What_If_2021
-  Loki_2021 --> Spider_Man_No_Way_Home_2021
   What_If_2021 --> What_If_Season_2_2023
   Hawkeye_2021 --> Echo_2024
   Hawkeye_2021 --> Thunderbolts_2025
   Ms_Marvel_2022 --> The_Marvels_2023
   Secret_Invasion_2023 --> The_Marvels_2023
+
+  %% Phase 5 film connections
+  Ant_Man_and_the_Wasp_2018 -->|Scott Lang, Hope and Janet van Dyne| Ant_Man_and_the_Wasp_Quantumania_2023
+  Loki_2021 -. Kang variant, not the same individual .-> Ant_Man_and_the_Wasp_Quantumania_2023
+  Avengers_Endgame_2019 -->|Gamora from the 2014 timeline| Guardians_of_the_Galaxy_Vol3_2023
+  Captain_Marvel_2019 -->|Carol Danvers and Monica Rambeau| The_Marvels_2023
+  Incredible_Hulk_2008 -->|Thaddeus Ross, Betty Ross and Samuel Sterns| Captain_America_Brave_New_World_2025
+  Black_Widow_2021 -->|Yelena, Red Guardian and Taskmaster| Thunderbolts_2025
+  Ant_Man_and_the_Wasp_2018 -->|Ava Starr / Ghost| Thunderbolts_2025
+
+  %% Spider-Man: Brand New Day connections
+  Spider_Man_No_Way_Home_2021 -->|Strange's memory spell; Peter, MJ and Ned| Spider_Man_Brand_New_Day_2026
+  Spider_Man_Homecoming_2017 -->|Mac Gargan returns as Scorpion| Spider_Man_Brand_New_Day_2026
+  Avengers_2012 -->|Bruce Banner / Hulk| Spider_Man_Brand_New_Day_2026
+  She_Hulk_2022 -->|Bruce Banner / Hulk| Spider_Man_Brand_New_Day_2026
+  Daredevil_2015 -->|Frank Castle debuts in season 2| Punisher_2017
+  Punisher_2017 -->|Frank Castle returns| Daredevil_Born_Again_2025
+  Daredevil_Born_Again_2025 -->|Frank Castle| Punisher_One_Last_Kill_2026
+  Punisher_One_Last_Kill_2026 -->|Frank Castle / Punisher| Spider_Man_Brand_New_Day_2026
+  Thunderbolts_2025 -->|Yelena Belova / Black Widow| Spider_Man_Brand_New_Day_2026
+  XMen_2000 -. Fox Jean Grey, not the same incarnation .-> Spider_Man_Brand_New_Day_2026
+
+  %% Announced cast and sequels, not confirmed plot events
+  Falcon_and_Winter_Soldier_2021 -. Sam Wilson and Bucky Barnes .-> Avengers_Doomsday_2026
+  Black_Panther_Wakanda_Forever_2022 -. Shuri, M'Baku and Namor .-> Avengers_Doomsday_2026
+  Shang_Chi_2021 -. Shang-Chi .-> Avengers_Doomsday_2026
+  Loki_Season_2_2023 -. Loki .-> Avengers_Doomsday_2026
+  Ant_Man_and_the_Wasp_Quantumania_2023 -. Scott Lang and Cassie Lang .-> Avengers_Doomsday_2026
+  Thunderbolts_2025 -. New Avengers cast .-> Avengers_Doomsday_2026
+  Fantastic_Four_MCU_2025 -. Reed, Sue, Johnny and Ben .-> Avengers_Doomsday_2026
+  XMen_2000 -. Returning Fox X-Men cast .-> Avengers_Doomsday_2026
+  Avengers_Doomsday_2026 -. Announced sequel .-> Avengers_Secret_Wars_2027
 
   %% Additional crossovers (key merges)
 
@@ -215,3 +260,19 @@ graph LR
   %% Fantastic Four Connections
   Fantastic_Four_2005 --> Fantastic_Four_Rise_2007
 ```
+
+## Upcoming MCU films
+
+| Film | Announced theatrical release |
+| --- | --- |
+| [Avengers: Doomsday](https://movies.disney.com/avengers-doomsday) | December 18, 2026 (U.S.) |
+| [Avengers: Secret Wars](https://www.disneyplus.com/explore/articles/marvel-movies-in-order) | December 2027 |
+| [X-Men](https://thewaltdisneycompany.com/news/d23-2026-disney-entertainment-showcase/) | May 5, 2028 (U.S.) |
+| [Ghost Rider](https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/) | 2028, exact date not listed in Disney’s announcement |
+| [Black Panther 3](https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/) | December 15, 2028 (U.S.) |
+
+## Sources for the recent additions
+
+- [Disney’s MCU release and phase guide](https://www.disneyplus.com/explore/articles/marvel-movies-in-order) and [Sony’s July 31, 2026 release confirmation](https://www.sony.com/en/SonyInfo/blog/2026/08/04/) for *Brand New Day*.
+- [Sony’s Brand New Day film guide](https://www.sonypictures.com/movies/spidermanbrandnewday), [cast credits](https://www.rottentomatoes.com/m/spider_man_brand_new_day/cast-and-crew) and [Florence Pugh on returning as Yelena](https://au.variety.com/2026/film/news/florence-pugh-credits-tom-holland-spider-man-brand-new-day-40859/).
+- [Disney’s announced Doomsday cast](https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/) and [updated Comic-Con cast and release announcement](https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/). The older cast announcement lists superseded release dates.
