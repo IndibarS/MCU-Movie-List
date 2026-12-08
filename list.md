@@ -1,8 +1,8 @@
 # MCU movie connections
 
-Updated December 8, 2026. The six MCU phase groups cover all **38 released theatrical MCU films** through *Spider-Man: Brand New Day*. Selected series, specials and films from other continuities are included where they give context. The graph contains spoilers.
+Updated December 8, 2026. The six MCU phase groups cover all **38 released theatrical MCU films** through *Spider-Man: Brand New Day*. The same graph includes released MCU narrative series, companion web serials, selected specials and related Marvel continuities. Legacy and alternate-universe series are included without assuming they share the main MCU timeline. The graph contains spoilers.
 
-Arrows point from the original appearance or event to the later narrative callback. A flashback or time-travel visit points back to a specifically identified event; it does not put both films on one calendar or in one continuity. Solid arrows are callbacks within a continuity; dotted arrows are callbacks across continuities. A sequel or shared actor alone is not a connection. If the same two titles can be reached by a longer path, the shorter wire is omitted. For movie-to-movie links, that longer path must also be available in the movies-only Atlas. Upcoming titles remain listed, but announced casting is not a callback.
+Arrows point from the original appearance or event to the later narrative callback. A flashback or time-travel visit points back to a specifically identified event; it does not put both films on one calendar or in one continuity. Solid arrows are callbacks within a continuity; dotted arrows are callbacks across continuities. A sequel or shared actor alone is not a connection. If the same two titles can be reached by a longer path, the shorter wire is omitted. Upcoming titles remain listed, but announced casting is not a callback.
 
 ```mermaid
 graph LR
@@ -77,7 +77,7 @@ graph LR
   Fantastic_Four_2005["Fantastic Four (2005)"]
   Fantastic_Four_Rise_2007["Fantastic Four: Rise of the Silver Surfer (2007)"]
   Fantastic_Four_2015["Fantastic Four (2015)"]
-  %% MCU series and specials (selected)
+  %% Marvel series and specials
   WandaVision_2021["WandaVision (2021)"]
   Falcon_and_Winter_Soldier_2021["The Falcon and the Winter Soldier (2021)"]
   Loki_2021["Loki (2021)"]
@@ -97,6 +97,29 @@ graph LR
   Daredevil_Born_Again_2025["Daredevil: Born Again (2025–)"]
   Punisher_One_Last_Kill_2026["The Punisher: One Last Kill (2026)"]
   Guardians_Holiday_Special_2022["The Guardians of the Galaxy Holiday Special (2022)"]
+
+  Agents_of_SHIELD_2013["Agents of S.H.I.E.L.D. (2013–2020)"]
+  Agent_Carter_2015["Agent Carter (2015–2016)"]
+  Jessica_Jones_2015["Jessica Jones (2015–2019)"]
+  Luke_Cage_2016["Luke Cage (2016–2018)"]
+  Slingshot_2016["Agents of S.H.I.E.L.D.: Slingshot (2016)"]
+  Iron_Fist_2017["Iron Fist (2017–2018)"]
+  Defenders_2017["The Defenders (2017)"]
+  Inhumans_2017["Inhumans (2017)"]
+  Runaways_2017["Runaways (2017–2019)"]
+  Cloak_and_Dagger_2018["Cloak & Dagger (2018–2019)"]
+  XMen_Animated_1992["X-Men: The Animated Series (1992–1997)"]
+  XMen_97_2024["X-Men ’97 (2024–)"]
+  Agatha_All_Along_2024["Agatha All Along (2024)"]
+  What_If_Season_3_2024["What If...? Season 3 (2024)"]
+  Friendly_Neighborhood_Spider_Man_2025["Your Friendly Neighborhood Spider-Man (2025–)"]
+  Ironheart_2025["Ironheart (2025)"]
+  Eyes_of_Wakanda_2025["Eyes of Wakanda (2025)"]
+  Marvel_Zombies_2025["Marvel Zombies (2025)"]
+  Wonder_Man_2026["Wonder Man (2026–)"]
+  VisionQuest_2026["VisionQuest (2026)"]
+  WHIH_Newsfront_2015["WHIH Newsfront (2015–2016)"]
+  Daily_Bugle_2019["The Daily Bugle (2019–2022)"]
 
   %% Tom Hardy's Venom Universe (Sony's Spider-Man Universe)
   Venom_2018["Venom (2018)"]
@@ -139,7 +162,6 @@ graph LR
   Ant_Man_2015 -->|Falcon's encounter with Scott pays off when he recruits him| Captain_America_Civil_War_2016
   Avengers_Infinity_War_2018 -->|The Snap strands Scott in the Quantum Realm| Ant_Man_and_the_Wasp_2018
   Ant_Man_and_the_Wasp_2018 -->|Scott returns from being stranded in the Quantum Realm| Avengers_Endgame_2019
-  Avengers_Endgame_2019 -->|Scott recounts helping save the world| Ant_Man_and_the_Wasp_Quantumania_2023
   Captain_America_Civil_War_2016 -->|T'Chaka's death and T'Challa's return to Wakanda| Black_Panther_2018
   Black_Panther_2018 -->|Bucky's Wakandan refuge leads into Wakanda's defense| Avengers_Infinity_War_2018
   Black_Panther_2018 -->|Killmonger returns in Shuri's ancestral-plane vision| Black_Panther_Wakanda_Forever_2022
@@ -147,8 +169,6 @@ graph LR
   Avengers_Endgame_2019 -->|The 2014 Gamora lives on; Quill's Gamora does not| Guardians_of_the_Galaxy_Vol3_2023
   Guardians_Holiday_Special_2022 -->|The Guardians' Knowhere home and Mantis's relationship with Quill carry over| Guardians_of_the_Galaxy_Vol3_2023
   Eternals_2021 -->|Tiamut's remains become Celestial Island, the source of adamantium| Captain_America_Brave_New_World_2025
-  Incredible_Hulk_2008 -->|Samuel Sterns, Betty Ross, and Thaddeus Ross return| Captain_America_Brave_New_World_2025
-  Ant_Man_and_the_Wasp_2018 -->|Ava Starr returns as Ghost| Thunderbolts_2025
   Black_Widow_2021 -->|Yelena, Red Guardian, Taskmaster, and Val return| Thunderbolts_2025
   Falcon_and_Winter_Soldier_2021 -->|John Walker returns as U.S. Agent| Thunderbolts_2025
   Falcon_and_Winter_Soldier_2021 -->|Sam's Captain America mantle, Joaquín Torres, and Isaiah Bradley return| Captain_America_Brave_New_World_2025
@@ -189,11 +209,9 @@ graph LR
   Loki_2021 -. The TVA and the Void return .-> Deadpool_3_2024
   WandaVision_2021 -->|Wanda's children and the Darkhold return| Doctor_Strange_Multiverse_of_Madness_2022
   WandaVision_2021 -->|Monica returns with powers acquired at Westview| The_Marvels_2023
-  Captain_Marvel_2019 -->|Carol's Kree past and her bond with Monica return| The_Marvels_2023
   Captain_Marvel_2019 -->|Talos, Fury, and the search for a home for the Skrulls return| Secret_Invasion_2023
   Ms_Marvel_2022 -->|Kamala's bangle and her switch with Carol return| The_Marvels_2023
   Hawkeye_2021 -->|Kate Bishop returns when Kamala approaches her| The_Marvels_2023
-  Incredible_Hulk_2008 -->|Emil Blonsky returns as Abomination in Wong's fight| Shang_Chi_2021
   Shang_Chi_2021 -->|Wong and Blonsky's fight is explained at the parole hearing| She_Hulk_2022
   Shang_Chi_2021 -. Alternate Wenwu and the Ten Rings in Hela's branch .-> What_If_Season_2_2023
   Thor_Ragnarok_2017 -. An alternate version of Hela's exile .-> What_If_Season_2_2023
@@ -216,6 +234,32 @@ graph LR
   X2_2003 -->|Jean returns after her sacrifice at Alkali Lake| XMen_The_Last_Stand_2006
   Fantastic_Four_2005 -->|Victor's apparent defeat is reversed when he returns as Doom| Fantastic_Four_Rise_2007
   Fantastic_Four_Rise_2007 -. Chris Evans's Johnny Storm from the Fox films returns .-> Deadpool_3_2024
+
+  %% Series and web companion callbacks
+  Captain_America_The_First_Avenger_2011 -->|Peggy and Howard Stark return in the postwar SSR| Agent_Carter_2015
+  Captain_America_The_Winter_Soldier_2014 -->|HYDRA's exposure plays out in the 2014 episode Turn, Turn, Turn| Agents_of_SHIELD_2013
+  Agents_of_SHIELD_2013 -->|Yo-Yo Rodriguez's standalone mission revisits her early S.H.I.E.L.D. service| Slingshot_2016
+  Jessica_Jones_2015 -->|Luke gets his own series after his debut in Jessica Jones| Luke_Cage_2016
+  Luke_Cage_2016 -->|Luke returns and teams up with the other Defenders| Defenders_2017
+  Iron_Fist_2017 -->|Danny and Colleen's conflict with the Hand carries over| Defenders_2017
+  Daredevil_2015 -->|Matt and Elektra return in the Hand storyline| Defenders_2017
+  Jessica_Jones_2015 -->|Jessica returns in season 2| Daredevil_Born_Again_2025
+  Daredevil_2015 -->|Matt returns in a flashback to Maya's time working for Fisk| Echo_2024
+  Cloak_and_Dagger_2018 -->|Tandy and Tyrone appear in the 2019 Runaways episode Devil's Torture Chamber| Runaways_2017
+  Inhumans_2017 -. Anson Mount returns as an alternate Black Bolt .-> Doctor_Strange_Multiverse_of_Madness_2022
+  WandaVision_2021 -->|Agatha breaks out of Wanda's spell and Billy's story returns| Agatha_All_Along_2024
+  WandaVision_2021 -->|White Vision's story resumes after Westview| VisionQuest_2026
+  Spider_Man_Far_From_Home_2019 -->|Tony Stark's E.D.I.T.H. returns| VisionQuest_2026
+  Iron_Man_3_2013 -->|Trevor Slattery returns after impersonating the Mandarin| Shang_Chi_2021
+  Shang_Chi_2021 -->|Trevor Slattery returns from his Ta Lo adventure| Wonder_Man_2026
+  Black_Panther_Wakanda_Forever_2022 -->|Riri Williams returns following her encounter with Wakanda and Talokan| Ironheart_2025
+  What_If_2021 -->|Captain Carter and Strange Supreme return| What_If_Season_2_2023
+  What_If_Season_2_2023 -->|Captain Carter and Kahhori return in the Watchers storyline| What_If_Season_3_2024
+  What_If_2021 -->|The zombie branch from What If... Zombies?! returns| Marvel_Zombies_2025
+  XMen_Animated_1992 -->|The animated team returns after the original series finale| XMen_97_2024
+  Ant_Man_and_the_Wasp_Quantumania_2023 -. Victor Timely's credits-scene tease pays off .-> Loki_Season_2_2023
+  Avengers_Age_of_Ultron_2015 -->|The in-universe broadcasts cover the aftermath of Sokovia| WHIH_Newsfront_2015
+  Spider_Man_Far_From_Home_2019 -->|The companion broadcasts follow Jameson's Spider-Man exposé| Daily_Bugle_2019
 ```
 
 ## Why some direct links are omitted
@@ -256,6 +300,23 @@ graph LR
 
 </details>
 
+- **Series chronology:** a series card shows its premiere year, not the year of every episode. Dates in callback labels identify later seasons or episodes, such as *Runaways* season 3 (2019) and *Agents of S.H.I.E.L.D.* season 1 (2014).
+- **Legacy and animated branches:** *X-Men ’97* continues the 1992 animated series rather than the Fox films. *Your Friendly Neighborhood Spider-Man* and *Marvel Zombies* are alternate-universe stories. Standalone titles may have no wire; the atlas doesn’t invent a connection to join them.
+
+<details><summary>Shorter routes removed after adding the series</summary>
+
+- **Avengers: Endgame → Ant-Man and the Wasp: Quantumania:** Scott recounts helping save the world.
+- **The Incredible Hulk → Captain America: Brave New World:** Samuel Sterns, Betty Ross, and Thaddeus Ross return.
+- **Ant-Man and the Wasp → Thunderbolts*:** Ava Starr returns as Ghost.
+- **Captain Marvel → The Marvels:** Carol's Kree past and her bond with Monica return.
+- **The Incredible Hulk → Shang-Chi and the Legend of the Ten Rings:** Emil Blonsky returns as Abomination in Wong's fight.
+- **The Avengers → Agents of S.H.I.E.L.D.:** Coulson returns after the Battle of New York; the mystery of his revival drives season 1.
+- **Jessica Jones → The Defenders:** Jessica returns to investigate the Hand.
+- **Avengers: Age of Ultron → VisionQuest:** Ultron returns in human form, and Vision's creation is revisited.
+- **Loki → Loki Season 2:** Sylvie's killing of He Who Remains drives the TVA crisis.
+
+</details>
+
 ## Upcoming MCU films
 
 | Film | Announced theatrical release |
@@ -274,3 +335,5 @@ graph LR
 - [Sony: Homecoming](https://www.sonypictures.com/movies/spidermanhomecoming), [Far From Home](https://www.sonypictures.com/movies/spidermanfarfromhome), and [No Way Home](https://www.sonypictures.com/movies/spidermannowayhome), including the returning multiverse villains.
 - [Disney+: Countdown to Doomsday guide](https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday), [Fox's Days of Future Past synopsis](https://www.disneyplus.com/browse/entity-5b3d1005-eb3b-41bb-8ac6-a025263d8106), and [Disney on the Guardians Holiday Special and Vol. 3](https://thewaltdisneycompany.com/news/how-james-gunn-and-marvel-studios-crafted-the-perfect-finale-for-guardians-of-the-galaxy-vol-3/).
 - [Disney: The Marvels press kit](https://press.disney.co.uk/press-kit/the-marvels), [Marvel: Loki and the TVA](https://www.marvel.com/tv-shows/loki/1/episode-2/), and [Sony: The Last Dance](https://www.sonypictures.com/movies/venomthelastdance).
+- [Disney+: VisionQuest and its returning characters](https://www.disneyplus.com/explore/articles/marvel-visionquest), [Wonder Man and Trevor Slattery](https://www.disneyplus.com/explore/articles/marvels-wonder-man), and [Jessica Jones’s return in Daredevil: Born Again season 2](https://www.disneyplus.com/explore/articles/daredevil-born-again-season-2).
+- [Disney+: Eyes of Wakanda](https://press.disneyplus.com/news/next-on-disney-plus-august-2025), [What If… Zombies?!](https://press.disneyplus.com/disney-plus/what-if/zombies), and [Your Friendly Neighborhood Spider-Man](https://www.disneyplus.com/whats-on/entity-b1417e49-48ad-4827-bfd6-94580ecbecd7).
