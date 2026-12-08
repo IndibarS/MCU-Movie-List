@@ -2,7 +2,7 @@
 
 Updated December 8, 2026. The six MCU phase groups cover all **38 released theatrical MCU films** through *Spider-Man: Brand New Day*. The same graph includes released MCU narrative series, companion web serials, selected specials and related Marvel continuities. Legacy and alternate-universe series are included without assuming they share the main MCU timeline. The graph contains spoilers.
 
-Arrows point from the original appearance or event to the later narrative callback. A flashback or time-travel visit points back to a specifically identified event; it does not put both films on one calendar or in one continuity. Solid arrows are callbacks within a continuity; dotted arrows are callbacks across continuities. A sequel or shared actor alone is not a connection. A shorter wire is omitted when the longer route preserves the callback. A longer route through films where the character does not appear does not replace their next appearance. Upcoming titles remain listed, but announced casting is not a callback.
+Arrows point from the original appearance or event to the later narrative callback. A flashback or time-travel visit points back to a specifically identified event; it does not put both films on one calendar or in one continuity. Solid arrows are callbacks within a continuity; dotted arrows are callbacks across continuities. A sequel or shared actor alone is not a connection. A direct wire is omitted whenever a longer route already reaches the same title in the direction of the arrows. The longer route can pass through titles where that character does not appear; exact appearances remain listed in the character trails. Upcoming titles remain listed, but announced casting is not a callback.
 
 ```mermaid
 graph LR
@@ -152,7 +152,6 @@ graph LR
   Thor_The_Dark_World_2013 -->|The Collector returns; the Aether and Power Stone are distinct| Guardians_of_the_Galaxy_2014
   Thor_The_Dark_World_2013 -->|Loki's impersonation of Odin is exposed| Thor_Ragnarok_2017
   Avengers_Age_of_Ultron_2015 -->|Hulk returns after leaving Earth in the Quinjet| Thor_Ragnarok_2017
-  Avengers_Age_of_Ultron_2015 -->|Sokovia's destruction is shown in the Accords briefing| Captain_America_Civil_War_2016
   Doctor_Strange_2016 -->|Strange and Thor's Sanctum meeting from the credits| Thor_Ragnarok_2017
   Captain_Marvel_2019 -->|Carol answers Fury's pager and joins the Avengers| Avengers_Endgame_2019
   Captain_America_The_Winter_Soldier_2014 -->|HYDRA's scepter and the Maximoff twins return after the credits tease| Avengers_Age_of_Ultron_2015
@@ -182,7 +181,6 @@ graph LR
   Punisher_2017 -->|Frank Castle returns and confronts the use of his symbol| Daredevil_Born_Again_2025
   Daredevil_Born_Again_2025 -->|Frank's solo special follows his return| Punisher_One_Last_Kill_2026
   Punisher_One_Last_Kill_2026 -->|Frank Castle returns as the Punisher| Spider_Man_Brand_New_Day_2026
-  She_Hulk_2022 -->|Bruce Banner returns| Spider_Man_Brand_New_Day_2026
   Thunderbolts_2025 -->|Yelena Belova returns as Black Widow| Spider_Man_Brand_New_Day_2026
   Spider_Man_2002 -->|Norman appears to Harry, who discovers the Goblin equipment| Spider_Man_2_2004
   Spider_Man_2_2004 -->|Harry takes up his father's Goblin legacy| Spider_Man_3_2007
@@ -206,7 +204,6 @@ graph LR
   Captain_Marvel_2019 -->|Talos, Fury, and the search for a home for the Skrulls return| Secret_Invasion_2023
   Ms_Marvel_2022 -->|Kamala's bangle and her switch with Carol return| The_Marvels_2023
   Hawkeye_2021 -->|Kate Bishop returns when Kamala approaches her| The_Marvels_2023
-  Shang_Chi_2021 -->|Wong and Blonsky's fight is explained at the parole hearing| She_Hulk_2022
   Shang_Chi_2021 -. Alternate Wenwu and the Ten Rings in Hela's branch .-> What_If_Season_2_2023
   Hawkeye_2021 -->|Maya's history with Ronin and Fisk is revisited| Echo_2024
   Echo_2024 -->|Fisk's bid for political power follows his credits-scene interest in the mayoral race| Daredevil_Born_Again_2025
@@ -238,7 +235,6 @@ graph LR
   Daredevil_2015 -->|Matt and Elektra return in the Hand storyline| Defenders_2017
   Cloak_and_Dagger_2018 -->|Tandy and Tyrone appear in the 2019 Runaways episode Devil's Torture Chamber| Runaways_2017
   Inhumans_2017 -. Anson Mount returns as an alternate Black Bolt .-> Doctor_Strange_Multiverse_of_Madness_2022
-  WandaVision_2021 -->|White Vision's story resumes after Westview| VisionQuest_2026
   Spider_Man_Far_From_Home_2019 -->|Tony Stark's E.D.I.T.H. returns| VisionQuest_2026
   Shang_Chi_2021 -->|Trevor Slattery returns from his Ta Lo adventure| Wonder_Man_2026
   Black_Panther_Wakanda_Forever_2022 -->|Riri Williams returns following her encounter with Wakanda and Talokan| Ironheart_2025
@@ -251,13 +247,11 @@ graph LR
   Spider_Man_Far_From_Home_2019 -->|The companion broadcasts follow Jameson's Spider-Man exposé| Daily_Bugle_2019
 
   %% Character continuity bridges
-  Spider_Man_No_Way_Home_2021 -->|Doctor Strange’s memory spell still shapes Peter’s life four years later| Spider_Man_Brand_New_Day_2026
   Captain_America_Civil_War_2016 -->|T’Chaka’s death changes Wakanda’s succession; the credits revisit Bucky’s refuge| Black_Panther_2018
   Black_Panther_2018 -->|Bucky returns from his Wakandan refuge and joins the defense| Avengers_Infinity_War_2018
   WandaVision_2021 -->|Agatha breaks Wanda’s spell; Billy returns and helps Tommy find a new body| Agatha_All_Along_2024
   Defenders_2017 -->|Matt survives the Midland Circle collapse and returns to Hell’s Kitchen| Daredevil_S3_2018
   Daredevil_S3_2018 -->|Matt Murdock returns as Peter Parker’s lawyer| Spider_Man_No_Way_Home_2021
-  Spider_Man_No_Way_Home_2021 -->|Matt Murdock returns in Los Angeles as a lawyer and as Daredevil| She_Hulk_2022
   She_Hulk_2022 -->|Matt returns to a lead role in Hell’s Kitchen| Daredevil_Born_Again_2025
   Agatha_All_Along_2024 -->|Billy helps his twin find a new body; VisionQuest follows Tommy Shepherd| VisionQuest_2026
   Iron_Man_3_2013 -->|Trevor is interviewed in prison after the Mandarin hoax| All_Hail_The_King_2014
@@ -265,24 +259,12 @@ graph LR
   Hawkeye_2021 -->|Yelena returns after confronting Clint over Natasha’s death| Thunderbolts_2025
   Daredevil_S3_2018 -->|Wilson Fisk returns as Kingpin| Hawkeye_2021
   Captain_America_Brave_New_World_2025 -->|Bucky returns after his cameo counseling Sam| Thunderbolts_2025
-  Avengers_Age_of_Ultron_2015 -->|Klaue returns with a prosthetic arm after Ultron severed his| Black_Panther_2018
   Avengers_Age_of_Ultron_2015 -->|Sam Wilson returns at the Avengers facility and fights Scott| Ant_Man_2015
   Avengers_Endgame_2019 -->|Bruce Banner and Carol Danvers return in the mid-credits scene| Shang_Chi_2021
   Shang_Chi_2021 -->|Carol Danvers returns in the credits after appearing in Shang-Chi| Ms_Marvel_2022
   Doctor_Strange_Multiverse_of_Madness_2022 -->|Wong returns, now called on for Jennifer’s legal cases| She_Hulk_2022
-  Jessica_Jones_2015 -->|Jessica returns to investigate the Hand; the Luke Cage branch tracks Luke, not Jessica| Defenders_2017
-  Captain_America_Civil_War_2016 -->|Wanda Maximoff returns| Avengers_Infinity_War_2018
-  Avengers_Infinity_War_2018 -->|Wanda Maximoff returns| Avengers_Endgame_2019
-  Daredevil_2015 -->|Wilson Fisk / Kingpin returns| Daredevil_S3_2018
-  Defenders_2017 -->|Jessica Jones returns| Daredevil_Born_Again_2025
-  Ant_Man_and_the_Wasp_2018 -->|Ava Starr / Ghost returns| Thunderbolts_2025
-  Doctor_Strange_2016 -->|Wong returns| Avengers_Infinity_War_2018
   Shang_Chi_2021 -->|Wong returns| Spider_Man_No_Way_Home_2021
   Iron_Man_3_2013 -->|Bruce Banner / Hulk returns| Avengers_Age_of_Ultron_2015
-  Captain_Marvel_2019 -->|Monica Rambeau returns| WandaVision_2021
-  Captain_America_The_First_Avenger_2011 -->|Bucky Barnes returns| Captain_America_The_Winter_Soldier_2014
-  Captain_America_The_Winter_Soldier_2014 -->|Bucky Barnes returns| Captain_America_Civil_War_2016
-  Incredible_Hulk_2008 -->|Emil Blonsky / Abomination returns| Shang_Chi_2021
 ```
 
 ## Why some direct links are omitted
@@ -334,7 +316,7 @@ graph LR
 
 ## Character trails
 
-Each trail follows one character, separately from the wider story routes. We omit duplicate wires, but keep a character's next appearance if the longer route leads through titles where that character does not appear. These are audited trails, not an exhaustive cast index. Specific flashbacks and alternate versions are marked as such.
+Each trail follows one character, separately from the wider story routes. A trail lists appearances, not separate wires. If the wider map already reaches the next title, the map shows the longer route even when the character is absent from an intermediate title. These are audited trails, not an exhaustive cast index. Specific flashbacks and alternate versions are marked as such.
 
 - **Peter Parker / Spider-Man (MCU):** *Civil War* → *Homecoming* → *Infinity War* → *Endgame* → *Far From Home* → *No Way Home* → *Brand New Day*. The Ant-Man credits revisit the Snap, but Peter does not appear in that film.
 - **Tommy Maximoff / Tommy Shepherd:** *WandaVision* → *Agatha All Along* → *VisionQuest*. Billy helps Tommy find a new body in Agatha; VisionQuest follows Tommy Shepherd. No intervening film is confirmed.
@@ -366,6 +348,29 @@ Ultron returns in *VisionQuest*. That callback is noted here rather than drawn a
 <!-- ATLAS_TRAILS
 [{"name":"Peter Parker / Spider-Man (MCU)","ids":["Captain_America_Civil_War_2016","Spider_Man_Homecoming_2017","Avengers_Infinity_War_2018","Avengers_Endgame_2019","Spider_Man_Far_From_Home_2019","Spider_Man_No_Way_Home_2021","Spider_Man_Brand_New_Day_2026"],"note":"Ant-Man and the Wasp revisits the Snap, but Peter does not appear there. Scorpion’s return does not need a Homecoming-to-Brand New Day shortcut."},{"name":"Tommy Maximoff / Tommy Shepherd","ids":["WandaVision_2021","Agatha_All_Along_2024","VisionQuest_2026"],"note":"Billy helps Tommy find a new body in Agatha; VisionQuest follows Tommy Shepherd. No intervening film is confirmed."},{"name":"White Vision","ids":["WandaVision_2021","VisionQuest_2026"],"note":"S.W.O.R.D. rebuilds Vision's original body. This is not the Vision created inside Wanda's Hex."},{"name":"Wanda Maximoff","ids":["Avengers_Age_of_Ultron_2015","Captain_America_Civil_War_2016","Avengers_Infinity_War_2018","Avengers_Endgame_2019","WandaVision_2021","Doctor_Strange_Multiverse_of_Madness_2022"],"note":"Wanda's own branch continues into Multiverse of Madness. Its Earth-838 twins are not the main-timeline Tommy and Billy."},{"name":"Matt Murdock / Daredevil","ids":["Daredevil_2015","Defenders_2017","Daredevil_S3_2018","Spider_Man_No_Way_Home_2021","She_Hulk_2022","Daredevil_Born_Again_2025"],"note":"The Defenders collapse leads into season 3. Matt is Peter's lawyer in No Way Home before his Los Angeles case in She-Hulk. Echo's flashback is shown as a separate branch."},{"name":"Wilson Fisk / Kingpin","ids":["Daredevil_2015","Daredevil_S3_2018","Hawkeye_2021","Echo_2024","Daredevil_Born_Again_2025"],"note":"Fisk returns in Hawkeye and Echo before his mayoral storyline."},{"name":"Frank Castle / Punisher","ids":["Daredevil_2015","Punisher_2017","Daredevil_Born_Again_2025","Punisher_One_Last_Kill_2026","Spider_Man_Brand_New_Day_2026"],"note":"Frank debuts in Daredevil season 2. He is not a member of the Defenders."},{"name":"Jessica Jones","ids":["Jessica_Jones_2015","Defenders_2017","Daredevil_Born_Again_2025"],"note":"The last stop is her return in Born Again season 2 (2026), not the 2025 premiere."},{"name":"Luke Cage","ids":["Jessica_Jones_2015","Luke_Cage_2016","Defenders_2017"],"note":"These cards mark Luke's introduction, first solo season, and team-up; the solo series continued afterward."},{"name":"Yelena Belova","ids":["Black_Widow_2021","Hawkeye_2021","Thunderbolts_2025","Spider_Man_Brand_New_Day_2026"],"note":"Yelena pursues Clint before joining the New Avengers and returning in Brand New Day."},{"name":"Ava Starr / Ghost","ids":["Ant_Man_and_the_Wasp_2018","Thunderbolts_2025"],"note":"The graph's intermediate paths through other heroes are not appearances by Ava."},{"name":"Trevor Slattery","ids":["Iron_Man_3_2013","All_Hail_The_King_2014","Shang_Chi_2021","Wonder_Man_2026"],"note":"The prison One-Shot is the missing stop before his return in Ta Lo."},{"name":"Wong","ids":["Doctor_Strange_2016","Avengers_Infinity_War_2018","Avengers_Endgame_2019","Shang_Chi_2021","Spider_Man_No_Way_Home_2021","Doctor_Strange_Multiverse_of_Madness_2022","She_Hulk_2022"],"note":"The main theatrical and TV appearances; a Doctor Strange appearance alone does not count as Wong."},{"name":"Bruce Banner / Hulk","ids":["Incredible_Hulk_2008","Avengers_2012","Iron_Man_3_2013","Avengers_Age_of_Ultron_2015","Thor_Ragnarok_2017","Avengers_Infinity_War_2018","Avengers_Endgame_2019","Shang_Chi_2021","She_Hulk_2022","Spider_Man_Brand_New_Day_2026"],"note":"The Avengers and Sakaar appearances lead into the post-Blip appearances; Shang-Chi includes a mid-credits cameo."},{"name":"Monica Rambeau","ids":["Captain_Marvel_2019","WandaVision_2021","The_Marvels_2023"],"note":"Monica appears as a child in Captain Marvel and as an adult in WandaVision."},{"name":"Carol Danvers / Captain Marvel","ids":["Captain_Marvel_2019","Avengers_Endgame_2019","Shang_Chi_2021","Ms_Marvel_2022","The_Marvels_2023"],"note":"Shang-Chi and Ms. Marvel both include credits appearances."},{"name":"Vision and Wanda’s story","ids":["Avengers_Age_of_Ultron_2015","Captain_America_Civil_War_2016","Avengers_Infinity_War_2018","Avengers_Endgame_2019","WandaVision_2021","VisionQuest_2026"],"note":"Endgame is Wanda’s post-Blip bridge, not a Vision appearance. WandaVision introduces the rebuilt White Vision, whose story continues in VisionQuest."},{"name":"E.D.I.T.H.","ids":["Spider_Man_Far_From_Home_2019","VisionQuest_2026"],"note":"Tony's AI returns in VisionQuest."},{"name":"Ulysses Klaue","ids":["Avengers_Age_of_Ultron_2015","Black_Panther_2018"],"note":"Klaue's vibranium dealings and the loss of his arm carry into Black Panther."},{"name":"Sam Wilson / Falcon","ids":["Captain_America_The_Winter_Soldier_2014","Avengers_Age_of_Ultron_2015","Ant_Man_2015","Captain_America_Civil_War_2016","Avengers_Infinity_War_2018","Avengers_Endgame_2019","Falcon_and_Winter_Soldier_2021","Captain_America_Brave_New_World_2025"],"note":"Sam's cameo in Age of Ultron and encounter with Scott in Ant-Man are separate stops."},{"name":"Bucky Barnes","ids":["Captain_America_The_First_Avenger_2011","Captain_America_The_Winter_Soldier_2014","Captain_America_Civil_War_2016","Black_Panther_2018","Avengers_Infinity_War_2018","Avengers_Endgame_2019","Falcon_and_Winter_Soldier_2021","Captain_America_Brave_New_World_2025","Thunderbolts_2025"],"note":"The Black Panther credits visit and the Brave New World cameo stay in Bucky's trail."},{"name":"Riri Williams / Ironheart","ids":["Black_Panther_Wakanda_Forever_2022","Ironheart_2025"],"note":"Riri returns to Chicago after her introduction in Wakanda Forever."},{"name":"Kate Bishop","ids":["Hawkeye_2021","The_Marvels_2023"],"note":"Kamala approaches Kate at the end of The Marvels."},{"name":"Emil Blonsky / Abomination","ids":["Incredible_Hulk_2008","Shang_Chi_2021","She_Hulk_2022"],"note":"The cage fight with Wong returns in She-Hulk's account of Blonsky's parole."}]
 END_ATLAS_TRAILS -->
+
+<details><summary>Additional callbacks whose direct wires are omitted</summary>
+
+- **Avengers: Age of Ultron → Captain America: Civil War:** Sokovia's destruction is shown in the Accords briefing.
+- **She-Hulk: Attorney at Law → Spider-Man: Brand New Day:** Bruce Banner returns.
+- **Shang-Chi and the Legend of the Ten Rings → She-Hulk: Attorney at Law:** Wong and Blonsky's fight is explained at the parole hearing.
+- **WandaVision → VisionQuest:** White Vision's story resumes after Westview.
+- **Spider-Man: No Way Home → Spider-Man: Brand New Day:** Doctor Strange’s memory spell still shapes Peter’s life four years later.
+- **Spider-Man: No Way Home → She-Hulk: Attorney at Law:** Matt Murdock returns in Los Angeles as a lawyer and as Daredevil.
+- **Avengers: Age of Ultron → Black Panther:** Klaue returns with a prosthetic arm after Ultron severed his.
+- **Jessica Jones → The Defenders:** Jessica returns to investigate the Hand; the Luke Cage branch tracks Luke, not Jessica.
+- **Captain America: Civil War → Avengers: Infinity War:** Wanda Maximoff returns.
+- **Avengers: Infinity War → Avengers: Endgame:** Wanda Maximoff returns.
+- **Daredevil Seasons 1–2 → Daredevil Season 3:** Wilson Fisk / Kingpin returns.
+- **The Defenders → Daredevil: Born Again:** Jessica Jones returns.
+- **Ant-Man and the Wasp → Thunderbolts*:** Ava Starr / Ghost returns.
+- **Doctor Strange → Avengers: Infinity War:** Wong returns.
+- **Captain Marvel → WandaVision:** Monica Rambeau returns.
+- **Captain America: The First Avenger → Captain America: The Winter Soldier:** Bucky Barnes returns.
+- **Captain America: The Winter Soldier → Captain America: Civil War:** Bucky Barnes returns.
+- **The Incredible Hulk → Shang-Chi and the Legend of the Ten Rings:** Emil Blonsky / Abomination returns.
+
+</details>
 
 ## Upcoming MCU films
 
