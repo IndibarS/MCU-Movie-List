@@ -2,7 +2,7 @@
 
 Updated December 8, 2026. The six MCU phase groups cover all **38 released theatrical MCU films** through *Spider-Man: Brand New Day*. The same graph includes released MCU narrative series, companion web serials, selected specials and related Marvel continuities. Legacy and alternate-universe series are included without assuming they share the main MCU timeline. The graph contains spoilers.
 
-Arrows point from the original appearance or event to the later narrative callback. A flashback or time-travel visit points back to a specifically identified event; it does not put both films on one calendar or in one continuity. Solid arrows are callbacks within a continuity; dotted arrows are callbacks across continuities. A sequel or shared actor alone is not a connection. A direct wire is only replaced by a longer route when the same character or event carries through that route. An alternate branch about someone or something else does not replace it. Upcoming titles remain listed, but announced casting is not a callback.
+Arrows point from the original appearance or event to the later narrative callback. A flashback or time-travel visit points back to a specifically identified event; it does not put both films on one calendar or in one continuity. All connections use solid arrows. The labels identify alternate timelines and crossovers where relevant. A sequel or shared actor alone is not a connection. A direct wire is only replaced by a longer route when the same character or event carries through that route. An alternate branch about someone or something else does not replace it. Upcoming titles remain listed, but announced casting is not a callback.
 
 ```mermaid
 graph LR
@@ -181,7 +181,7 @@ graph LR
   Spider_Man_Homecoming_2017 -->|Tony deploys the Iron Spider armor Peter previously declined| Avengers_Infinity_War_2018
   Avengers_Endgame_2019 -->|The students memorialize Tony and the Avengers, and explain the Blip| Spider_Man_Far_From_Home_2019
   Spider_Man_Far_From_Home_2019 -->|The news rebroadcasts Mysterio exposing Peter| Spider_Man_No_Way_Home_2021
-  Spider_Man_Homecoming_2017 -. Adrian Toomes returns in the credits; the transfer is unexplained .-> Morbius_2022
+  Spider_Man_Homecoming_2017 -->|Adrian Toomes returns in the credits; the transfer is unexplained| Morbius_2022
   Spider_Man_No_Way_Home_2021 -->|Strange and Wong refer to the Spider-Man incident| Doctor_Strange_Multiverse_of_Madness_2022
   Daredevil_2015 -->|Frank Castle gets his own story after appearing in Daredevil season 2| Punisher_2017
   Punisher_2017 -->|Frank Castle returns and confronts the use of his symbol| Daredevil_Born_Again_2025
@@ -190,46 +190,46 @@ graph LR
   Thunderbolts_2025 -->|Yelena Belova returns as Black Widow| Spider_Man_Brand_New_Day_2026
   Spider_Man_2002 -->|Norman appears to Harry, who discovers the Goblin equipment| Spider_Man_2_2004
   Spider_Man_2_2004 -->|Harry takes up his father's Goblin legacy| Spider_Man_3_2007
-  Spider_Man_3_2007 -. Tobey’s Peter remembers losing Harry; Flint Marko also returns .-> Spider_Man_No_Way_Home_2021
+  Spider_Man_3_2007 -->|Tobey’s Peter remembers losing Harry; Flint Marko also returns| Spider_Man_No_Way_Home_2021
   Amazing_Spider_Man_2012 -->|Peter is haunted by his promise to Captain Stacy| Amazing_Spider_Man_2_2014
-  Amazing_Spider_Man_2_2014 -. Andrew's Peter recalls Gwen's death, and Electro returns .-> Spider_Man_No_Way_Home_2021
+  Amazing_Spider_Man_2_2014 -->|Andrew's Peter recalls Gwen's death, and Electro returns| Spider_Man_No_Way_Home_2021
   Venom_2018 -->|The Cletus Kasady credits appearance pays off| Venom_Let_There_Be_Carnage_2021
-  Venom_Let_There_Be_Carnage_2021 -. Eddie's universe jump continues in the credits .-> Spider_Man_No_Way_Home_2021
-  Spider_Man_No_Way_Home_2021 -. Eddie's credits-scene return from the MCU is revisited .-> Venom_The_Last_Dance_2024
+  Venom_Let_There_Be_Carnage_2021 -->|Eddie's universe jump continues in the credits| Spider_Man_No_Way_Home_2021
+  Spider_Man_No_Way_Home_2021 -->|Eddie's credits-scene return from the MCU is revisited| Venom_The_Last_Dance_2024
 
   %% Post-Blip, supernatural, and TV callbacks
   Avengers_Endgame_2019 -->|Clint's Ronin past and Natasha's sacrifice return| Hawkeye_2021
   Black_Widow_2021 -->|Yelena follows Val's lead about Clint| Hawkeye_2021
   Avengers_Endgame_2019 -->|Vision's loss frames Wanda's creation of Westview| WandaVision_2021
   Avengers_Endgame_2019 -->|Sam grapples with the shield Steve passed to him| Falcon_and_Winter_Soldier_2021
-  Avengers_Endgame_2019 -. The alternate 2012 Loki's escape with the Tesseract is revisited .-> Loki_2021
-  Loki_2021 -. He Who Remains and Kang are variants, not the same individual .-> Ant_Man_and_the_Wasp_Quantumania_2023
-  Loki_2021 -. The TVA and the Void return .-> Deadpool_3_2024
+  Avengers_Endgame_2019 -->|The alternate 2012 Loki's escape with the Tesseract is revisited| Loki_2021
+  Loki_2021 -->|He Who Remains and Kang are variants, not the same individual| Ant_Man_and_the_Wasp_Quantumania_2023
+  Loki_2021 -->|The TVA and the Void return| Deadpool_3_2024
   WandaVision_2021 -->|Wanda's children and the Darkhold return| Doctor_Strange_Multiverse_of_Madness_2022
   WandaVision_2021 -->|Monica returns with powers acquired at Westview| The_Marvels_2023
   Captain_Marvel_2019 -->|Talos, Fury, and the search for a home for the Skrulls return| Secret_Invasion_2023
   Ms_Marvel_2022 -->|Kamala's bangle and her switch with Carol return| The_Marvels_2023
   Hawkeye_2021 -->|Kate Bishop returns when Kamala approaches her| The_Marvels_2023
-  Shang_Chi_2021 -. Alternate Wenwu and the Ten Rings in Hela's branch .-> What_If_Season_2_2023
+  Shang_Chi_2021 -->|Alternate Wenwu and the Ten Rings in Hela's branch| What_If_Season_2_2023
   Hawkeye_2021 -->|Maya's history with Ronin and Fisk is revisited| Echo_2024
   Echo_2024 -->|Fisk's bid for political power follows his credits-scene interest in the mayoral race| Daredevil_Born_Again_2025
-  Avengers_Infinity_War_2018 -. Thanos invades in the alternate What If… Zombies?! timeline .-> What_If_2021
+  Avengers_Infinity_War_2018 -->|Thanos invades in the alternate What If… Zombies?! timeline| What_If_2021
 
   %% Fox branches and multiverse callbacks
   XMen_The_Last_Stand_2006 -->|Logan is haunted by Jean Grey's death| The_Wolverine_2013
   The_Wolverine_2013 -->|Xavier and Magneto's airport warning sets up the Sentinel crisis| XMen_Days_of_Future_Past_2014
   XMen_First_Class_2011 -->|The earlier Xavier-Magneto split is revisited in the 1973 branch| XMen_Days_of_Future_Past_2014
-  XMen_Origins_Wolverine_2009 -. The revised timeline reimagines Wolverine's Weapon X escape .-> XMen_Apocalypse_2016
+  XMen_Origins_Wolverine_2009 -->|The revised timeline reimagines Wolverine's Weapon X escape| XMen_Apocalypse_2016
   XMen_Days_of_Future_Past_2014 -->|Quicksilver returns, and his family connection to Magneto pays off| XMen_Apocalypse_2016
-  XMen_Apocalypse_2016 -. The younger X-Men cast appears in the mansion gag .-> Deadpool_2_2018
-  Logan_2017 -. The TVA storyline revisits Logan's 2029 death; Laura returns and Wade recruits a different Wolverine .-> Deadpool_3_2024
+  XMen_Apocalypse_2016 -->|The younger X-Men cast appears in the mansion gag| Deadpool_2_2018
+  Logan_2017 -->|The TVA storyline revisits Logan's 2029 death; Laura returns and Wade recruits a different Wolverine| Deadpool_3_2024
   Deadpool_2016 -->|Dopinder, Blind Al and the original supporting cast return| Deadpool_2_2018
   Deadpool_2_2018 -->|Peter and Wade's circle return; Wade is still dealing with Vanessa| Deadpool_3_2024
-  XMen_The_Last_Stand_2006 -. Kelsey Grammer returns as Beast in an alternate universe .-> The_Marvels_2023
+  XMen_The_Last_Stand_2006 -->|Kelsey Grammer returns as Beast in an alternate universe| The_Marvels_2023
   XMen_2000 -->|Magneto's plastic prison and Stryker's interest in Wolverine's past| X2_2003
   X2_2003 -->|Jean returns after her sacrifice at Alkali Lake| XMen_The_Last_Stand_2006
   Fantastic_Four_2005 -->|Victor's apparent defeat is reversed when he returns as Doom| Fantastic_Four_Rise_2007
-  Fantastic_Four_Rise_2007 -. Chris Evans's Johnny Storm from the Fox films returns .-> Deadpool_3_2024
+  Fantastic_Four_Rise_2007 -->|Chris Evans's Johnny Storm from the Fox films returns| Deadpool_3_2024
 
   %% Series and web companion callbacks
   Captain_America_The_First_Avenger_2011 -->|Peggy and Howard Stark return in the postwar SSR| Agent_Carter_2015
@@ -240,7 +240,7 @@ graph LR
   Iron_Fist_2017 -->|Danny and Colleen's conflict with the Hand carries over| Defenders_2017
   Daredevil_2015 -->|Matt and Elektra return in the Hand storyline| Defenders_2017
   Cloak_and_Dagger_2018 -->|Tandy and Tyrone appear in the 2019 Runaways episode Devil's Torture Chamber| Runaways_2017
-  Inhumans_2017 -. Anson Mount returns as an alternate Black Bolt .-> Doctor_Strange_Multiverse_of_Madness_2022
+  Inhumans_2017 -->|Anson Mount returns as an alternate Black Bolt| Doctor_Strange_Multiverse_of_Madness_2022
   Spider_Man_Far_From_Home_2019 -->|Tony Stark's E.D.I.T.H. returns| VisionQuest_2026
   Shang_Chi_2021 -->|Trevor Slattery returns from his Ta Lo adventure| Wonder_Man_2026
   Black_Panther_Wakanda_Forever_2022 -->|Riri Williams returns following her encounter with Wakanda and Talokan| Ironheart_2025
@@ -248,7 +248,7 @@ graph LR
   What_If_Season_2_2023 -->|Captain Carter and Kahhori return in the Watchers storyline| What_If_Season_3_2024
   What_If_2021 -->|The zombie branch from What If... Zombies?! returns| Marvel_Zombies_2025
   XMen_Animated_1992 -->|The animated team returns after the original series finale| XMen_97_2024
-  Ant_Man_and_the_Wasp_Quantumania_2023 -. Victor Timely's credits-scene tease pays off .-> Loki_Season_2_2023
+  Ant_Man_and_the_Wasp_Quantumania_2023 -->|Victor Timely's credits-scene tease pays off| Loki_Season_2_2023
   Avengers_Age_of_Ultron_2015 -->|The in-universe broadcasts cover the aftermath of Sokovia| WHIH_Newsfront_2015
   Spider_Man_Far_From_Home_2019 -->|The companion broadcasts follow Jameson's Spider-Man exposé| Daily_Bugle_2019
 
@@ -274,11 +274,11 @@ graph LR
 
   %% Direct character and event continuities identified in the callback audit
   Loki_2021 -->|The TVA crisis continues directly from the Season 1 finale| Loki_Season_2_2023
-  Ant_Man_and_the_Wasp_2018 -. Janet’s alternate Quantum Realm rescue starts the zombie outbreak .-> What_If_2021
+  Ant_Man_and_the_Wasp_2018 -->|Janet’s alternate Quantum Realm rescue starts the zombie outbreak| What_If_2021
   Incredible_Hulk_2008 -->|Samuel Sterns returns as the Leader| Captain_America_Brave_New_World_2025
   Avengers_2012 -->|Coulson’s death sets up his return and the Season 1 mystery| Agents_of_SHIELD_2013
-  Spider_Man_2_2004 -. Doctor Octopus is pulled from his Spider-Man 2 story .-> Spider_Man_No_Way_Home_2021
-  Amazing_Spider_Man_2012 -. Curt Connors returns as the Lizard .-> Spider_Man_No_Way_Home_2021
+  Spider_Man_2_2004 -->|Doctor Octopus is pulled from his Spider-Man 2 story| Spider_Man_No_Way_Home_2021
+  Amazing_Spider_Man_2012 -->|Curt Connors returns as the Lizard| Spider_Man_No_Way_Home_2021
 
   %% Restored character and event continuities
   Avengers_Age_of_Ultron_2015 -->|Sokovia's destruction is shown in the Accords briefing| Captain_America_Civil_War_2016
