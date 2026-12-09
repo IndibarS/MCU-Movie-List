@@ -1,0 +1,114 @@
+
+/* Orthogonal, obstacle-aware routing for movie cards. No dependencies. */
+(function(root){
+'use strict';
+const STEP=12, CLEAR=12, MARGIN=60;
+class MinHeap{
+ constructor(){this.ids=[];this.priorities=[];this.costs=[]}
+ push(id,priority,cost){
+  let i=this.ids.length;
+  while(i){const p=(i-1)>>1;if(this.priorities[p]<=priority)break;
+   this.ids[i]=this.ids[p];this.priorities[i]=this.priorities[p];this.costs[i]=this.costs[p];i=p;}
+  this.ids[i]=id;this.priorities[i]=priority;this.costs[i]=cost;
+ }
+ pop(){
+  const id=this.ids[0],cost=this.costs[0], tail=this.ids.pop(),p=this.priorities.pop(),c=this.costs.pop(),n=this.ids.length;
+  if(n){let i=0;while(2*i+1<n){let j=2*i+1;if(j+1<n&&this.priorities[j+1]<this.priorities[j])j++;
+    if(this.priorities[j]>=p)break;this.ids[i]=this.ids[j];this.priorities[i]=this.priorities[j];this.costs[i]=this.costs[j];i=j;}
+   this.ids[i]=tail;this.priorities[i]=p;this.costs[i]=c;}
+  return [id,cost];
+ }
+ get size(){return this.ids.length;}
+}
+function compact(points){
+ const out=[];
+ for(const p of points){
+  const last=out[out.length-1],prior=out[out.length-2];
+  if(last&&p.x===last.x&&p.y===last.y)continue;
+  if(prior&&((prior.x===last.x&&last.x===p.x)||(prior.y===last.y&&last.y===p.y)))out.pop();
+  out.push(p);
+ }
+ return out;
+}
+function routeGraph(input,edges){
+ const cards=new Map([...input].map(([id,p])=>[id,{id,x:Math.round(p.x/STEP)*STEP,y:Math.round(p.y/STEP)*STEP,width:p.width,height:p.height}]));
+ const limits=[...cards.values()];
+ const w=Math.max(MARGIN,...limits.map(n=>n.x+n.width/2+MARGIN));
+ const h=Math.max(MARGIN,...limits.map(n=>n.y+n.height/2+MARGIN));
+ const cols=Math.ceil(w/STEP)+1,rows=Math.ceil(h/STEP)+1,size=cols*rows;
+ const blocked=new Uint8Array(size), lanes=[new Uint8Array(size),new Uint8Array(size)];
+ const costs=new Float64Array(size*2),parents=new Int32Array(size*2);
+ for(const n of limits){
+  const x0=Math.max(0,Math.ceil((n.x-n.width/2-CLEAR)/STEP)),x1=Math.min(cols-1,Math.floor((n.x+n.width/2+CLEAR)/STEP));
+  const y0=Math.max(0,Math.ceil((n.y-n.height/2-CLEAR)/STEP)),y1=Math.min(rows-1,Math.floor((n.y+n.height/2+CLEAR)/STEP));
+  for(let y=y0;y<=y1;y++)blocked.fill(1,y*cols+x0,y*cols+x1+1);
+ }
+ const groups=new Map(), pairs=edges.map((e,i)=>{
+  const a=cards.get(e.from),b=cards.get(e.to);
+  const side=a.x<=b.x?1:-1,otherSide=a.x===b.x?side:-side;
+  const from={node:a,other:b,side,i},to={node:b,other:a,side:otherSide,i};
+  for(const p of [from,to]){
+   const key=p.node.id+':'+p.side;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(p);
+  }
+  return {from,to,i,length:Math.abs(a.x-b.x)+Math.abs(a.y-b.y)};
+ });
+ for(const group of groups.values()){
+  group.sort((p,q)=>p.other.y-q.other.y||p.other.x-q.other.x||p.i-q.i);
+  const available=Math.max(0,Math.floor((group[0].node.height/2-12)/STEP));
+  group.forEach((p,j)=>{
+   const n=p.node,k=group.length,offset=k<2?0:k<=2*available+1?j-Math.floor(k/2):Math.round(-available+2*available*j/(k-1));
+   p.x=n.x+p.side*n.width/2;p.y=n.y+offset*STEP;
+   p.gx=p.side>0?Math.ceil((p.x+CLEAR+1)/STEP):Math.floor((p.x-CLEAR-1)/STEP);
+   p.gy=p.y/STEP;p.index=p.gy*cols+p.gx;
+  });
+ }
+ function search(s,t){
+  if(s.gx<0||t.gx<0||blocked[s.index]||blocked[t.index])return null;
+  costs.fill(Infinity);parents.fill(-1);
+  const start=s.index*2,heap=new MinHeap();costs[start]=0;
+  const estimate=(x,y)=>(Math.abs(x-t.gx)+Math.abs(y-t.gy))*STEP;
+  heap.push(start,estimate(s.gx,s.gy),0);
+  while(heap.size){
+   const [state,g]=heap.pop();if(costs[state]!==g)continue;
+   const at=state>>1,ori=state&1,x=at%cols,y=(at-x)/cols;
+   if(at===t.index){
+    const steps=[];for(let p=state;p>=0;p=parents[p])steps.push(p>>1);steps.reverse();
+    for(let q=1;q<steps.length;q++){const a=steps[q-1],b=steps[q],k=Math.abs(a-b)===1?0:1;
+     if(lanes[k][a]<250)lanes[k][a]++;if(lanes[k][b]<250)lanes[k][b]++;
+    }
+    return steps.map(j=>({x:(j%cols)*STEP,y:Math.floor(j/cols)*STEP}));
+   }
+   for(let k=0;k<4;k++){
+    const nx=x+(k===0?1:k===1?-1:0),ny=y+(k===2?1:k===3?-1:0);
+    if(nx<0||nx>=cols||ny<0||ny>=rows)continue;
+    const n=ny*cols+nx;if(blocked[n])continue;
+    const dir=k<2?0:1,next=n*2+dir;
+    const shared=lanes[dir][n]+lanes[dir][at], crossing=lanes[1-dir][n];
+    const ng=g+STEP+(ori!==dir?33:0)+(n===t.index&&dir===1?33:0)+shared*17+crossing*7;
+    if(ng>=costs[next])continue;
+    costs[next]=ng;parents[next]=state;heap.push(next,ng+estimate(nx,ny),ng);
+   }
+  }
+  return null;
+ }
+ const routes=new Array(edges.length);
+ for(const {from,to,i} of pairs.sort((a,b)=>a.length-b.length||a.i-b.i)){
+  const path=search(from,to);
+  routes[i]=path?compact([{x:from.x,y:from.y},...path,{x:to.x,y:to.y}]):null;
+ }
+ return {cards,routes,width:(cols-1)*STEP,height:(rows-1)*STEP};
+}
+
+function layoutGraph(dagre,nodes,edges,cardSizes=new Map()){
+ const graph=new dagre.graphlib.Graph({multigraph:true})
+  .setGraph({rankdir:'LR',ranksep:108,nodesep:60,edgesep:18,marginx:60,marginy:60})
+  .setDefaultEdgeLabel(()=>({}));
+ for(const n of nodes)graph.setNode(n.id,cardSizes.get(n.id)??{width:90,height:135});
+ edges.forEach((e,i)=>graph.setEdge(e.from,e.to,{weight:2},String(i)));
+ dagre.layout(graph);
+ return routeGraph(new Map(graph.nodes().map(id=>[id,graph.node(id)])),edges);
+}
+const api={routeGraph,layoutGraph};
+
+if(typeof module==='object'&&module.exports)module.exports=api;else root.CircuitRoutes=api;
+})(globalThis);
