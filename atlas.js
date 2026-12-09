@@ -1,5 +1,4 @@
 'use strict';
-const repo='https://raw.githubusercontent.com/IndibarS/MCU-Movie-List/main/atlas.json';
 const $=id=>document.getElementById(id), svgNS='http://www.w3.org/2000/svg';
 const palette=['#ff687d','#7cc8ed','#ffb16c','#67d6bb','#c69df6','#f1ca62'];
 let model, posters={}, posterSizes=new Map(), visible=[], drawn=[], active=null, dims={w:1,h:1}, view={k:1,x:0,y:0}, positions=new Map(), moved=false;
@@ -189,9 +188,11 @@ $('findmovie').addEventListener('submit',e=>{
 });
 (async()=>{
  try{
-  const fetchAtlas=async (url,options)=>{const response=await fetch(url,options);if(!response.ok)throw Error('Could not load Atlas data');const data=await response.json();return {model:readAtlas(data),posters:data.posters??{}};};
-  try{({model,posters}=await fetchAtlas(repo,{signal:AbortSignal.timeout(4500)}));$('sync').textContent='Atlas data loaded from GitHub main.'}
-  catch{({model,posters}=await fetchAtlas('./atlas.json'));$('sync').textContent='Showing the bundled Atlas data.'}
+  const response=await fetch('./atlas.json');
+  if(!response.ok)throw Error('Could not load Atlas data');
+  const data=await response.json();
+  model=readAtlas(data);posters=data.posters??{};
+  $('sync').textContent='Showing the deployed Atlas data.';
   $('poster-note').textContent='Poster sources are credited per title. Unavailable artwork uses title cards.';
   const target=location.hash.slice(1);const deepLink=model.nodes.has(target);
   if(deepLink)$('detail').hidden=false;
