@@ -213,7 +213,7 @@ $('findmovie').addEventListener('submit',e=>{
  try{
   const loadGraph=async (url,options)=>{const r=await fetch(url,options);if(!r.ok)throw Error('Could not load movie list');return parse(await r.text());};
   try{
-   model=await loadGraph('../../list.md');
+   model=await loadGraph('./list.md');
    $('sync').textContent='Connections loaded from the repository movie list.';
   }catch{
    model=await loadGraph(repo,{signal:AbortSignal.timeout(4500)});
