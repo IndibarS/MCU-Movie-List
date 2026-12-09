@@ -2,7 +2,7 @@
 
 Updated December 8, 2026. The six MCU phase groups cover all **38 released theatrical MCU films** through *Spider-Man: Brand New Day*. The same graph includes released MCU narrative series, companion web serials, selected specials and related Marvel continuities. Legacy and alternate-universe series are included without assuming they share the main MCU timeline. The graph contains spoilers.
 
-Arrows point from the original appearance or event to the later narrative callback. A flashback or time-travel visit points back to a specifically identified event; it does not put both films on one calendar or in one continuity. Solid arrows are callbacks within a continuity; dotted arrows are callbacks across continuities. A sequel or shared actor alone is not a connection. A direct wire is omitted whenever a longer route already reaches the same title in the direction of the arrows. The longer route can pass through titles where that character does not appear; exact appearances remain listed in the character trails. Upcoming titles remain listed, but announced casting is not a callback.
+Arrows point from the original appearance or event to the later narrative callback. A flashback or time-travel visit points back to a specifically identified event; it does not put both films on one calendar or in one continuity. Solid arrows are callbacks within a continuity; dotted arrows are callbacks across continuities. A sequel or shared actor alone is not a connection. A direct wire is only replaced by a longer route when the same character or event carries through that route. An alternate branch about someone or something else does not replace it. Upcoming titles remain listed, but announced casting is not a callback.
 
 ```mermaid
 graph LR
@@ -268,6 +268,32 @@ graph LR
   Shang_Chi_2021 -->|Carol Danvers returns in the credits after appearing in Shang-Chi| Ms_Marvel_2022
   Shang_Chi_2021 -->|Wong returns| Spider_Man_No_Way_Home_2021
   Iron_Man_3_2013 -->|Bruce Banner / Hulk returns| Avengers_Age_of_Ultron_2015
+
+  %% Restored character and event continuities
+  Avengers_Age_of_Ultron_2015 -->|Sokovia's destruction is shown in the Accords briefing| Captain_America_Civil_War_2016
+  She_Hulk_2022 -->|Bruce Banner returns| Spider_Man_Brand_New_Day_2026
+  Shang_Chi_2021 -->|Wong and Blonsky's fight is explained at the parole hearing| She_Hulk_2022
+  WandaVision_2021 -->|White Vision's story resumes after Westview| VisionQuest_2026
+  She_Hulk_2022 -->|Matt returns to a lead role in Hell’s Kitchen| Daredevil_Born_Again_2025
+  Avengers_Age_of_Ultron_2015 -->|Klaue returns with a prosthetic arm after Ultron severed his| Black_Panther_2018
+  Doctor_Strange_Multiverse_of_Madness_2022 -->|Wong returns, now called on for Jennifer’s legal cases| She_Hulk_2022
+  Jessica_Jones_2015 -->|Jessica returns to investigate the Hand; the Luke Cage branch tracks Luke, not Jessica| Defenders_2017
+  Captain_America_Civil_War_2016 -->|Wanda Maximoff returns| Avengers_Infinity_War_2018
+  Avengers_Infinity_War_2018 -->|Wanda Maximoff returns| Avengers_Endgame_2019
+  Daredevil_2015 -->|Wilson Fisk / Kingpin returns| Daredevil_S3_2018
+  Defenders_2017 -->|Jessica Jones returns| Daredevil_Born_Again_2025
+  Ant_Man_and_the_Wasp_2018 -->|Ava Starr / Ghost returns| Thunderbolts_2025
+  Doctor_Strange_2016 -->|Wong returns| Avengers_Infinity_War_2018
+  Captain_Marvel_2019 -->|Monica Rambeau returns| WandaVision_2021
+  Captain_America_The_First_Avenger_2011 -->|Bucky Barnes returns| Captain_America_The_Winter_Soldier_2014
+  Captain_America_The_Winter_Soldier_2014 -->|Bucky Barnes returns| Captain_America_Civil_War_2016
+  Incredible_Hulk_2008 -->|Emil Blonsky / Abomination returns| Shang_Chi_2021
+  Avengers_2012 -->|Toomes salvages alien equipment in the aftermath of the Battle of New York| Spider_Man_Homecoming_2017
+  Avengers_2012 -->|Kate witnesses the Battle of New York| Hawkeye_2021
+  Avengers_2012 -->|The Time Heist revisits the Battle of New York| Avengers_Endgame_2019
+  Thor_The_Dark_World_2013 -->|The Time Heist revisits Asgard and the Aether| Avengers_Endgame_2019
+  Guardians_of_the_Galaxy_2014 -->|The Time Heist revisits Quill’s arrival on Morag| Avengers_Endgame_2019
+  Avengers_Endgame_2019 -->|The post-credits scene at Natasha’s grave follows her death in Endgame| Black_Widow_2021
 ```
 
 ## Why some direct links are omitted
@@ -282,9 +308,6 @@ graph LR
 - **Iron Man 2 → The Avengers:** Fury's Avengers Initiative and Natasha's recruitment.
 - **The Avengers → Guardians of the Galaxy:** Thanos returns after his Avengers credits tease.
 - **The Avengers → Captain America: Civil War:** The New York attack is shown in the Accords briefing.
-- **The Avengers → Avengers: Endgame:** The Time Heist revisits the Battle of New York.
-- **Thor: The Dark World → Avengers: Endgame:** The Time Heist revisits Jane and the Aether on Asgard.
-- **Guardians of the Galaxy → Avengers: Endgame:** The Time Heist revisits Quill on Morag.
 - **The Avengers → Avengers: Age of Ultron:** Loki's scepter reappears in HYDRA's hands.
 - **Captain America: Civil War → Ant-Man and the Wasp:** Scott is under house arrest for his role in the airport fight.
 - **Ant-Man and the Wasp → Ant-Man and the Wasp: Quantumania:** Janet's missing years in the Quantum Realm are revealed.
@@ -293,7 +316,6 @@ graph LR
 - **Spider-Man → Spider-Man: No Way Home:** Willem Dafoe's Green Goblin returns.
 - **Spider-Man 2 → Spider-Man: No Way Home:** Alfred Molina's Doctor Octopus returns.
 - **The Amazing Spider-Man → Spider-Man: No Way Home:** Curt Connors returns as the Lizard.
-- **The Avengers → Hawkeye:** Kate's opening flashback revisits the Battle of New York.
 - **Doctor Strange → Doctor Strange in the Multiverse of Madness:** Christine Palmer returns, including an alternate incarnation.
 - **The Incredible Hulk → She-Hulk: Attorney at Law:** Blonsky's earlier fight with Hulk comes up in his parole case.
 - **Daredevil → Daredevil: Born Again:** Matt, Fisk, Foggy, and Karen return from the original series.
@@ -317,11 +339,11 @@ graph LR
 
 </details>
 
-- **Peter’s sequel and Matt’s branch:** *Brand New Day* follows *No Way Home* directly for Peter. *She-Hulk* is a separate stop for Matt, not Peter. Matt’s later *Born Again* appearance and Wong’s *Multiverse of Madness* → *She-Hulk* appearances are still in their character trails, without wiring those series as intermediate steps in Peter’s sequel.
+- **Peter’s sequel and Matt’s branch:** *Brand New Day* directly follows *No Way Home* for Peter. *She-Hulk* is a separate stop for Matt, not Peter.
 
 ## Character trails
 
-Each trail follows one character, separately from the wider story routes. A trail lists appearances, not separate wires. If the wider map already reaches the next title, the map shows the longer route even when the character is absent from an intermediate title. These are audited trails, not an exhaustive cast index. Specific flashbacks and alternate versions are marked as such.
+Each trail follows one character, separately from the wider story routes. A trail lists actual appearances or an explicitly marked story bridge. A longer route through unrelated titles does not remove a character’s next appearance. These are audited trails, not an exhaustive cast index. Specific flashbacks and alternate versions are marked as such.
 
 - **Peter Parker / Spider-Man (MCU):** *Civil War* → *Homecoming* → *Infinity War* → *Endgame* → *Far From Home* → *No Way Home* → *Brand New Day*. The Ant-Man credits revisit the Snap, but Peter does not appear in that film.
 - **Tommy Maximoff / Tommy Shepherd:** *WandaVision* → *Agatha All Along* → *VisionQuest*. Billy helps Tommy find a new body in Agatha; VisionQuest follows Tommy Shepherd. No intervening film is confirmed.
@@ -358,24 +380,31 @@ END_ATLAS_TRAILS -->
 
 <details><summary>Additional callbacks whose direct wires are omitted</summary>
 
-- **Avengers: Age of Ultron → Captain America: Civil War:** Sokovia's destruction is shown in the Accords briefing.
-- **She-Hulk: Attorney at Law → Spider-Man: Brand New Day:** Bruce Banner returns.
-- **Shang-Chi and the Legend of the Ten Rings → She-Hulk: Attorney at Law:** Wong and Blonsky's fight is explained at the parole hearing.
-- **WandaVision → VisionQuest:** White Vision's story resumes after Westview.
-- **Avengers: Age of Ultron → Black Panther:** Klaue returns with a prosthetic arm after Ultron severed his.
-- **Jessica Jones → The Defenders:** Jessica returns to investigate the Hand; the Luke Cage branch tracks Luke, not Jessica.
-- **Captain America: Civil War → Avengers: Infinity War:** Wanda Maximoff returns.
-- **Avengers: Infinity War → Avengers: Endgame:** Wanda Maximoff returns.
-- **Daredevil Seasons 1–2 → Daredevil Season 3:** Wilson Fisk / Kingpin returns.
-- **The Defenders → Daredevil: Born Again:** Jessica Jones returns.
-- **Ant-Man and the Wasp → Thunderbolts*:** Ava Starr / Ghost returns.
-- **Doctor Strange → Avengers: Infinity War:** Wong returns.
-- **Captain Marvel → WandaVision:** Monica Rambeau returns.
-- **Captain America: The First Avenger → Captain America: The Winter Soldier:** Bucky Barnes returns.
-- **Captain America: The Winter Soldier → Captain America: Civil War:** Bucky Barnes returns.
-- **The Incredible Hulk → Shang-Chi and the Legend of the Ten Rings:** Emil Blonsky / Abomination returns.
 
 </details>
+
+## Event trails
+
+- **Battle of New York:** *The Avengers* → *Iron Man 3*. Tony’s nightmares and panic attacks revisit the invasion.
+- **Battle of New York:** *The Avengers* → *Spider-Man: Homecoming*. The opening flashes back to Adrian Toomes salvaging Chitauri technology.
+- **Battle of New York:** *The Avengers* → *Hawkeye*. Kate Bishop sees Hawkeye during the 2012 invasion.
+- **New York Time Heist:** *The Avengers* → *Avengers: Endgame* → *Loki*. The Avengers revisit 2012, and their Time Heist gives a variant Loki a chance to escape.
+- **Asgard Time Heist:** *Thor: The Dark World* → *Avengers: Endgame*. Thor and Rocket return to 2013 Asgard to retrieve the Aether.
+- **Morag Time Heist:** *Guardians of the Galaxy* → *Avengers: Endgame*. Rhodey and Nebula return to Morag to retrieve the Power Stone.
+- **Sokovia and the Accords:** *Avengers: Age of Ultron* → *Captain America: Civil War*. Sokovia’s destruction appears in the briefing on the Accords.
+- **The Snap and the Blip:** *Avengers: Infinity War* → *Avengers: Endgame* → *Spider-Man: Far From Home*. The Snap is revisited from Clint’s perspective, reversed in Endgame, and explained in Far From Home.
+- **Scott stranded in the Quantum Realm:** *Ant-Man and the Wasp* → *Avengers: Endgame*. Scott’s isolation in the credits leads to his escape and the Time Heist plan.
+- **Peter’s public unmasking and the memory spell:** *Spider-Man: Far From Home* → *Spider-Man: No Way Home* → *Spider-Man: Brand New Day*. Mysterio exposes Peter; Strange casts the spell; Brand New Day follows its consequences.
+- **Blonsky’s cage fight:** *Shang-Chi and the Legend of the Ten Rings* → *She-Hulk: Attorney at Law*. She-Hulk revisits Wong and Blonsky’s cage fight during the parole case.
+- **Celestial Island and adamantium:** *Eternals* → *Captain America: Brave New World*. The remains of Tiamut become Celestial Island, where adamantium is discovered.
+- **The Time Stone:** *Doctor Strange* → *Avengers: Infinity War*. The Time Stone from the Dormammu bargain returns in Strange’s fight against Thanos.
+- **Bucky’s refuge in Wakanda:** *Captain America: Civil War* → *Black Panther* → *Avengers: Infinity War*. Bucky takes refuge in Wakanda, is seen there in the credits, and joins its defense.
+- **Natasha’s death and Yelena’s search:** *Avengers: Endgame* → *Black Widow* → *Hawkeye*. Natasha’s death occurs in Endgame; Black Widow’s post-credits scene at her grave starts Yelena’s pursuit of Clint.
+- **The revised X-Men timeline:** *X-Men: Days of Future Past* → *X-Men: Apocalypse*. The 1973 intervention sets up the revised timeline in which Apocalypse occurs.
+
+<!-- ATLAS_EVENTS
+[{"name":"Battle of New York","ids":["Avengers_2012","Iron_Man_3_2013"],"note":"Tony’s nightmares and panic attacks revisit the invasion.","kind":"event"},{"name":"Battle of New York","ids":["Avengers_2012","Spider_Man_Homecoming_2017"],"note":"The opening flashes back to Adrian Toomes salvaging Chitauri technology.","kind":"event"},{"name":"Battle of New York","ids":["Avengers_2012","Hawkeye_2021"],"note":"Kate Bishop sees Hawkeye during the 2012 invasion.","kind":"event"},{"name":"New York Time Heist","ids":["Avengers_2012","Avengers_Endgame_2019","Loki_2021"],"note":"The Avengers revisit 2012, and their Time Heist gives a variant Loki a chance to escape.","kind":"event"},{"name":"Asgard Time Heist","ids":["Thor_The_Dark_World_2013","Avengers_Endgame_2019"],"note":"Thor and Rocket return to 2013 Asgard to retrieve the Aether.","kind":"event"},{"name":"Morag Time Heist","ids":["Guardians_of_the_Galaxy_2014","Avengers_Endgame_2019"],"note":"Rhodey and Nebula return to Morag to retrieve the Power Stone.","kind":"event"},{"name":"Sokovia and the Accords","ids":["Avengers_Age_of_Ultron_2015","Captain_America_Civil_War_2016"],"note":"Sokovia’s destruction appears in the briefing on the Accords.","kind":"event"},{"name":"The Snap and the Blip","ids":["Avengers_Infinity_War_2018","Avengers_Endgame_2019","Spider_Man_Far_From_Home_2019"],"note":"The Snap is revisited from Clint’s perspective, reversed in Endgame, and explained in Far From Home.","kind":"event"},{"name":"Scott stranded in the Quantum Realm","ids":["Ant_Man_and_the_Wasp_2018","Avengers_Endgame_2019"],"note":"Scott’s isolation in the credits leads to his escape and the Time Heist plan.","kind":"event"},{"name":"Peter’s public unmasking and the memory spell","ids":["Spider_Man_Far_From_Home_2019","Spider_Man_No_Way_Home_2021","Spider_Man_Brand_New_Day_2026"],"note":"Mysterio exposes Peter; Strange casts the spell; Brand New Day follows its consequences.","kind":"event"},{"name":"Blonsky’s cage fight","ids":["Shang_Chi_2021","She_Hulk_2022"],"note":"She-Hulk revisits Wong and Blonsky’s cage fight during the parole case.","kind":"event"},{"name":"Celestial Island and adamantium","ids":["Eternals_2021","Captain_America_Brave_New_World_2025"],"note":"The remains of Tiamut become Celestial Island, where adamantium is discovered.","kind":"event"},{"name":"The Time Stone","ids":["Doctor_Strange_2016","Avengers_Infinity_War_2018"],"note":"The Time Stone from the Dormammu bargain returns in Strange’s fight against Thanos.","kind":"event"},{"name":"Bucky’s refuge in Wakanda","ids":["Captain_America_Civil_War_2016","Black_Panther_2018","Avengers_Infinity_War_2018"],"note":"Bucky takes refuge in Wakanda, is seen there in the credits, and joins its defense.","kind":"event"},{"name":"Natasha’s death and Yelena’s search","ids":["Avengers_Endgame_2019","Black_Widow_2021","Hawkeye_2021"],"note":"Natasha’s death occurs in Endgame; Black Widow’s post-credits scene at her grave starts Yelena’s pursuit of Clint.","kind":"event"},{"name":"The revised X-Men timeline","ids":["XMen_Days_of_Future_Past_2014","XMen_Apocalypse_2016"],"note":"The 1973 intervention sets up the revised timeline in which Apocalypse occurs.","kind":"event"}]
+END_ATLAS_EVENTS -->
 
 ## Upcoming MCU films
 
