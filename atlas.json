@@ -1677,818 +1677,666 @@
     "Incredible_Hulk_2008": {
       "image": "https://upload.wikimedia.org/wikipedia/en/a/aa/Hulk_%28circa_2019%29.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#6ea96f",
-      "source": "https://en.wikipedia.org/wiki/The_Incredible_Hulk",
       "width": 245,
       "height": 342
     },
     "Thor_Ragnarok_2017": {
       "image": "https://upload.wikimedia.org/wikipedia/en/7/7d/Thor_Ragnarok_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#f6a443",
-      "source": "https://en.wikipedia.org/wiki/Thor%3A_Ragnarok",
       "width": 220,
       "height": 326
     },
     "Black_Panther_2018": {
       "image": "https://upload.wikimedia.org/wikipedia/en/d/d6/Black_Panther_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#597d98",
-      "source": "https://en.wikipedia.org/wiki/Black_Panther_%28film%29",
       "width": 220,
       "height": 326
     },
     "Avengers_Infinity_War_2018": {
       "image": "https://upload.wikimedia.org/wikipedia/en/4/4d/Avengers_Infinity_War_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#c1775d",
-      "source": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
       "width": 220,
       "height": 326
     },
     "Ant_Man_and_the_Wasp_2018": {
       "image": "https://upload.wikimedia.org/wikipedia/en/2/2c/Ant-Man_and_the_Wasp_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#ea765b",
-      "source": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp",
       "width": 220,
       "height": 326
     },
     "Captain_Marvel_2019": {
       "image": "https://upload.wikimedia.org/wikipedia/en/4/4e/Captain_Marvel_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#d4544b",
-      "source": "https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29",
       "width": 220,
       "height": 326
     },
     "Avengers_Endgame_2019": {
       "image": "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#6a57b3",
-      "source": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame",
       "width": 220,
       "height": 326
     },
     "Spider_Man_Far_From_Home_2019": {
       "image": "https://upload.wikimedia.org/wikipedia/en/b/bd/Spider-Man_Far_From_Home_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#5b7287",
-      "source": "https://en.wikipedia.org/wiki/Spider-Man%3A_Far_From_Home",
       "width": 220,
       "height": 326
     },
     "Eternals_2021": {
       "image": "https://upload.wikimedia.org/wikipedia/en/9/9b/Eternals_%28film%29_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#bdac8d",
-      "source": "https://en.wikipedia.org/wiki/Eternals_%28film%29",
       "width": 250,
       "height": 370
     },
     "The_Marvels_2023": {
       "image": "https://upload.wikimedia.org/wikipedia/en/7/7a/The_Marvels_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#747ea4",
-      "source": "https://en.wikipedia.org/wiki/The_Marvels",
       "width": 238,
       "height": 353
     },
     "Avengers_Doomsday_2026": {
       "image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#759072",
-      "source": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
       "width": 250,
       "height": 371
     },
     "XMen_Origins_Wolverine_2009": {
       "image": "https://upload.wikimedia.org/wikipedia/en/0/08/X-Men_Origins_Wolverine_theatrical_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#ba876c",
-      "source": "https://en.wikipedia.org/wiki/X-Men_Origins%3A_Wolverine",
       "width": 250,
       "height": 371
     },
     "XMen_2000": {
       "image": "https://upload.wikimedia.org/wikipedia/en/8/81/X-MenfilmPoster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#6c7286",
-      "source": "https://en.wikipedia.org/wiki/X-Men_%28film%29",
       "width": 248,
       "height": 368
     },
     "XMen_Dark_Phoenix_2019": {
       "image": "https://upload.wikimedia.org/wikipedia/en/9/9e/Dark_Phoenix_%28film%29.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#c6675c",
-      "source": "https://en.wikipedia.org/wiki/X-Men%3A_Dark_Phoenix",
       "width": 250,
       "height": 370
     },
     "Logan_2017": {
       "image": "https://upload.wikimedia.org/wikipedia/en/3/37/Logan_2017_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#a89285",
-      "source": "https://en.wikipedia.org/wiki/Logan_%28film%29",
       "width": 220,
       "height": 326
     },
     "Deadpool_2016": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/23/Deadpool_%282016_poster%29.png/250px-Deadpool_%282016_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#ae4e5b",
-      "source": "https://en.wikipedia.org/wiki/Deadpool_%28film%29",
       "width": 250,
       "height": 375
     },
     "Deadpool_2_2018": {
       "image": "https://upload.wikimedia.org/wikipedia/en/c/cf/Deadpool_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
       "accent": "#d68959",
-      "source": "https://en.wikipedia.org/wiki/Deadpool_2",
       "width": 220,
       "height": 326
     },
     "Fantastic_Four_2005": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/Fantastic_Four_poster.jpg/250px-Fantastic_Four_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#996c64",
-      "source": "https://en.wikipedia.org/wiki/Fantastic_Four_%282005_film%29",
       "width": 250,
       "height": 369
     },
     "Fantastic_Four_2015": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f4/Fantastic_Four_2015_poster.jpg/250px-Fantastic_Four_2015_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#7f8991",
-      "source": "https://en.wikipedia.org/wiki/Fantastic_Four_%282015_film%29",
       "width": 250,
       "height": 369
     },
     "Ms_Marvel_2022": {
       "image": "https://lumiere-a.akamaihd.net/v1/images/p_disneyplusoriginals_msmarvel_poster_rebrand_c4087ae0.png",
       "accent": "#6a619c",
-      "source": "https://lumiere-a.akamaihd.net/v1/images/p_disneyplusoriginals_msmarvel_poster_rebrand_c4087ae0.png",
       "width": 1080,
-      "height": 1620,
-      "credit": "Poster source"
+      "height": 1620
     },
     "Daredevil_2015": {
       "image": "https://image.tmdb.org/t/p/w342/k42lIJoY1bWTNUYERJIYjY4LXkb.jpg",
       "accent": "#b9798b",
-      "source": "https://image.tmdb.org/t/p/w342/k42lIJoY1bWTNUYERJIYjY4LXkb.jpg",
       "width": 342,
-      "height": 513,
-      "credit": "Poster source"
+      "height": 513
     },
     "Venom_The_Last_Dance_2024": {
       "image": "https://images.metahub.space/poster/small/tt16366836/img",
       "accent": "#795f58",
-      "source": "https://images.metahub.space/poster/small/tt16366836/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Amazing_Spider_Man_2012": {
       "image": "https://m.media-amazon.com/images/M/MV5BNjFkOTdkZDQtZGEwZC00NTcwLThjNDgtYmU3MzlhMjJhZjYxXkEyXkFqcGc%40._V1_.jpg",
       "accent": "#4a6d7f",
-      "source": "https://m.media-amazon.com/images/M/MV5BNjFkOTdkZDQtZGEwZC00NTcwLThjNDgtYmU3MzlhMjJhZjYxXkEyXkFqcGc%40._V1_.jpg",
-      "credit": "Poster source",
       "width": 640,
       "height": 960
     },
     "Iron_Man_2008": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Iron_Man_%282008_film%29_poster.jpg/250px-Iron_Man_%282008_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#3d546d",
-      "source": "https://en.wikipedia.org/wiki/Iron_Man_%282008_film%29",
       "width": 250,
       "height": 369
     },
     "Iron_Man_2_2010": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ed/Iron_Man_2_poster.jpg/250px-Iron_Man_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#6790a0",
-      "source": "https://en.wikipedia.org/wiki/Iron_Man_2",
       "width": 250,
       "height": 369
     },
     "Thor_2011": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/95/Thor_%28film%29_poster.jpg/250px-Thor_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#5f798c",
-      "source": "https://en.wikipedia.org/wiki/Thor_%28film%29",
       "width": 250,
       "height": 369
     },
     "Captain_America_The_First_Avenger_2011": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/37/Captain_America_The_First_Avenger_poster.jpg/250px-Captain_America_The_First_Avenger_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#c97c5f",
-      "source": "https://en.wikipedia.org/wiki/Captain_America%3A_The_First_Avenger",
       "width": 250,
       "height": 369
     },
     "Avengers_2012": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8a/The_Avengers_%282012_film%29_poster.jpg/250px-The_Avengers_%282012_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#72a2aa",
-      "source": "https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29",
       "width": 250,
       "height": 369
     },
     "Iron_Man_3_2013": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/19/Iron_Man_3_poster.jpg/250px-Iron_Man_3_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#3c5f62",
-      "source": "https://en.wikipedia.org/wiki/Iron_Man_3",
       "width": 250,
       "height": 370
     },
     "Thor_The_Dark_World_2013": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7f/Thor_The_Dark_World_poster.jpg/250px-Thor_The_Dark_World_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#546974",
-      "source": "https://en.wikipedia.org/wiki/Thor%3A_The_Dark_World",
       "width": 250,
       "height": 369
     },
     "Captain_America_The_Winter_Soldier_2014": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9e/Captain_America_The_Winter_Soldier_poster.jpg/250px-Captain_America_The_Winter_Soldier_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#454e54",
-      "source": "https://en.wikipedia.org/wiki/Captain_America%3A_The_Winter_Soldier",
       "width": 250,
       "height": 369
     },
     "Guardians_of_the_Galaxy_2014": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/33/Guardians_of_the_Galaxy_%28film%29_poster.jpg/250px-Guardians_of_the_Galaxy_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#7492b2",
-      "source": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_%28film%29",
       "width": 250,
       "height": 369
     },
     "Avengers_Age_of_Ultron_2015": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/Avengers_Age_of_Ultron_poster.jpg/250px-Avengers_Age_of_Ultron_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#8d5b5c",
-      "source": "https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron",
       "width": 250,
       "height": 369
     },
     "Ant_Man_2015": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/Ant-Man_%28film%29_poster.jpg/250px-Ant-Man_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#80a7c1",
-      "source": "https://en.wikipedia.org/wiki/Ant-Man_%28film%29",
       "width": 250,
       "height": 369
     },
     "Captain_America_Civil_War_2016": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/53/Captain_America_Civil_War_poster.jpg/250px-Captain_America_Civil_War_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#674647",
-      "source": "https://en.wikipedia.org/wiki/Captain_America%3A_Civil_War",
       "width": 250,
       "height": 369
     },
     "Doctor_Strange_2016": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a1/Doctor_Strange_%282016_film%29_poster.jpg/250px-Doctor_Strange_%282016_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#7287a2",
-      "source": "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29",
       "width": 250,
       "height": 369
     },
     "Guardians_of_the_Galaxy_Vol2_2017": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/32/Guardians_of_the_Galaxy_Vol._2_poster.jpg/250px-Guardians_of_the_Galaxy_Vol._2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#db8d6f",
-      "source": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
       "width": 250,
       "height": 371
     },
     "Spider_Man_Homecoming_2017": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f9/Spider-Man_Homecoming_poster.jpg/250px-Spider-Man_Homecoming_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#c54047",
-      "source": "https://en.wikipedia.org/wiki/Spider-Man%3A_Homecoming",
       "width": 250,
       "height": 369
     },
     "Black_Widow_2021": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e9/Black_Widow_%282021_film%29_poster.jpg/250px-Black_Widow_%282021_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#9a776f",
-      "source": "https://en.wikipedia.org/wiki/Black_Widow_%282021_film%29",
       "width": 250,
       "height": 371
     },
     "Shang_Chi_2021": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/74/Shang-Chi_and_the_Legend_of_the_Ten_Rings_poster.jpeg/250px-Shang-Chi_and_the_Legend_of_the_Ten_Rings_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#548298",
-      "source": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings",
       "width": 250,
       "height": 371
     },
     "Spider_Man_No_Way_Home_2021": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/00/Spider-Man_No_Way_Home_poster.jpg/250px-Spider-Man_No_Way_Home_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#c48e84",
-      "source": "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
       "width": 250,
       "height": 375
     },
     "Doctor_Strange_Multiverse_of_Madness_2022": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/17/Doctor_Strange_in_the_Multiverse_of_Madness_poster.jpg/250px-Doctor_Strange_in_the_Multiverse_of_Madness_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#6a4544",
-      "source": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
       "width": 250,
       "height": 371
     },
     "Thor_Love_and_Thunder_2022": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/88/Thor_Love_and_Thunder_poster.jpeg/250px-Thor_Love_and_Thunder_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#505f8e",
-      "source": "https://en.wikipedia.org/wiki/Thor%3A_Love_and_Thunder",
       "width": 250,
       "height": 370
     },
     "Black_Panther_Wakanda_Forever_2022": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/Black_Panther_Wakanda_Forever_poster.jpg/250px-Black_Panther_Wakanda_Forever_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#525f62",
-      "source": "https://en.wikipedia.org/wiki/Black_Panther%3A_Wakanda_Forever",
       "width": 250,
       "height": 370
     },
     "Ant_Man_and_the_Wasp_Quantumania_2023": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/30/Ant-Man_and_the_Wasp_Quantumania_poster.jpg/250px-Ant-Man_and_the_Wasp_Quantumania_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#5889b1",
-      "source": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp%3A_Quantumania",
       "width": 250,
       "height": 372
     },
     "Guardians_of_the_Galaxy_Vol3_2023": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/74/Guardians_of_the_Galaxy_Vol._3_poster.jpg/250px-Guardians_of_the_Galaxy_Vol._3_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#51407a",
-      "source": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
       "width": 250,
       "height": 371
     },
     "Deadpool_3_2024": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4c/Deadpool_%26_Wolverine_poster.jpg/250px-Deadpool_%26_Wolverine_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#c8aa76",
-      "source": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
       "width": 250,
       "height": 371
     },
     "Captain_America_Brave_New_World_2025": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/Captain_America_Brave_New_World_poster.jpg/250px-Captain_America_Brave_New_World_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#db6156",
-      "source": "https://en.wikipedia.org/wiki/Captain_America%3A_Brave_New_World",
       "width": 250,
       "height": 371
     },
     "Thunderbolts_2025": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/90/Thunderbolts%2A_poster.jpg/250px-Thunderbolts%2A_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#e3d892",
-      "source": "https://en.wikipedia.org/wiki/Thunderbolts%2A",
       "width": 250,
       "height": 370
     },
     "Fantastic_Four_MCU_2025": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/13/The_Fantastic_Four_First_Steps_poster.jpg/250px-The_Fantastic_Four_First_Steps_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#5b9fbe",
-      "source": "https://en.wikipedia.org/wiki/The_Fantastic_Four%3A_First_Steps",
       "width": 250,
       "height": 370
     },
     "Spider_Man_Brand_New_Day_2026": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Spider-Man_Brand_New_Day_poster.jpg/250px-Spider-Man_Brand_New_Day_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#85393e",
-      "source": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
       "width": 250,
       "height": 375
     },
     "Avengers_Secret_Wars_2027": {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/250px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#d66741",
-      "source": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
       "width": 250,
       "height": 106
     },
     "X2_2003": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3e/X2_poster.jpg/250px-X2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#919dae",
-      "source": "https://en.wikipedia.org/wiki/X2_%28film%29",
       "width": 250,
       "height": 369
     },
     "XMen_The_Last_Stand_2006": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/13/X-Men_The_Last_Stand_2006_theatrical_poster.jpg/250px-X-Men_The_Last_Stand_2006_theatrical_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#40515b",
-      "source": "https://en.wikipedia.org/wiki/X-Men%3A_The_Last_Stand",
       "width": 250,
       "height": 363
     },
     "XMen_First_Class_2011": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/55/X-MenFirstClassMoviePoster.jpg/250px-X-MenFirstClassMoviePoster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#7da6bb",
-      "source": "https://en.wikipedia.org/wiki/X-Men%3A_First_Class",
       "width": 250,
       "height": 371
     },
     "XMen_Days_of_Future_Past_2014": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0c/X-Men_Days_of_Future_Past_poster.jpg/250px-X-Men_Days_of_Future_Past_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#ecc68c",
-      "source": "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past",
       "width": 250,
       "height": 370
     },
     "The_Wolverine_2013": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/74/The_Wolverine_posterUS.jpg/250px-The_Wolverine_posterUS.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#445e71",
-      "source": "https://en.wikipedia.org/wiki/The_Wolverine_%28film%29",
       "width": 250,
       "height": 359
     },
     "XMen_Apocalypse_2016": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/X-Men_-_Apocalypse.jpg/250px-X-Men_-_Apocalypse.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#859ea8",
-      "source": "https://en.wikipedia.org/wiki/X-Men%3A_Apocalypse",
       "width": 250,
       "height": 371
     },
     "Fantastic_Four_Rise_2007": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e6/Fantastic_Four_2_Poster.jpg/250px-Fantastic_Four_2_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#c16e48",
-      "source": "https://en.wikipedia.org/wiki/Fantastic_Four%3A_Rise_of_the_Silver_Surfer",
       "width": 250,
       "height": 358
     },
     "WandaVision_2021": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/20/WandaVision_logo.png/250px-WandaVision_logo.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#583637",
-      "source": "https://en.wikipedia.org/wiki/WandaVision",
       "width": 250,
       "height": 144
     },
     "Falcon_and_Winter_Soldier_2021": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/The_Falcon_and_the_Winter_Soldier_logo.png/250px-The_Falcon_and_the_Winter_Soldier_logo.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#896162",
-      "source": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier",
       "width": 250,
       "height": 140
     },
     "Loki_2021": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4e/Loki_%28TV_series%29_logo.png/250px-Loki_%28TV_series%29_logo.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#495f40",
-      "source": "https://en.wikipedia.org/wiki/Loki_%28TV_series%29",
       "width": 250,
       "height": 140
     },
     "Loki_Season_2_2023": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4b/Loki_season_2_poster.jpg/250px-Loki_season_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#8a9f94",
-      "source": "https://en.wikipedia.org/wiki/Loki_season_2",
       "width": 250,
       "height": 371
     },
     "What_If_2021": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b6/What_If...%3F_%28TV_series%29_logo.png/250px-What_If...%3F_%28TV_series%29_logo.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#cb6867",
-      "source": "https://en.wikipedia.org/wiki/What_If...%3F_%28TV_series%29",
       "width": 250,
       "height": 140
     },
     "What_If_Season_2_2023": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b4/What_If...%3F_season_2_poster.jpeg/250px-What_If...%3F_season_2_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#b7505d",
-      "source": "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
       "width": 250,
       "height": 375
     },
     "Hawkeye_2021": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7a/Hawkeye_%28miniseries%29_logo.png/250px-Hawkeye_%28miniseries%29_logo.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#ecdc73",
-      "source": "https://en.wikipedia.org/wiki/Hawkeye_%28miniseries%29",
       "width": 250,
       "height": 140
     },
     "Moon_Knight_2022": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a8/Moon_Knight_%28miniseries%29_logo.jpg/250px-Moon_Knight_%28miniseries%29_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#5c5252",
-      "source": "https://en.wikipedia.org/wiki/Moon_Knight_%28miniseries%29",
       "width": 250,
       "height": 140
     },
     "She_Hulk_2022": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/32/She-Hulk_Attorney_at_Law_logo.jpg/250px-She-Hulk_Attorney_at_Law_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#6cc463",
-      "source": "https://en.wikipedia.org/wiki/She-Hulk%3A_Attorney_at_Law",
       "width": 250,
       "height": 141
     },
     "Werewolf_by_Night_2022": {
       "image": "https://images.metahub.space/poster/small/tt15318872/img",
       "accent": "#917261",
-      "source": "https://images.metahub.space/poster/small/tt15318872/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Secret_Invasion_2023": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/91/Secret_Invasion_%28miniseries%29_logo.jpg/250px-Secret_Invasion_%28miniseries%29_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#363a3c",
-      "source": "https://en.wikipedia.org/wiki/Secret_Invasion_%28miniseries%29",
       "width": 250,
       "height": 98
     },
     "I_Am_Groot_2022": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f7/I_Am_Groot_logo.jpeg/250px-I_Am_Groot_logo.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#73db3c",
-      "source": "https://en.wikipedia.org/wiki/I_Am_Groot",
       "width": 250,
       "height": 140
     },
     "Echo_2024": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/99/Echo_%28miniseries%29_logo.jpg/250px-Echo_%28miniseries%29_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#363636",
-      "source": "https://en.wikipedia.org/wiki/Echo_%28miniseries%29",
       "width": 250,
       "height": 137
     },
     "Punisher_2017": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fc/Punisher_%28TV_series%29_logo.jpg/250px-Punisher_%28TV_series%29_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#3c3d40",
-      "source": "https://en.wikipedia.org/wiki/The_Punisher_%28TV_series%29",
       "width": 250,
       "height": 141
     },
     "Daredevil_Born_Again_2025": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Daredevil_Born_Again_logo.jpeg/250px-Daredevil_Born_Again_logo.jpeg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#aa4137",
-      "source": "https://en.wikipedia.org/wiki/Daredevil%3A_Born_Again",
       "width": 250,
       "height": 125
     },
     "Punisher_One_Last_Kill_2026": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a0/The_Punisher_One_Last_Kill_poster.jpg/250px-The_Punisher_One_Last_Kill_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
       "accent": "#454849",
-      "source": "https://en.wikipedia.org/wiki/The_Punisher%3A_One_Last_Kill",
       "width": 250,
       "height": 370
     },
     "Guardians_Holiday_Special_2022": {
       "image": "https://images.metahub.space/poster/small/tt13623136/img",
       "accent": "#cc6e60",
-      "source": "https://images.metahub.space/poster/small/tt13623136/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Venom_2018": {
       "image": "https://images.metahub.space/poster/small/tt1270797/img",
       "accent": "#66768c",
-      "source": "https://images.metahub.space/poster/small/tt1270797/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Venom_Let_There_Be_Carnage_2021": {
       "image": "https://images.metahub.space/poster/small/tt7097896/img",
       "accent": "#4d83a6",
-      "source": "https://images.metahub.space/poster/small/tt7097896/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Morbius_2022": {
       "image": "https://live.metahub.space/poster/medium/tt5108870/img",
       "accent": "#5b7673",
-      "source": "https://live.metahub.space/poster/medium/tt5108870/img",
-      "credit": "Poster source",
       "width": 500,
       "height": 750
     },
     "Spider_Man_2002": {
       "image": "https://images.metahub.space/poster/small/tt0145487/img",
       "accent": "#dfa770",
-      "source": "https://images.metahub.space/poster/small/tt0145487/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Spider_Man_2_2004": {
       "image": "https://images.metahub.space/poster/small/tt0316654/img",
       "accent": "#d48b6e",
-      "source": "https://images.metahub.space/poster/small/tt0316654/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Spider_Man_3_2007": {
       "image": "https://images.metahub.space/poster/small/tt0413300/img",
       "accent": "#e9d6ac",
-      "source": "https://images.metahub.space/poster/small/tt0413300/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Amazing_Spider_Man_2_2014": {
       "image": "https://images.metahub.space/poster/small/tt1872181/img",
       "accent": "#7ebfdf",
-      "source": "https://images.metahub.space/poster/small/tt1872181/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Agents_of_SHIELD_2013": {
       "image": "https://images.metahub.space/poster/small/tt2364582/img",
       "accent": "#4877a0",
-      "source": "https://images.metahub.space/poster/small/tt2364582/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Agent_Carter_2015": {
       "image": "https://images.metahub.space/poster/small/tt3475734/img",
       "accent": "#b8947a",
-      "source": "https://images.metahub.space/poster/small/tt3475734/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Jessica_Jones_2015": {
       "image": "https://images.metahub.space/poster/small/tt2357547/img",
       "accent": "#d67970",
-      "source": "https://images.metahub.space/poster/small/tt2357547/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 444
     },
     "Luke_Cage_2016": {
       "image": "https://images.metahub.space/poster/small/tt3322314/img",
       "accent": "#bda178",
-      "source": "https://images.metahub.space/poster/small/tt3322314/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Slingshot_2016": {
       "image": "https://images.metahub.space/poster/small/tt6313900/img",
       "accent": "#903a36",
-      "source": "https://images.metahub.space/poster/small/tt6313900/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Iron_Fist_2017": {
       "image": "https://images.metahub.space/poster/small/tt3322310/img",
       "accent": "#aa9377",
-      "source": "https://images.metahub.space/poster/small/tt3322310/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Defenders_2017": {
       "image": "https://images.metahub.space/poster/small/tt4230076/img",
       "accent": "#ffffff",
-      "source": "https://images.metahub.space/poster/small/tt4230076/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 445
     },
     "Inhumans_2017": {
       "image": "https://images.metahub.space/poster/small/tt4154858/img",
       "accent": "#9a524d",
-      "source": "https://images.metahub.space/poster/small/tt4154858/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Runaways_2017": {
       "image": "https://images.metahub.space/poster/small/tt1236246/img",
       "accent": "#936e7b",
-      "source": "https://images.metahub.space/poster/small/tt1236246/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Cloak_and_Dagger_2018": {
       "image": "https://images.metahub.space/poster/small/tt5614844/img",
       "accent": "#7c9b7d",
-      "source": "https://images.metahub.space/poster/small/tt5614844/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 441
     },
     "XMen_97_2024": {
       "image": "https://images.metahub.space/poster/small/tt16026746/img",
       "accent": "#3996c3",
-      "source": "https://images.metahub.space/poster/small/tt16026746/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Agatha_All_Along_2024": {
       "image": "https://images.metahub.space/poster/small/tt15571732/img",
       "accent": "#696491",
-      "source": "https://images.metahub.space/poster/small/tt15571732/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Friendly_Neighborhood_Spider_Man_2025": {
       "image": "https://images.metahub.space/poster/small/tt16027074/img",
       "accent": "#bba671",
-      "source": "https://images.metahub.space/poster/small/tt16027074/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Ironheart_2025": {
       "image": "https://images.metahub.space/poster/small/tt13623126/img",
       "accent": "#cc4542",
-      "source": "https://images.metahub.space/poster/small/tt13623126/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Eyes_of_Wakanda_2025": {
       "image": "https://images.metahub.space/poster/small/tt13968252/img",
       "accent": "#644462",
-      "source": "https://images.metahub.space/poster/small/tt13968252/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Marvel_Zombies_2025": {
       "image": "https://images.metahub.space/poster/small/tt16027014/img",
       "accent": "#b57f5c",
-      "source": "https://images.metahub.space/poster/small/tt16027014/img",
-      "credit": "Cinemeta poster",
       "width": 300,
       "height": 450
     },
     "Wonder_Man_2026": {
       "image": "https://resizing.flixster.com/4LnJ7Kp7Ub02Xc4Y_g34JaV3q-Q%3D/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU0YWIwMDItYWViMS00ZTI2LWFmMjktM2IwMDY3NDJmNDliLmpwZw%3D%3D",
       "accent": "#938274",
-      "source": "https://resizing.flixster.com/4LnJ7Kp7Ub02Xc4Y_g34JaV3q-Q%3D/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYjU0YWIwMDItYWViMS00ZTI2LWFmMjktM2IwMDY3NDJmNDliLmpwZw%3D%3D",
-      "credit": "Poster source",
       "width": 1086,
       "height": 1609
     },
     "What_If_Season_3_2024": {
       "image": "https://d23.com/app/uploads/2024/11/GcHpl3QasAEo16d.jpg",
       "accent": "#7391b7",
-      "source": "https://d23.com/the-latest-marvel-trailers-sneak-peak-at-avatar-fire-and-ash-and-much-more-d23-brazil-a-disney-experience/",
-      "credit": "Artwork source",
       "width": 1180,
       "height": 1475
     },
     "VisionQuest_2026": {
       "image": "https://www.laughingplace.com/uploads/media/2026/05/VisionQuest.png",
       "accent": "#756f7e",
-      "source": "https://www.laughingplace.com/uploads/media/2026/05/VisionQuest.png",
-      "credit": "Poster source",
       "width": 1920,
       "height": 1080
     },
     "XMen_Animated_1992": {
       "image": "https://image.tmdb.org/t/p/w342/3NrwmTEaVt521oKgLbsm9LdzBlb.jpg",
       "accent": "#785b7f",
-      "source": "https://image.tmdb.org/t/p/w342/3NrwmTEaVt521oKgLbsm9LdzBlb.jpg",
-      "credit": "Poster source",
       "width": 342,
       "height": 513
     },
     "WHIH_Newsfront_2015": {
       "image": "https://image.tmdb.org/t/p/w342/uF1TusdraRmlJzrI61INuXBEZl7.jpg",
       "accent": "#466a8a",
-      "source": "https://image.tmdb.org/t/p/w342/uF1TusdraRmlJzrI61INuXBEZl7.jpg",
-      "credit": "Poster source",
       "width": 342,
       "height": 513
     },
     "Daily_Bugle_2019": {
       "image": "https://pics.filmaffinity.com/the_daily_bugle-196637936-large.jpg",
       "accent": "#4f714d",
-      "source": "https://pics.filmaffinity.com/the_daily_bugle-196637936-large.jpg",
-      "credit": "Poster source",
       "width": 800,
       "height": 1200
     },
     "Daredevil_S3_2018": {
       "image": "https://image.tmdb.org/t/p/w342/jrJ5XjTC2NUH78p8uBVruxh7czw.jpg",
       "accent": "#ff526f",
-      "source": "https://image.tmdb.org/t/p/w342/jrJ5XjTC2NUH78p8uBVruxh7czw.jpg",
       "width": 342,
-      "height": 503,
-      "credit": "Poster source"
+      "height": 503
     },
     "All_Hail_The_King_2014": {
       "image": "https://image.tmdb.org/t/p/w342/iL5l1Mf03bKwGye1ueDXhbaJLxi.jpg",
       "accent": "#aadc55",
-      "source": "https://image.tmdb.org/t/p/w342/iL5l1Mf03bKwGye1ueDXhbaJLxi.jpg",
       "width": 342,
-      "height": 456,
-      "credit": "Poster source"
+      "height": 456
     },
     "I_Am_Groot_First_Steps_2022": {
       "image": "https://m.media-amazon.com/images/M/MV5BZWI5NDZiNTYtYjI5Yy00MTNlLWI2ZjktMWFlNDMyYmQ5YTE3XkEyXkFqcGc%40._V1_.jpg",
       "accent": "#93bd53",
-      "source": "https://m.media-amazon.com/images/M/MV5BZWI5NDZiNTYtYjI5Yy00MTNlLWI2ZjktMWFlNDMyYmQ5YTE3XkEyXkFqcGc%40._V1_.jpg",
       "width": 1879,
-      "height": 2818,
-      "credit": "Poster source"
+      "height": 2818
     },
     "Spider_Man_Into_the_Spider_Verse_2018": {
       "image": "https://images.metahub.space/poster/medium/tt4633694/img",
       "accent": "#df405a",
-      "source": "https://images.metahub.space/poster/medium/tt4633694/img",
-      "credit": "Poster via Cinemeta",
       "width": 500,
       "height": 750
     },
     "Spider_Man_Across_the_Spider_Verse_2023": {
       "image": "https://images.metahub.space/poster/medium/tt9362722/img",
       "accent": "#f04d95",
-      "source": "https://images.metahub.space/poster/medium/tt9362722/img",
-      "credit": "Poster via Cinemeta",
       "width": 500,
       "height": 750
     },
     "Spider_Man_Beyond_the_Spider_Verse_2027": {
       "image": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p24809346_v_v11_aa.jpg",
       "accent": "#9f66ee",
-      "source": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p24809346_v_v11_aa.jpg",
-      "credit": "Poster source",
       "width": 1280,
       "height": 1920
     }

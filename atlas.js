@@ -82,7 +82,7 @@ function select(id,move=true){
  const panel=$('detail');panel.hidden=false;panel.replaceChildren();const head=make('div',null,'detail-head'),close=make('button','×');close.id='close';close.setAttribute('aria-label','Close selected title');close.onclick=()=>{panel.hidden=true;active=null;history.replaceState(null,'',location.pathname+location.search);paint()};head.append(make('h2',n.title),close);panel.append(head,make('p',meta(n)));
  const actions=make('div',null,'actions');
  const imdb=make('a','Find on IMDb');imdb.href='https://www.imdb.com/find/?s=tt&q='+encodeURIComponent(n.title+' '+n.year.slice(0,4));imdb.target='_blank';imdb.rel='noopener';actions.append(imdb);
- if(posters[id]?.source){const link=make('a',posters[id].credit||'Poster source');link.href=posters[id].source;link.target='_blank';link.rel='noopener';actions.append(link)}panel.append(actions);
+ panel.append(actions);
  const edges=around(id);panel.append(make('h3','Connections · '+edges.length));const ul=make('ul');
  for(const e of edges){const other=e.from===id?e.to:e.from,li=make('li'),b=make('button',model.nodes.get(other).title);b.onclick=()=>select(other);li.append(b,make('small',e.label));ul.append(li)}
  if(!edges.length)panel.append(make('p','No connections are listed for this title yet.'));else panel.append(ul);
@@ -131,7 +131,6 @@ $('findmovie').addEventListener('submit',e=>{
   const data=await response.json();
   model=readAtlas(data);posters=data.posters??{};
   $('sync').textContent='Showing the deployed Atlas data.';
-  $('poster-note').textContent='Poster sources are credited per title. Unavailable artwork uses title cards.';
   const target=location.hash.slice(1);const deepLink=model.nodes.has(target);
   if(deepLink)$('detail').hidden=false;
   render();
