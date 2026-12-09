@@ -250,12 +250,13 @@ graph LR
   Spider_Man_Far_From_Home_2019 -->|The companion broadcasts follow Jameson's Spider-Man exposé| Daily_Bugle_2019
 
   %% Character continuity bridges
+  Spider_Man_No_Way_Home_2021 -->|Strange’s memory spell still shapes Peter’s life four years later| Spider_Man_Brand_New_Day_2026
+  Spider_Man_No_Way_Home_2021 -->|Matt Murdock later appears as Jennifer’s opposing counsel and as Daredevil| She_Hulk_2022
   Captain_America_Civil_War_2016 -->|T’Chaka’s death changes Wakanda’s succession; the credits revisit Bucky’s refuge| Black_Panther_2018
   Black_Panther_2018 -->|Bucky returns from his Wakandan refuge and joins the defense| Avengers_Infinity_War_2018
   WandaVision_2021 -->|Agatha breaks Wanda’s spell; Billy returns and helps Tommy find a new body| Agatha_All_Along_2024
   Defenders_2017 -->|Matt survives the Midland Circle collapse and returns to Hell’s Kitchen| Daredevil_S3_2018
   Daredevil_S3_2018 -->|Matt Murdock returns as Peter Parker’s lawyer| Spider_Man_No_Way_Home_2021
-  She_Hulk_2022 -->|Matt returns to a lead role in Hell’s Kitchen| Daredevil_Born_Again_2025
   Agatha_All_Along_2024 -->|Billy helps his twin find a new body; VisionQuest follows Tommy Shepherd| VisionQuest_2026
   Iron_Man_3_2013 -->|Trevor is interviewed in prison after the Mandarin hoax| All_Hail_The_King_2014
   All_Hail_The_King_2014 -->|Trevor returns as Wenwu’s prisoner after the Ten Rings break him out| Shang_Chi_2021
@@ -265,7 +266,6 @@ graph LR
   Avengers_Age_of_Ultron_2015 -->|Sam Wilson returns at the Avengers facility and fights Scott| Ant_Man_2015
   Avengers_Endgame_2019 -->|Bruce Banner and Carol Danvers return in the mid-credits scene| Shang_Chi_2021
   Shang_Chi_2021 -->|Carol Danvers returns in the credits after appearing in Shang-Chi| Ms_Marvel_2022
-  Doctor_Strange_Multiverse_of_Madness_2022 -->|Wong returns, now called on for Jennifer’s legal cases| She_Hulk_2022
   Shang_Chi_2021 -->|Wong returns| Spider_Man_No_Way_Home_2021
   Iron_Man_3_2013 -->|Bruce Banner / Hulk returns| Avengers_Age_of_Ultron_2015
 ```
@@ -317,6 +317,8 @@ graph LR
 
 </details>
 
+- **Peter’s sequel and Matt’s branch:** *Brand New Day* follows *No Way Home* directly for Peter. *She-Hulk* is a separate stop for Matt, not Peter. Matt’s later *Born Again* appearance and Wong’s *Multiverse of Madness* → *She-Hulk* appearances are still in their character trails, without wiring those series as intermediate steps in Peter’s sequel.
+
 ## Character trails
 
 Each trail follows one character, separately from the wider story routes. A trail lists appearances, not separate wires. If the wider map already reaches the next title, the map shows the longer route even when the character is absent from an intermediate title. These are audited trails, not an exhaustive cast index. Specific flashbacks and alternate versions are marked as such.
@@ -360,8 +362,6 @@ END_ATLAS_TRAILS -->
 - **She-Hulk: Attorney at Law → Spider-Man: Brand New Day:** Bruce Banner returns.
 - **Shang-Chi and the Legend of the Ten Rings → She-Hulk: Attorney at Law:** Wong and Blonsky's fight is explained at the parole hearing.
 - **WandaVision → VisionQuest:** White Vision's story resumes after Westview.
-- **Spider-Man: No Way Home → Spider-Man: Brand New Day:** Doctor Strange’s memory spell still shapes Peter’s life four years later.
-- **Spider-Man: No Way Home → She-Hulk: Attorney at Law:** Matt Murdock returns in Los Angeles as a lawyer and as Daredevil.
 - **Avengers: Age of Ultron → Black Panther:** Klaue returns with a prosthetic arm after Ultron severed his.
 - **Jessica Jones → The Defenders:** Jessica returns to investigate the Hand; the Luke Cage branch tracks Luke, not Jessica.
 - **Captain America: Civil War → Avengers: Infinity War:** Wanda Maximoff returns.
