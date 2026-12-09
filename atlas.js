@@ -3,13 +3,13 @@ const $=id=>document.getElementById(id), svgNS='http://www.w3.org/2000/svg';
 const palette=['#ff687d','#7cc8ed','#ffb16c','#67d6bb','#c69df6','#f1ca62'];
 let model, posters={}, posterSizes=new Map(), visible=[], drawn=[], active=null, dims={w:1,h:1}, view={k:1,x:0,y:0}, positions=new Map(), moved=false;
 function readAtlas(data){
- if(data?.schemaVersion!==1||!Array.isArray(data.titles)||!Array.isArray(data.connections)||!Array.isArray(data.characterTrails)||!Array.isArray(data.eventTrails))throw Error('Invalid Atlas data');
- const {titles,connections,characterTrails:trails,eventTrails:events}=data;
+ if(data?.schemaVersion!==1||!Array.isArray(data.titles)||!Array.isArray(data.connections))throw Error('Invalid Atlas data');
+ const {titles,connections}=data;
  const nodes=new Map(titles.map(n=>[n.id,n]));
  if(!nodes.size||nodes.size!==titles.length||!connections.length||connections.some(e=>!nodes.has(e.from)||!nodes.has(e.to)||typeof e.label!=='string'))throw Error('Invalid Atlas graph');
- for(const t of [...trails,...events])if(!Array.isArray(t.ids)||t.ids.length<2||t.ids.some(id=>!nodes.has(id)))throw Error('Invalid Atlas trail');
- // Connections are authored in atlas.json. Trails are display notes only.
- return {nodes,edges:connections,trails,events};
+ const notes=rows=>Array.isArray(rows)?rows.filter(t=>t&&typeof t.name==='string'&&typeof t.note==='string'&&Array.isArray(t.ids)&&t.ids.length>=2&&t.ids.every(id=>nodes.has(id))):[];
+ // Display notes are optional and never change the authored graph.
+ return {nodes,edges:connections,trails:notes(data.characterTrails),events:notes(data.eventTrails)};
 }
 const fallColor=n=>palette[n.phase ? (n.phase-1)%6 : [...n.id].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
 const color=n=>posters[n.id]?.accent||fallColor(n);
