@@ -1,0 +1,3354 @@
+{
+  "schemaVersion": 1,
+  "title": "MCU Connection Atlas",
+  "titles": [
+    {
+      "id": "Iron_Man_2008",
+      "title": "Iron Man",
+      "year": "2008",
+      "phase": 1,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Incredible_Hulk_2008",
+      "title": "The Incredible Hulk",
+      "year": "2008",
+      "phase": 1,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Iron_Man_2_2010",
+      "title": "Iron Man 2",
+      "year": "2010",
+      "phase": 1,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Thor_2011",
+      "title": "Thor",
+      "year": "2011",
+      "phase": 1,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Captain_America_The_First_Avenger_2011",
+      "title": "Captain America: The First Avenger",
+      "year": "2011",
+      "phase": 1,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Avengers_2012",
+      "title": "The Avengers",
+      "year": "2012",
+      "phase": 1,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Iron_Man_3_2013",
+      "title": "Iron Man 3",
+      "year": "2013",
+      "phase": 2,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Thor_The_Dark_World_2013",
+      "title": "Thor: The Dark World",
+      "year": "2013",
+      "phase": 2,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Captain_America_The_Winter_Soldier_2014",
+      "title": "Captain America: The Winter Soldier",
+      "year": "2014",
+      "phase": 2,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Guardians_of_the_Galaxy_2014",
+      "title": "Guardians of the Galaxy",
+      "year": "2014",
+      "phase": 2,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Avengers_Age_of_Ultron_2015",
+      "title": "Avengers: Age of Ultron",
+      "year": "2015",
+      "phase": 2,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Ant_Man_2015",
+      "title": "Ant-Man",
+      "year": "2015",
+      "phase": 2,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Captain_America_Civil_War_2016",
+      "title": "Captain America: Civil War",
+      "year": "2016",
+      "phase": 3,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Doctor_Strange_2016",
+      "title": "Doctor Strange",
+      "year": "2016",
+      "phase": 3,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Guardians_of_the_Galaxy_Vol2_2017",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "year": "2017",
+      "phase": 3,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Spider_Man_Homecoming_2017",
+      "title": "Spider-Man: Homecoming",
+      "year": "2017",
+      "phase": 3,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Thor_Ragnarok_2017",
+      "title": "Thor: Ragnarok",
+      "year": "2017",
+      "phase": 3,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Black_Panther_2018",
+      "title": "Black Panther",
+      "year": "2018",
+      "phase": 3,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Avengers_Infinity_War_2018",
+      "title": "Avengers: Infinity War",
+      "year": "2018",
+      "phase": 3,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Ant_Man_and_the_Wasp_2018",
+      "title": "Ant-Man and the Wasp",
+      "year": "2018",
+      "phase": 3,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Captain_Marvel_2019",
+      "title": "Captain Marvel",
+      "year": "2019",
+      "phase": 3,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Avengers_Endgame_2019",
+      "title": "Avengers: Endgame",
+      "year": "2019",
+      "phase": 3,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Spider_Man_Far_From_Home_2019",
+      "title": "Spider-Man: Far From Home",
+      "year": "2019",
+      "phase": 3,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Black_Widow_2021",
+      "title": "Black Widow",
+      "year": "2021",
+      "phase": 4,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Shang_Chi_2021",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "year": "2021",
+      "phase": 4,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Eternals_2021",
+      "title": "Eternals",
+      "year": "2021",
+      "phase": 4,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Spider_Man_No_Way_Home_2021",
+      "title": "Spider-Man: No Way Home",
+      "year": "2021",
+      "phase": 4,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Doctor_Strange_Multiverse_of_Madness_2022",
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "year": "2022",
+      "phase": 4,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Thor_Love_and_Thunder_2022",
+      "title": "Thor: Love and Thunder",
+      "year": "2022",
+      "phase": 4,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Black_Panther_Wakanda_Forever_2022",
+      "title": "Black Panther: Wakanda Forever",
+      "year": "2022",
+      "phase": 4,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Ant_Man_and_the_Wasp_Quantumania_2023",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "year": "2023",
+      "phase": 5,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Guardians_of_the_Galaxy_Vol3_2023",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "year": "2023",
+      "phase": 5,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "The_Marvels_2023",
+      "title": "The Marvels",
+      "year": "2023",
+      "phase": 5,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Deadpool_3_2024",
+      "title": "Deadpool & Wolverine",
+      "year": "2024",
+      "phase": 5,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Captain_America_Brave_New_World_2025",
+      "title": "Captain America: Brave New World",
+      "year": "2025",
+      "phase": 5,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Thunderbolts_2025",
+      "title": "Thunderbolts*",
+      "year": "2025",
+      "phase": 5,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Fantastic_Four_MCU_2025",
+      "title": "The Fantastic Four: First Steps",
+      "year": "2025",
+      "phase": 6,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Spider_Man_Brand_New_Day_2026",
+      "title": "Spider-Man: Brand New Day",
+      "year": "2026",
+      "phase": 6,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Avengers_Doomsday_2026",
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "phase": 6,
+      "upcoming": true,
+      "isMovie": true
+    },
+    {
+      "id": "Avengers_Secret_Wars_2027",
+      "title": "Avengers: Secret Wars",
+      "year": "2027",
+      "phase": 6,
+      "upcoming": true,
+      "isMovie": true
+    },
+    {
+      "id": "XMen_Origins_Wolverine_2009",
+      "title": "X-Men Origins: Wolverine",
+      "year": "2009",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "XMen_2000",
+      "title": "X-Men",
+      "year": "2000",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "X2_2003",
+      "title": "X2: X-Men United",
+      "year": "2003",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "XMen_The_Last_Stand_2006",
+      "title": "X-Men: The Last Stand",
+      "year": "2006",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "XMen_First_Class_2011",
+      "title": "X-Men: First Class",
+      "year": "2011",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "XMen_Days_of_Future_Past_2014",
+      "title": "X-Men: Days of Future Past",
+      "year": "2014",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "The_Wolverine_2013",
+      "title": "The Wolverine",
+      "year": "2013",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "XMen_Apocalypse_2016",
+      "title": "X-Men: Apocalypse",
+      "year": "2016",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "XMen_Dark_Phoenix_2019",
+      "title": "X-Men: Dark Phoenix",
+      "year": "2019",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Logan_2017",
+      "title": "Logan",
+      "year": "2017",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Deadpool_2016",
+      "title": "Deadpool",
+      "year": "2016",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Deadpool_2_2018",
+      "title": "Deadpool 2",
+      "year": "2018",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Fantastic_Four_2005",
+      "title": "Fantastic Four",
+      "year": "2005",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Fantastic_Four_Rise_2007",
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "year": "2007",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Fantastic_Four_2015",
+      "title": "Fantastic Four",
+      "year": "2015",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "WandaVision_2021",
+      "title": "WandaVision",
+      "year": "2021",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Falcon_and_Winter_Soldier_2021",
+      "title": "The Falcon and the Winter Soldier",
+      "year": "2021",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Loki_2021",
+      "title": "Loki",
+      "year": "2021",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Loki_Season_2_2023",
+      "title": "Loki Season 2",
+      "year": "2023",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "What_If_2021",
+      "title": "What If...?",
+      "year": "2021",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "What_If_Season_2_2023",
+      "title": "What If...? Season 2",
+      "year": "2023",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Hawkeye_2021",
+      "title": "Hawkeye",
+      "year": "2021",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Moon_Knight_2022",
+      "title": "Moon Knight",
+      "year": "2022",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Ms_Marvel_2022",
+      "title": "Ms. Marvel",
+      "year": "2022",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "She_Hulk_2022",
+      "title": "She-Hulk: Attorney at Law",
+      "year": "2022",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Werewolf_by_Night_2022",
+      "title": "Werewolf by Night",
+      "year": "2022",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Secret_Invasion_2023",
+      "title": "Secret Invasion",
+      "year": "2023",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "I_Am_Groot_First_Steps_2022",
+      "title": "I Am Groot: Groot’s First Steps",
+      "year": "2022",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "I_Am_Groot_2022",
+      "title": "I Am Groot: Later Shorts",
+      "year": "2022–2023",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Echo_2024",
+      "title": "Echo",
+      "year": "2024",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Daredevil_2015",
+      "title": "Daredevil Seasons 1–2",
+      "year": "2015–2016",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Daredevil_S3_2018",
+      "title": "Daredevil Season 3",
+      "year": "2018",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Punisher_2017",
+      "title": "The Punisher",
+      "year": "2017–2019",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Daredevil_Born_Again_2025",
+      "title": "Daredevil: Born Again",
+      "year": "2025–",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Punisher_One_Last_Kill_2026",
+      "title": "The Punisher: One Last Kill",
+      "year": "2026",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Guardians_Holiday_Special_2022",
+      "title": "The Guardians of the Galaxy Holiday Special",
+      "year": "2022",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "All_Hail_The_King_2014",
+      "title": "Marvel One-Shot: All Hail the King",
+      "year": "2014",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Agents_of_SHIELD_2013",
+      "title": "Agents of S.H.I.E.L.D.",
+      "year": "2013–2020",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Agent_Carter_2015",
+      "title": "Agent Carter",
+      "year": "2015–2016",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Jessica_Jones_2015",
+      "title": "Jessica Jones",
+      "year": "2015–2019",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Luke_Cage_2016",
+      "title": "Luke Cage",
+      "year": "2016–2018",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Slingshot_2016",
+      "title": "Agents of S.H.I.E.L.D.: Slingshot",
+      "year": "2016",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Iron_Fist_2017",
+      "title": "Iron Fist",
+      "year": "2017–2018",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Defenders_2017",
+      "title": "The Defenders",
+      "year": "2017",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Inhumans_2017",
+      "title": "Inhumans",
+      "year": "2017",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Runaways_2017",
+      "title": "Runaways",
+      "year": "2017–2019",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Cloak_and_Dagger_2018",
+      "title": "Cloak & Dagger",
+      "year": "2018–2019",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "XMen_Animated_1992",
+      "title": "X-Men: The Animated Series",
+      "year": "1992–1997",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "XMen_97_2024",
+      "title": "X-Men ’97",
+      "year": "2024–",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Agatha_All_Along_2024",
+      "title": "Agatha All Along",
+      "year": "2024",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "What_If_Season_3_2024",
+      "title": "What If...? Season 3",
+      "year": "2024",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Friendly_Neighborhood_Spider_Man_2025",
+      "title": "Your Friendly Neighborhood Spider-Man",
+      "year": "2025–",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Ironheart_2025",
+      "title": "Ironheart",
+      "year": "2025",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Eyes_of_Wakanda_2025",
+      "title": "Eyes of Wakanda",
+      "year": "2025",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Marvel_Zombies_2025",
+      "title": "Marvel Zombies",
+      "year": "2025",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Wonder_Man_2026",
+      "title": "Wonder Man",
+      "year": "2026–",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "VisionQuest_2026",
+      "title": "VisionQuest",
+      "year": "2026",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "WHIH_Newsfront_2015",
+      "title": "WHIH Newsfront",
+      "year": "2015–2016",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Daily_Bugle_2019",
+      "title": "The Daily Bugle",
+      "year": "2019–2022",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Venom_2018",
+      "title": "Venom",
+      "year": "2018",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Venom_Let_There_Be_Carnage_2021",
+      "title": "Venom: Let There Be Carnage",
+      "year": "2021",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Venom_The_Last_Dance_2024",
+      "title": "Venom: The Last Dance",
+      "year": "2024",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Morbius_2022",
+      "title": "Morbius",
+      "year": "2022",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Spider_Man_2002",
+      "title": "Spider-Man",
+      "year": "2002",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Spider_Man_2_2004",
+      "title": "Spider-Man 2",
+      "year": "2004",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Spider_Man_3_2007",
+      "title": "Spider-Man 3",
+      "year": "2007",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Amazing_Spider_Man_2012",
+      "title": "The Amazing Spider-Man",
+      "year": "2012",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Amazing_Spider_Man_2_2014",
+      "title": "The Amazing Spider-Man 2",
+      "year": "2014",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Spider_Man_Into_the_Spider_Verse_2018",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": "2018",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Spider_Man_Across_the_Spider_Verse_2023",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": "2023",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Spider_Man_Beyond_the_Spider_Verse_2027",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "year": "2027",
+      "phase": 0,
+      "upcoming": true,
+      "isMovie": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "Iron_Man_2008",
+      "to": "Iron_Man_2_2010",
+      "label": "Tony's public identity reveal is replayed for Ivan Vanko"
+    },
+    {
+      "from": "Iron_Man_2_2010",
+      "to": "Thor_2011",
+      "label": "Coulson's New Mexico hammer tease pays off"
+    },
+    {
+      "from": "Thor_2011",
+      "to": "Avengers_2012",
+      "label": "Loki returns after falling from the Bifrost"
+    },
+    {
+      "from": "Incredible_Hulk_2008",
+      "to": "Avengers_2012",
+      "label": "Bruce's Harlem incident is recalled"
+    },
+    {
+      "from": "Captain_America_The_First_Avenger_2011",
+      "to": "Avengers_2012",
+      "label": "Steve wakes in the present and the Tesseract resurfaces"
+    },
+    {
+      "from": "Avengers_2012",
+      "to": "Iron_Man_3_2013",
+      "label": "Tony's trauma from the Battle of New York"
+    },
+    {
+      "from": "Avengers_2012",
+      "to": "Thor_The_Dark_World_2013",
+      "label": "Loki answers for the attack on Earth"
+    },
+    {
+      "from": "Avengers_2012",
+      "to": "Captain_America_The_Winter_Soldier_2014",
+      "label": "Fury cites the Battle of New York when explaining Project Insight"
+    },
+    {
+      "from": "Thor_The_Dark_World_2013",
+      "to": "Guardians_of_the_Galaxy_2014",
+      "label": "The Collector returns; the Aether and Power Stone are distinct"
+    },
+    {
+      "from": "Thor_The_Dark_World_2013",
+      "to": "Thor_Ragnarok_2017",
+      "label": "Loki's impersonation of Odin is exposed"
+    },
+    {
+      "from": "Avengers_Age_of_Ultron_2015",
+      "to": "Thor_Ragnarok_2017",
+      "label": "Hulk returns after leaving Earth in the Quinjet"
+    },
+    {
+      "from": "Doctor_Strange_2016",
+      "to": "Thor_Ragnarok_2017",
+      "label": "Strange and Thor's Sanctum meeting from the credits"
+    },
+    {
+      "from": "Captain_Marvel_2019",
+      "to": "Avengers_Endgame_2019",
+      "label": "Carol answers Fury's pager and joins the Avengers"
+    },
+    {
+      "from": "Captain_America_The_Winter_Soldier_2014",
+      "to": "Avengers_Age_of_Ultron_2015",
+      "label": "HYDRA's scepter and the Maximoff twins return after the credits tease"
+    },
+    {
+      "from": "Thor_Ragnarok_2017",
+      "to": "Avengers_Infinity_War_2018",
+      "label": "Thanos intercepts the Asgardian refugees after the credits encounter"
+    },
+    {
+      "from": "Guardians_of_the_Galaxy_2014",
+      "to": "Guardians_of_the_Galaxy_Vol2_2017",
+      "label": "The team formed in Vol. 1 takes on Ego in Vol. 2"
+    },
+    {
+      "from": "Ant_Man_2015",
+      "to": "Captain_America_Civil_War_2016",
+      "label": "Falcon's encounter with Scott pays off when he recruits him"
+    },
+    {
+      "from": "Avengers_Infinity_War_2018",
+      "to": "Ant_Man_and_the_Wasp_2018",
+      "label": "The Snap strands Scott in the Quantum Realm"
+    },
+    {
+      "from": "Ant_Man_and_the_Wasp_2018",
+      "to": "Avengers_Endgame_2019",
+      "label": "Scott returns from being stranded in the Quantum Realm"
+    },
+    {
+      "from": "Avengers_Endgame_2019",
+      "to": "Ant_Man_and_the_Wasp_Quantumania_2023",
+      "label": "Scott recounts helping save the universe in his memoir; his family’s story continues"
+    },
+    {
+      "from": "Black_Panther_2018",
+      "to": "Black_Panther_Wakanda_Forever_2022",
+      "label": "Killmonger returns in Shuri's ancestral-plane vision"
+    },
+    {
+      "from": "Avengers_Endgame_2019",
+      "to": "Thor_Love_and_Thunder_2022",
+      "label": "Thor leaves with the reunited Guardians and joins their missions"
+    },
+    {
+      "from": "Thor_Love_and_Thunder_2022",
+      "to": "Guardians_Holiday_Special_2022",
+      "label": "Thor parts ways with the team; the Guardians’ next story finds them based on Knowhere"
+    },
+    {
+      "from": "Avengers_Endgame_2019",
+      "to": "Guardians_of_the_Galaxy_Vol3_2023",
+      "label": "The 2014 Gamora returns as a Ravager; Quill’s original Gamora did not come back"
+    },
+    {
+      "from": "Guardians_Holiday_Special_2022",
+      "to": "Guardians_of_the_Galaxy_Vol3_2023",
+      "label": "The Guardians' Knowhere home and Mantis's relationship with Quill carry over"
+    },
+    {
+      "from": "Eternals_2021",
+      "to": "Captain_America_Brave_New_World_2025",
+      "label": "Tiamut's remains become Celestial Island, the source of adamantium"
+    },
+    {
+      "from": "Falcon_and_Winter_Soldier_2021",
+      "to": "Captain_America_Brave_New_World_2025",
+      "label": "Sam's Captain America mantle, Joaquín Torres, and Isaiah Bradley return"
+    },
+    {
+      "from": "Guardians_of_the_Galaxy_2014",
+      "to": "I_Am_Groot_First_Steps_2022",
+      "label": "The potted Baby Groot from the credits takes his first steps"
+    },
+    {
+      "from": "I_Am_Groot_First_Steps_2022",
+      "to": "Guardians_of_the_Galaxy_Vol2_2017",
+      "label": "Baby Groot is already out of his pot when Vol. 2 begins"
+    },
+    {
+      "from": "Guardians_of_the_Galaxy_Vol2_2017",
+      "to": "I_Am_Groot_2022",
+      "label": "Baby Groot’s later adventures happen after the main story, before the teenage-Groot credits scene"
+    },
+    {
+      "from": "I_Am_Groot_2022",
+      "to": "Avengers_Infinity_War_2018",
+      "label": "Baby Groot grows into the teen who joins Rocket and Thor on the way to Wakanda"
+    },
+    {
+      "from": "Guardians_of_the_Galaxy_Vol2_2017",
+      "to": "Avengers_Infinity_War_2018",
+      "label": "Gamora and Nebula's history with Thanos comes to a head"
+    },
+    {
+      "from": "Captain_America_Civil_War_2016",
+      "to": "Spider_Man_Homecoming_2017",
+      "label": "Peter's video diary revisits the airport battle"
+    },
+    {
+      "from": "Spider_Man_Homecoming_2017",
+      "to": "Avengers_Infinity_War_2018",
+      "label": "Tony deploys the Iron Spider armor Peter previously declined"
+    },
+    {
+      "from": "Avengers_Endgame_2019",
+      "to": "Spider_Man_Far_From_Home_2019",
+      "label": "The students memorialize Tony and the Avengers, and explain the Blip"
+    },
+    {
+      "from": "Spider_Man_Far_From_Home_2019",
+      "to": "Spider_Man_No_Way_Home_2021",
+      "label": "The news rebroadcasts Mysterio exposing Peter"
+    },
+    {
+      "from": "Spider_Man_Homecoming_2017",
+      "to": "Morbius_2022",
+      "label": "Adrian Toomes returns in the credits; the transfer is unexplained"
+    },
+    {
+      "from": "Spider_Man_No_Way_Home_2021",
+      "to": "Doctor_Strange_Multiverse_of_Madness_2022",
+      "label": "Strange and Wong refer to the Spider-Man incident"
+    },
+    {
+      "from": "Daredevil_2015",
+      "to": "Punisher_2017",
+      "label": "Frank Castle gets his own story after appearing in Daredevil season 2"
+    },
+    {
+      "from": "Punisher_2017",
+      "to": "Daredevil_Born_Again_2025",
+      "label": "Frank Castle returns and confronts the use of his symbol"
+    },
+    {
+      "from": "Daredevil_Born_Again_2025",
+      "to": "Punisher_One_Last_Kill_2026",
+      "label": "Frank's solo special follows his return"
+    },
+    {
+      "from": "Punisher_One_Last_Kill_2026",
+      "to": "Spider_Man_Brand_New_Day_2026",
+      "label": "Frank Castle returns as the Punisher"
+    },
+    {
+      "from": "Thunderbolts_2025",
+      "to": "Spider_Man_Brand_New_Day_2026",
+      "label": "Yelena Belova returns as Black Widow"
+    },
+    {
+      "from": "Spider_Man_2002",
+      "to": "Spider_Man_2_2004",
+      "label": "Norman appears to Harry, who discovers the Goblin equipment"
+    },
+    {
+      "from": "Spider_Man_2_2004",
+      "to": "Spider_Man_3_2007",
+      "label": "Harry takes up his father's Goblin legacy"
+    },
+    {
+      "from": "Spider_Man_3_2007",
+      "to": "Spider_Man_No_Way_Home_2021",
+      "label": "Tobey’s Peter remembers losing Harry; Flint Marko also returns"
+    },
+    {
+      "from": "Amazing_Spider_Man_2012",
+      "to": "Amazing_Spider_Man_2_2014",
+      "label": "Peter is haunted by his promise to Captain Stacy"
+    },
+    {
+      "from": "Amazing_Spider_Man_2_2014",
+      "to": "Spider_Man_No_Way_Home_2021",
+      "label": "Andrew's Peter recalls Gwen's death, and Electro returns"
+    },
+    {
+      "from": "Venom_2018",
+      "to": "Venom_Let_There_Be_Carnage_2021",
+      "label": "The Cletus Kasady credits appearance pays off"
+    },
+    {
+      "from": "Venom_Let_There_Be_Carnage_2021",
+      "to": "Spider_Man_No_Way_Home_2021",
+      "label": "Eddie's universe jump continues in the credits"
+    },
+    {
+      "from": "Spider_Man_No_Way_Home_2021",
+      "to": "Venom_The_Last_Dance_2024",
+      "label": "Eddie's credits-scene return from the MCU is revisited"
+    },
+    {
+      "from": "Spider_Man_Into_the_Spider_Verse_2018",
+      "to": "Spider_Man_Across_the_Spider_Verse_2023",
+      "label": "Miles and Gwen reunite; Peter B. Parker returns"
+    },
+    {
+      "from": "Spider_Man_Across_the_Spider_Verse_2023",
+      "to": "Spider_Man_Beyond_the_Spider_Verse_2027",
+      "label": "Announced continuation: Miles is stranded in the Prowler’s world"
+    },
+    {
+      "from": "Spider_Man_2002",
+      "to": "Spider_Man_Across_the_Spider_Verse_2023",
+      "label": "Archival callback: Tobey’s Peter losing Uncle Ben illustrates Miguel’s canon events"
+    },
+    {
+      "from": "Amazing_Spider_Man_2012",
+      "to": "Spider_Man_Across_the_Spider_Verse_2023",
+      "label": "Archival callback: Andrew’s Peter losing Captain Stacy illustrates Miguel’s canon events"
+    },
+    {
+      "from": "Spider_Man_No_Way_Home_2021",
+      "to": "Spider_Man_Across_the_Spider_Verse_2023",
+      "label": "Dialogue callback: Miguel alludes to Doctor Strange and Peter’s Earth-199999 incident"
+    },
+    {
+      "from": "Spider_Man_Homecoming_2017",
+      "to": "Spider_Man_Across_the_Spider_Verse_2023",
+      "label": "Cameo background: Donald Glover’s Aaron Davis appears here before the live-action Prowler cameo"
+    },
+    {
+      "from": "Venom_Let_There_Be_Carnage_2021",
+      "to": "Spider_Man_Across_the_Spider_Verse_2023",
+      "label": "Cameo callback: the Spot stops at Mrs. Chen’s shop from the Venom films"
+    },
+    {
+      "from": "Avengers_Endgame_2019",
+      "to": "Hawkeye_2021",
+      "label": "Clint's Ronin past and Natasha's sacrifice return"
+    },
+    {
+      "from": "Black_Widow_2021",
+      "to": "Hawkeye_2021",
+      "label": "Yelena follows Val's lead about Clint"
+    },
+    {
+      "from": "Avengers_Endgame_2019",
+      "to": "WandaVision_2021",
+      "label": "Vision's loss frames Wanda's creation of Westview"
+    },
+    {
+      "from": "Avengers_Endgame_2019",
+      "to": "Falcon_and_Winter_Soldier_2021",
+      "label": "Sam grapples with the shield Steve passed to him"
+    },
+    {
+      "from": "Avengers_Endgame_2019",
+      "to": "Loki_2021",
+      "label": "The alternate 2012 Loki's escape with the Tesseract is revisited"
+    },
+    {
+      "from": "Loki_2021",
+      "to": "Ant_Man_and_the_Wasp_Quantumania_2023",
+      "label": "He Who Remains and Kang are variants, not the same individual"
+    },
+    {
+      "from": "Loki_2021",
+      "to": "Deadpool_3_2024",
+      "label": "The TVA and the Void return"
+    },
+    {
+      "from": "WandaVision_2021",
+      "to": "Doctor_Strange_Multiverse_of_Madness_2022",
+      "label": "Wanda's children and the Darkhold return"
+    },
+    {
+      "from": "WandaVision_2021",
+      "to": "The_Marvels_2023",
+      "label": "Monica returns with powers acquired at Westview"
+    },
+    {
+      "from": "Captain_Marvel_2019",
+      "to": "Secret_Invasion_2023",
+      "label": "Talos, Fury, and the search for a home for the Skrulls return"
+    },
+    {
+      "from": "Ms_Marvel_2022",
+      "to": "The_Marvels_2023",
+      "label": "Kamala's bangle and her switch with Carol return"
+    },
+    {
+      "from": "Ms_Marvel_2022",
+      "to": "Marvel_Zombies_2025",
+      "label": "Character background: meet Kamala Khan before following her alternate-universe counterpart"
+    },
+    {
+      "from": "Hawkeye_2021",
+      "to": "The_Marvels_2023",
+      "label": "Kate Bishop returns when Kamala approaches her"
+    },
+    {
+      "from": "Shang_Chi_2021",
+      "to": "What_If_Season_2_2023",
+      "label": "Alternate Wenwu and the Ten Rings in Hela's branch"
+    },
+    {
+      "from": "Hawkeye_2021",
+      "to": "Echo_2024",
+      "label": "Maya's history with Ronin and Fisk is revisited"
+    },
+    {
+      "from": "Echo_2024",
+      "to": "Daredevil_Born_Again_2025",
+      "label": "Fisk's bid for political power follows his credits-scene interest in the mayoral race"
+    },
+    {
+      "from": "Avengers_Infinity_War_2018",
+      "to": "What_If_2021",
+      "label": "Thanos invades in the alternate What If… Zombies?! timeline"
+    },
+    {
+      "from": "XMen_The_Last_Stand_2006",
+      "to": "The_Wolverine_2013",
+      "label": "Logan is haunted by Jean Grey's death"
+    },
+    {
+      "from": "The_Wolverine_2013",
+      "to": "XMen_Days_of_Future_Past_2014",
+      "label": "Xavier and Magneto's airport warning sets up the Sentinel crisis"
+    },
+    {
+      "from": "XMen_First_Class_2011",
+      "to": "XMen_Days_of_Future_Past_2014",
+      "label": "The earlier Xavier-Magneto split is revisited in the 1973 branch"
+    },
+    {
+      "from": "XMen_Origins_Wolverine_2009",
+      "to": "XMen_Apocalypse_2016",
+      "label": "The revised timeline reimagines Wolverine's Weapon X escape"
+    },
+    {
+      "from": "XMen_Days_of_Future_Past_2014",
+      "to": "XMen_Apocalypse_2016",
+      "label": "Quicksilver returns, and his family connection to Magneto pays off"
+    },
+    {
+      "from": "XMen_Apocalypse_2016",
+      "to": "Deadpool_2_2018",
+      "label": "The younger X-Men cast appears in the mansion gag"
+    },
+    {
+      "from": "Logan_2017",
+      "to": "Deadpool_3_2024",
+      "label": "The TVA storyline revisits Logan's 2029 death; Laura returns and Wade recruits a different Wolverine"
+    },
+    {
+      "from": "Deadpool_2016",
+      "to": "Deadpool_2_2018",
+      "label": "Dopinder, Blind Al and the original supporting cast return"
+    },
+    {
+      "from": "Deadpool_2_2018",
+      "to": "Deadpool_3_2024",
+      "label": "Peter and Wade's circle return; Wade is still dealing with Vanessa"
+    },
+    {
+      "from": "XMen_The_Last_Stand_2006",
+      "to": "The_Marvels_2023",
+      "label": "Kelsey Grammer returns as Beast in an alternate universe"
+    },
+    {
+      "from": "XMen_2000",
+      "to": "X2_2003",
+      "label": "Magneto's plastic prison and Stryker's interest in Wolverine's past"
+    },
+    {
+      "from": "X2_2003",
+      "to": "XMen_The_Last_Stand_2006",
+      "label": "Jean returns after her sacrifice at Alkali Lake"
+    },
+    {
+      "from": "Fantastic_Four_2005",
+      "to": "Fantastic_Four_Rise_2007",
+      "label": "Victor's apparent defeat is reversed when he returns as Doom"
+    },
+    {
+      "from": "Fantastic_Four_Rise_2007",
+      "to": "Deadpool_3_2024",
+      "label": "Chris Evans's Johnny Storm from the Fox films returns"
+    },
+    {
+      "from": "Captain_America_The_First_Avenger_2011",
+      "to": "Agent_Carter_2015",
+      "label": "Peggy and Howard Stark return in the postwar SSR"
+    },
+    {
+      "from": "Captain_America_The_Winter_Soldier_2014",
+      "to": "Agents_of_SHIELD_2013",
+      "label": "HYDRA's exposure plays out in the 2014 episode Turn, Turn, Turn"
+    },
+    {
+      "from": "Agents_of_SHIELD_2013",
+      "to": "Slingshot_2016",
+      "label": "Yo-Yo Rodriguez's standalone mission revisits her early S.H.I.E.L.D. service"
+    },
+    {
+      "from": "Jessica_Jones_2015",
+      "to": "Luke_Cage_2016",
+      "label": "Luke gets his own series after his debut in Jessica Jones"
+    },
+    {
+      "from": "Luke_Cage_2016",
+      "to": "Defenders_2017",
+      "label": "Luke returns and teams up with the other Defenders"
+    },
+    {
+      "from": "Iron_Fist_2017",
+      "to": "Defenders_2017",
+      "label": "Danny and Colleen's conflict with the Hand carries over"
+    },
+    {
+      "from": "Daredevil_2015",
+      "to": "Defenders_2017",
+      "label": "Matt and Elektra return in the Hand storyline"
+    },
+    {
+      "from": "Cloak_and_Dagger_2018",
+      "to": "Runaways_2017",
+      "label": "Tandy and Tyrone appear in the 2019 Runaways episode Devil's Torture Chamber"
+    },
+    {
+      "from": "Inhumans_2017",
+      "to": "Doctor_Strange_Multiverse_of_Madness_2022",
+      "label": "Anson Mount returns as an alternate Black Bolt"
+    },
+    {
+      "from": "Spider_Man_Far_From_Home_2019",
+      "to": "VisionQuest_2026",
+      "label": "Tony Stark's E.D.I.T.H. returns"
+    },
+    {
+      "from": "Shang_Chi_2021",
+      "to": "Wonder_Man_2026",
+      "label": "Trevor Slattery returns from his Ta Lo adventure"
+    },
+    {
+      "from": "Black_Panther_Wakanda_Forever_2022",
+      "to": "Ironheart_2025",
+      "label": "Riri Williams returns following her encounter with Wakanda and Talokan"
+    },
+    {
+      "from": "What_If_2021",
+      "to": "What_If_Season_2_2023",
+      "label": "Captain Carter and Strange Supreme return"
+    },
+    {
+      "from": "What_If_Season_2_2023",
+      "to": "What_If_Season_3_2024",
+      "label": "Captain Carter and Kahhori return in the Watchers storyline"
+    },
+    {
+      "from": "What_If_2021",
+      "to": "Marvel_Zombies_2025",
+      "label": "Separate spin-off expands the world from S1E5 What If… Zombies?!; not a direct cliffhanger sequel"
+    },
+    {
+      "from": "XMen_Animated_1992",
+      "to": "XMen_97_2024",
+      "label": "The animated team returns after the original series finale"
+    },
+    {
+      "from": "Ant_Man_and_the_Wasp_Quantumania_2023",
+      "to": "Loki_Season_2_2023",
+      "label": "Victor Timely's credits-scene tease pays off"
+    },
+    {
+      "from": "Avengers_Age_of_Ultron_2015",
+      "to": "WHIH_Newsfront_2015",
+      "label": "The in-universe broadcasts cover the aftermath of Sokovia"
+    },
+    {
+      "from": "Spider_Man_Far_From_Home_2019",
+      "to": "Daily_Bugle_2019",
+      "label": "The companion broadcasts follow Jameson's Spider-Man exposé"
+    },
+    {
+      "from": "Spider_Man_No_Way_Home_2021",
+      "to": "Spider_Man_Brand_New_Day_2026",
+      "label": "Strange’s memory spell still shapes Peter’s life four years later"
+    },
+    {
+      "from": "Spider_Man_No_Way_Home_2021",
+      "to": "She_Hulk_2022",
+      "label": "Matt Murdock later appears as Jennifer’s opposing counsel and as Daredevil"
+    },
+    {
+      "from": "Captain_America_Civil_War_2016",
+      "to": "Black_Panther_2018",
+      "label": "T’Chaka’s death changes Wakanda’s succession; the credits revisit Bucky’s refuge"
+    },
+    {
+      "from": "Black_Panther_2018",
+      "to": "Avengers_Infinity_War_2018",
+      "label": "Bucky returns from his Wakandan refuge and joins the defense"
+    },
+    {
+      "from": "WandaVision_2021",
+      "to": "Agatha_All_Along_2024",
+      "label": "Agatha breaks Wanda’s spell; Billy returns and helps Tommy find a new body"
+    },
+    {
+      "from": "Defenders_2017",
+      "to": "Daredevil_S3_2018",
+      "label": "Matt survives the Midland Circle collapse and returns to Hell’s Kitchen"
+    },
+    {
+      "from": "Daredevil_S3_2018",
+      "to": "Spider_Man_No_Way_Home_2021",
+      "label": "Matt Murdock returns as Peter Parker’s lawyer"
+    },
+    {
+      "from": "Agatha_All_Along_2024",
+      "to": "VisionQuest_2026",
+      "label": "Billy helps his twin find a new body; VisionQuest follows Tommy Shepherd"
+    },
+    {
+      "from": "Iron_Man_3_2013",
+      "to": "All_Hail_The_King_2014",
+      "label": "Trevor is interviewed in prison after the Mandarin hoax"
+    },
+    {
+      "from": "All_Hail_The_King_2014",
+      "to": "Shang_Chi_2021",
+      "label": "Trevor returns as Wenwu’s prisoner after the Ten Rings break him out"
+    },
+    {
+      "from": "Hawkeye_2021",
+      "to": "Thunderbolts_2025",
+      "label": "Yelena returns after confronting Clint over Natasha’s death"
+    },
+    {
+      "from": "Daredevil_S3_2018",
+      "to": "Hawkeye_2021",
+      "label": "Wilson Fisk returns as Kingpin"
+    },
+    {
+      "from": "Captain_America_Brave_New_World_2025",
+      "to": "Thunderbolts_2025",
+      "label": "Bucky returns after his cameo counseling Sam"
+    },
+    {
+      "from": "Avengers_Age_of_Ultron_2015",
+      "to": "Ant_Man_2015",
+      "label": "Sam Wilson returns at the Avengers facility and fights Scott"
+    },
+    {
+      "from": "Avengers_Endgame_2019",
+      "to": "Shang_Chi_2021",
+      "label": "Bruce Banner and Carol Danvers return in the mid-credits scene"
+    },
+    {
+      "from": "Shang_Chi_2021",
+      "to": "Ms_Marvel_2022",
+      "label": "Carol Danvers returns in the credits after appearing in Shang-Chi"
+    },
+    {
+      "from": "Shang_Chi_2021",
+      "to": "Spider_Man_No_Way_Home_2021",
+      "label": "Wong returns"
+    },
+    {
+      "from": "Iron_Man_3_2013",
+      "to": "Avengers_Age_of_Ultron_2015",
+      "label": "Bruce Banner / Hulk returns"
+    },
+    {
+      "from": "Loki_2021",
+      "to": "Loki_Season_2_2023",
+      "label": "The TVA crisis continues directly from the Season 1 finale"
+    },
+    {
+      "from": "Ant_Man_and_the_Wasp_2018",
+      "to": "What_If_2021",
+      "label": "Alternate 2018 rescue: Janet brings the infection back from the Quantum Realm"
+    },
+    {
+      "from": "Incredible_Hulk_2008",
+      "to": "Captain_America_Brave_New_World_2025",
+      "label": "Samuel Sterns returns as the Leader"
+    },
+    {
+      "from": "Avengers_2012",
+      "to": "Agents_of_SHIELD_2013",
+      "label": "Coulson’s death sets up his return and the Season 1 mystery"
+    },
+    {
+      "from": "Spider_Man_2_2004",
+      "to": "Spider_Man_No_Way_Home_2021",
+      "label": "Doctor Octopus is pulled from his Spider-Man 2 story"
+    },
+    {
+      "from": "Amazing_Spider_Man_2012",
+      "to": "Spider_Man_No_Way_Home_2021",
+      "label": "Curt Connors returns as the Lizard"
+    },
+    {
+      "from": "Avengers_Age_of_Ultron_2015",
+      "to": "Captain_America_Civil_War_2016",
+      "label": "Sokovia's destruction is shown in the Accords briefing"
+    },
+    {
+      "from": "She_Hulk_2022",
+      "to": "Spider_Man_Brand_New_Day_2026",
+      "label": "Bruce Banner returns"
+    },
+    {
+      "from": "Shang_Chi_2021",
+      "to": "She_Hulk_2022",
+      "label": "Wong and Blonsky's fight is explained at the parole hearing"
+    },
+    {
+      "from": "WandaVision_2021",
+      "to": "VisionQuest_2026",
+      "label": "White Vision's story resumes after Westview"
+    },
+    {
+      "from": "She_Hulk_2022",
+      "to": "Daredevil_Born_Again_2025",
+      "label": "Matt returns to a lead role in Hell’s Kitchen"
+    },
+    {
+      "from": "Avengers_Age_of_Ultron_2015",
+      "to": "Black_Panther_2018",
+      "label": "Klaue returns with a prosthetic arm after Ultron severed his"
+    },
+    {
+      "from": "Doctor_Strange_Multiverse_of_Madness_2022",
+      "to": "She_Hulk_2022",
+      "label": "Wong returns, now called on for Jennifer’s legal cases"
+    },
+    {
+      "from": "Jessica_Jones_2015",
+      "to": "Defenders_2017",
+      "label": "Jessica returns to investigate the Hand; the Luke Cage branch tracks Luke, not Jessica"
+    },
+    {
+      "from": "Captain_America_Civil_War_2016",
+      "to": "Avengers_Infinity_War_2018",
+      "label": "Wanda Maximoff returns"
+    },
+    {
+      "from": "Avengers_Infinity_War_2018",
+      "to": "Avengers_Endgame_2019",
+      "label": "Groot and the other snapped Guardians return; Rocket and Nebula survive and join the Time Heist; Wanda also returns"
+    },
+    {
+      "from": "Daredevil_2015",
+      "to": "Daredevil_S3_2018",
+      "label": "Wilson Fisk / Kingpin returns"
+    },
+    {
+      "from": "Defenders_2017",
+      "to": "Daredevil_Born_Again_2025",
+      "label": "Jessica Jones returns"
+    },
+    {
+      "from": "Ant_Man_and_the_Wasp_2018",
+      "to": "Thunderbolts_2025",
+      "label": "Ava Starr / Ghost returns"
+    },
+    {
+      "from": "Doctor_Strange_2016",
+      "to": "Avengers_Infinity_War_2018",
+      "label": "Wong returns"
+    },
+    {
+      "from": "Captain_Marvel_2019",
+      "to": "WandaVision_2021",
+      "label": "Monica Rambeau returns"
+    },
+    {
+      "from": "Captain_America_The_First_Avenger_2011",
+      "to": "Captain_America_The_Winter_Soldier_2014",
+      "label": "Bucky Barnes returns"
+    },
+    {
+      "from": "Captain_America_The_Winter_Soldier_2014",
+      "to": "Captain_America_Civil_War_2016",
+      "label": "Bucky Barnes returns"
+    },
+    {
+      "from": "Incredible_Hulk_2008",
+      "to": "Shang_Chi_2021",
+      "label": "Emil Blonsky / Abomination returns"
+    },
+    {
+      "from": "Avengers_2012",
+      "to": "Spider_Man_Homecoming_2017",
+      "label": "Toomes salvages alien equipment in the aftermath of the Battle of New York"
+    },
+    {
+      "from": "Avengers_2012",
+      "to": "Hawkeye_2021",
+      "label": "Kate witnesses the Battle of New York"
+    },
+    {
+      "from": "Avengers_2012",
+      "to": "Avengers_Endgame_2019",
+      "label": "The Time Heist revisits the Battle of New York"
+    },
+    {
+      "from": "Thor_The_Dark_World_2013",
+      "to": "Avengers_Endgame_2019",
+      "label": "The Time Heist revisits Asgard and the Aether"
+    },
+    {
+      "from": "Guardians_of_the_Galaxy_2014",
+      "to": "Avengers_Endgame_2019",
+      "label": "The Time Heist revisits Quill’s arrival on Morag"
+    },
+    {
+      "from": "Avengers_Endgame_2019",
+      "to": "Black_Widow_2021",
+      "label": "The post-credits scene at Natasha’s grave follows her death in Endgame"
+    }
+  ],
+  "characterTrails": [
+    {
+      "name": "Peter Parker / Spider-Man (MCU)",
+      "ids": [
+        "Captain_America_Civil_War_2016",
+        "Spider_Man_Homecoming_2017",
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019",
+        "Spider_Man_Far_From_Home_2019",
+        "Spider_Man_No_Way_Home_2021",
+        "Spider_Man_Brand_New_Day_2026"
+      ],
+      "note": "Ant-Man and the Wasp revisits the Snap, but Peter does not appear there. Scorpion’s return does not need a Homecoming-to-Brand New Day shortcut."
+    },
+    {
+      "name": "Tommy Maximoff / Tommy Shepherd",
+      "ids": [
+        "WandaVision_2021",
+        "Agatha_All_Along_2024",
+        "VisionQuest_2026"
+      ],
+      "note": "Billy helps Tommy find a new body in Agatha; VisionQuest follows Tommy Shepherd. No intervening film is confirmed."
+    },
+    {
+      "name": "White Vision",
+      "ids": [
+        "WandaVision_2021",
+        "VisionQuest_2026"
+      ],
+      "note": "S.W.O.R.D. rebuilds Vision's original body. This is not the Vision created inside Wanda's Hex."
+    },
+    {
+      "name": "Wanda Maximoff",
+      "ids": [
+        "Avengers_Age_of_Ultron_2015",
+        "Captain_America_Civil_War_2016",
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019",
+        "WandaVision_2021",
+        "Doctor_Strange_Multiverse_of_Madness_2022"
+      ],
+      "note": "Wanda's own branch continues into Multiverse of Madness. Its Earth-838 twins are not the main-timeline Tommy and Billy."
+    },
+    {
+      "name": "Matt Murdock / Daredevil",
+      "ids": [
+        "Daredevil_2015",
+        "Defenders_2017",
+        "Daredevil_S3_2018",
+        "Spider_Man_No_Way_Home_2021",
+        "She_Hulk_2022",
+        "Daredevil_Born_Again_2025"
+      ],
+      "note": "The Defenders collapse leads into season 3. Matt is Peter's lawyer in No Way Home before his Los Angeles case in She-Hulk. Echo's flashback is shown as a separate branch."
+    },
+    {
+      "name": "Wilson Fisk / Kingpin",
+      "ids": [
+        "Daredevil_2015",
+        "Daredevil_S3_2018",
+        "Hawkeye_2021",
+        "Echo_2024",
+        "Daredevil_Born_Again_2025"
+      ],
+      "note": "Fisk returns in Hawkeye and Echo before his mayoral storyline."
+    },
+    {
+      "name": "Frank Castle / Punisher",
+      "ids": [
+        "Daredevil_2015",
+        "Punisher_2017",
+        "Daredevil_Born_Again_2025",
+        "Punisher_One_Last_Kill_2026",
+        "Spider_Man_Brand_New_Day_2026"
+      ],
+      "note": "Frank debuts in Daredevil season 2. He is not a member of the Defenders."
+    },
+    {
+      "name": "Jessica Jones",
+      "ids": [
+        "Jessica_Jones_2015",
+        "Defenders_2017",
+        "Daredevil_Born_Again_2025"
+      ],
+      "note": "The last stop is her return in Born Again season 2 (2026), not the 2025 premiere."
+    },
+    {
+      "name": "Luke Cage",
+      "ids": [
+        "Jessica_Jones_2015",
+        "Luke_Cage_2016",
+        "Defenders_2017"
+      ],
+      "note": "These cards mark Luke's introduction, first solo season, and team-up; the solo series continued afterward."
+    },
+    {
+      "name": "Yelena Belova",
+      "ids": [
+        "Black_Widow_2021",
+        "Hawkeye_2021",
+        "Thunderbolts_2025",
+        "Spider_Man_Brand_New_Day_2026"
+      ],
+      "note": "Yelena pursues Clint before joining the New Avengers and returning in Brand New Day."
+    },
+    {
+      "name": "Ava Starr / Ghost",
+      "ids": [
+        "Ant_Man_and_the_Wasp_2018",
+        "Thunderbolts_2025"
+      ],
+      "note": "The graph's intermediate paths through other heroes are not appearances by Ava."
+    },
+    {
+      "name": "Trevor Slattery",
+      "ids": [
+        "Iron_Man_3_2013",
+        "All_Hail_The_King_2014",
+        "Shang_Chi_2021",
+        "Wonder_Man_2026"
+      ],
+      "note": "The prison One-Shot is the missing stop before his return in Ta Lo."
+    },
+    {
+      "name": "Wong",
+      "ids": [
+        "Doctor_Strange_2016",
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019",
+        "Shang_Chi_2021",
+        "Spider_Man_No_Way_Home_2021",
+        "Doctor_Strange_Multiverse_of_Madness_2022",
+        "She_Hulk_2022"
+      ],
+      "note": "The main theatrical and TV appearances; a Doctor Strange appearance alone does not count as Wong."
+    },
+    {
+      "name": "Bruce Banner / Hulk",
+      "ids": [
+        "Incredible_Hulk_2008",
+        "Avengers_2012",
+        "Iron_Man_3_2013",
+        "Avengers_Age_of_Ultron_2015",
+        "Thor_Ragnarok_2017",
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019",
+        "Shang_Chi_2021",
+        "She_Hulk_2022",
+        "Spider_Man_Brand_New_Day_2026"
+      ],
+      "note": "The Avengers and Sakaar appearances lead into the post-Blip appearances; Shang-Chi includes a mid-credits cameo."
+    },
+    {
+      "name": "Monica Rambeau",
+      "ids": [
+        "Captain_Marvel_2019",
+        "WandaVision_2021",
+        "The_Marvels_2023"
+      ],
+      "note": "Monica appears as a child in Captain Marvel and as an adult in WandaVision."
+    },
+    {
+      "name": "Carol Danvers / Captain Marvel",
+      "ids": [
+        "Captain_Marvel_2019",
+        "Avengers_Endgame_2019",
+        "Shang_Chi_2021",
+        "Ms_Marvel_2022",
+        "The_Marvels_2023"
+      ],
+      "note": "Shang-Chi and Ms. Marvel both include credits appearances."
+    },
+    {
+      "name": "Vision and Wanda’s story",
+      "ids": [
+        "Avengers_Age_of_Ultron_2015",
+        "Captain_America_Civil_War_2016",
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019",
+        "WandaVision_2021",
+        "VisionQuest_2026"
+      ],
+      "note": "Endgame is Wanda’s post-Blip bridge, not a Vision appearance. WandaVision introduces the rebuilt White Vision, whose story continues in VisionQuest."
+    },
+    {
+      "name": "E.D.I.T.H.",
+      "ids": [
+        "Spider_Man_Far_From_Home_2019",
+        "VisionQuest_2026"
+      ],
+      "note": "Tony's AI returns in VisionQuest."
+    },
+    {
+      "name": "Ulysses Klaue",
+      "ids": [
+        "Avengers_Age_of_Ultron_2015",
+        "Black_Panther_2018"
+      ],
+      "note": "Klaue's vibranium dealings and the loss of his arm carry into Black Panther."
+    },
+    {
+      "name": "Sam Wilson / Falcon",
+      "ids": [
+        "Captain_America_The_Winter_Soldier_2014",
+        "Avengers_Age_of_Ultron_2015",
+        "Ant_Man_2015",
+        "Captain_America_Civil_War_2016",
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019",
+        "Falcon_and_Winter_Soldier_2021",
+        "Captain_America_Brave_New_World_2025"
+      ],
+      "note": "Sam's cameo in Age of Ultron and encounter with Scott in Ant-Man are separate stops."
+    },
+    {
+      "name": "Bucky Barnes",
+      "ids": [
+        "Captain_America_The_First_Avenger_2011",
+        "Captain_America_The_Winter_Soldier_2014",
+        "Captain_America_Civil_War_2016",
+        "Black_Panther_2018",
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019",
+        "Falcon_and_Winter_Soldier_2021",
+        "Captain_America_Brave_New_World_2025",
+        "Thunderbolts_2025"
+      ],
+      "note": "The Black Panther credits visit and the Brave New World cameo stay in Bucky's trail."
+    },
+    {
+      "name": "Riri Williams / Ironheart",
+      "ids": [
+        "Black_Panther_Wakanda_Forever_2022",
+        "Ironheart_2025"
+      ],
+      "note": "Riri returns to Chicago after her introduction in Wakanda Forever."
+    },
+    {
+      "name": "Kate Bishop",
+      "ids": [
+        "Hawkeye_2021",
+        "The_Marvels_2023"
+      ],
+      "note": "Kamala approaches Kate at the end of The Marvels."
+    },
+    {
+      "name": "Emil Blonsky / Abomination",
+      "ids": [
+        "Incredible_Hulk_2008",
+        "Shang_Chi_2021",
+        "She_Hulk_2022"
+      ],
+      "note": "The cage fight with Wong returns in She-Hulk's account of Blonsky's parole."
+    },
+    {
+      "name": "Groot (from Baby Groot)",
+      "ids": [
+        "Guardians_of_the_Galaxy_2014",
+        "I_Am_Groot_First_Steps_2022",
+        "Guardians_of_the_Galaxy_Vol2_2017",
+        "I_Am_Groot_2022",
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019"
+      ],
+      "note": "Groot’s First Steps falls between the first two films. The later shorts follow the main story of Vol. 2 and precede its teenage-Groot credits scene. Groot later joins Rocket and Thor in Infinity War, is lost in the Snap, and returns in Endgame."
+    },
+    {
+      "name": "Samuel Sterns / The Leader",
+      "ids": [
+        "Incredible_Hulk_2008",
+        "Captain_America_Brave_New_World_2025"
+      ],
+      "note": "Sterns’s exposure to Banner’s blood sets up his return as the Leader. The intervening Avengers and Sam Wilson titles do not continue Sterns’s story."
+    },
+    {
+      "name": "Otto Octavius / Doctor Octopus",
+      "ids": [
+        "Spider_Man_2_2004",
+        "Spider_Man_No_Way_Home_2021"
+      ],
+      "note": "Otto arrives from his Spider-Man 2 story. Spider-Man 3 continues Tobey’s Peter and Harry’s story, not Otto’s."
+    },
+    {
+      "name": "Curt Connors / The Lizard",
+      "ids": [
+        "Amazing_Spider_Man_2012",
+        "Spider_Man_No_Way_Home_2021"
+      ],
+      "note": "Connors returns from the first Amazing Spider-Man film. The sequel’s Andrew Garfield and Electro connection stays separate."
+    },
+    {
+      "name": "Peter Parker / Spider-Man (Raimi)",
+      "ids": [
+        "Spider_Man_2002",
+        "Spider_Man_2_2004",
+        "Spider_Man_3_2007",
+        "Spider_Man_No_Way_Home_2021"
+      ],
+      "note": "Follow all three Raimi films. In No Way Home, Tobey’s Peter has already lost Harry; the earlier films do not get a shortcut for Peter."
+    },
+    {
+      "name": "Guardians of the Galaxy (team)",
+      "ids": [
+        "Guardians_of_the_Galaxy_2014",
+        "Guardians_of_the_Galaxy_Vol2_2017",
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019",
+        "Thor_Love_and_Thunder_2022",
+        "Guardians_Holiday_Special_2022",
+        "Guardians_of_the_Galaxy_Vol3_2023"
+      ],
+      "note": "The team forms in Vol. 1, faces Ego in Vol. 2, reunites in Endgame, travels with Thor, and later settles on Knowhere. Baby Groot’s shorts follow his growth separately."
+    },
+    {
+      "name": "Gamora (2014 variant)",
+      "ids": [
+        "Avengers_Endgame_2019",
+        "Guardians_of_the_Galaxy_Vol3_2023"
+      ],
+      "note": "The Time Heist brings this Gamora forward. She joins the Ravagers and returns in Vol. 3; she is not Quill’s original Gamora and does not appear in the intervening Guardians stories."
+    },
+    {
+      "name": "Rocket",
+      "ids": [
+        "Guardians_of_the_Galaxy_2014",
+        "Guardians_of_the_Galaxy_Vol2_2017",
+        "I_Am_Groot_2022",
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019"
+      ],
+      "note": "Rocket appears with Baby Groot in Magnum Opus, travels with teenage Groot and Thor in Infinity War, and survives the Snap to join the Time Heist."
+    },
+    {
+      "name": "Scott Lang / Ant-Man",
+      "ids": [
+        "Ant_Man_and_the_Wasp_2018",
+        "Avengers_Endgame_2019",
+        "Ant_Man_and_the_Wasp_Quantumania_2023"
+      ],
+      "note": "Scott escapes the Quantum Realm, helps the Avengers, and recounts his part in the Time Heist in his memoir. The zombie branch reimagines Janet’s rescue in the 2018 film; it does not continue via Endgame or Quantumania."
+    },
+    {
+      "name": "Kamala Khan (character background)",
+      "ids": [
+        "Ms_Marvel_2022",
+        "Marvel_Zombies_2025"
+      ],
+      "note": "Ms. Marvel introduces Kamala Khan, her family, and her life in Jersey City. Marvel Zombies follows an alternate-universe Kamala. This is a character introduction for viewers, not shared timeline continuity or a sequel."
+    },
+    {
+      "name": "Miles Morales / Spider-Man (animated trilogy)",
+      "ids": [
+        "Spider_Man_Into_the_Spider_Verse_2018",
+        "Spider_Man_Across_the_Spider_Verse_2023",
+        "Spider_Man_Beyond_the_Spider_Verse_2027"
+      ],
+      "note": "Miles continues his own story across the three films. The Peter from Miles’s home universe and his mentor Peter B. Parker are distinct from the live-action Peters used in the archival montage. Sony schedules Beyond for June 18, 2027 in the U.S.; its wire follows the announced story premise."
+    }
+  ],
+  "eventTrails": [
+    {
+      "name": "Battle of New York",
+      "ids": [
+        "Avengers_2012",
+        "Iron_Man_3_2013"
+      ],
+      "note": "Tony’s nightmares and panic attacks revisit the invasion.",
+      "kind": "event"
+    },
+    {
+      "name": "Battle of New York",
+      "ids": [
+        "Avengers_2012",
+        "Spider_Man_Homecoming_2017"
+      ],
+      "note": "The opening flashes back to Adrian Toomes salvaging Chitauri technology.",
+      "kind": "event"
+    },
+    {
+      "name": "Battle of New York",
+      "ids": [
+        "Avengers_2012",
+        "Hawkeye_2021"
+      ],
+      "note": "Kate Bishop sees Hawkeye during the 2012 invasion.",
+      "kind": "event"
+    },
+    {
+      "name": "New York Time Heist",
+      "ids": [
+        "Avengers_2012",
+        "Avengers_Endgame_2019",
+        "Loki_2021"
+      ],
+      "note": "The Avengers revisit 2012, and their Time Heist gives a variant Loki a chance to escape.",
+      "kind": "event"
+    },
+    {
+      "name": "Asgard Time Heist",
+      "ids": [
+        "Thor_The_Dark_World_2013",
+        "Avengers_Endgame_2019"
+      ],
+      "note": "Thor and Rocket return to 2013 Asgard to retrieve the Aether.",
+      "kind": "event"
+    },
+    {
+      "name": "Morag Time Heist",
+      "ids": [
+        "Guardians_of_the_Galaxy_2014",
+        "Avengers_Endgame_2019"
+      ],
+      "note": "Rhodey and Nebula return to Morag to retrieve the Power Stone.",
+      "kind": "event"
+    },
+    {
+      "name": "Sokovia and the Accords",
+      "ids": [
+        "Avengers_Age_of_Ultron_2015",
+        "Captain_America_Civil_War_2016"
+      ],
+      "note": "Sokovia’s destruction appears in the briefing on the Accords.",
+      "kind": "event"
+    },
+    {
+      "name": "The Snap and the Blip",
+      "ids": [
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019",
+        "Spider_Man_Far_From_Home_2019"
+      ],
+      "note": "The Snap is revisited from Clint’s perspective, reversed in Endgame, and explained in Far From Home.",
+      "kind": "event"
+    },
+    {
+      "name": "Thanos’s invasion (zombie timeline)",
+      "ids": [
+        "Avengers_Infinity_War_2018",
+        "What_If_2021"
+      ],
+      "note": "What If… Zombies?! reimagines Bruce Banner’s warning and Thanos’s arrival in Wakanda. The outbreak also reimagines Janet’s return in Ant-Man and the Wasp. This is not the main MCU’s Snap and Blip.",
+      "kind": "event"
+    },
+    {
+      "name": "Scott stranded in the Quantum Realm",
+      "ids": [
+        "Ant_Man_and_the_Wasp_2018",
+        "Avengers_Endgame_2019"
+      ],
+      "note": "Scott’s isolation in the credits leads to his escape and the Time Heist plan.",
+      "kind": "event"
+    },
+    {
+      "name": "Peter’s public unmasking and the memory spell",
+      "ids": [
+        "Spider_Man_Far_From_Home_2019",
+        "Spider_Man_No_Way_Home_2021",
+        "Spider_Man_Brand_New_Day_2026"
+      ],
+      "note": "Mysterio exposes Peter; Strange casts the spell; Brand New Day follows its consequences.",
+      "kind": "event"
+    },
+    {
+      "name": "Blonsky’s cage fight",
+      "ids": [
+        "Shang_Chi_2021",
+        "She_Hulk_2022"
+      ],
+      "note": "She-Hulk revisits Wong and Blonsky’s cage fight during the parole case.",
+      "kind": "event"
+    },
+    {
+      "name": "Celestial Island and adamantium",
+      "ids": [
+        "Eternals_2021",
+        "Captain_America_Brave_New_World_2025"
+      ],
+      "note": "The remains of Tiamut become Celestial Island, where adamantium is discovered.",
+      "kind": "event"
+    },
+    {
+      "name": "The Time Stone",
+      "ids": [
+        "Doctor_Strange_2016",
+        "Avengers_Infinity_War_2018"
+      ],
+      "note": "The Time Stone from the Dormammu bargain returns in Strange’s fight against Thanos.",
+      "kind": "event"
+    },
+    {
+      "name": "Bucky’s refuge in Wakanda",
+      "ids": [
+        "Captain_America_Civil_War_2016",
+        "Black_Panther_2018",
+        "Avengers_Infinity_War_2018"
+      ],
+      "note": "Bucky takes refuge in Wakanda, is seen there in the credits, and joins its defense.",
+      "kind": "event"
+    },
+    {
+      "name": "Natasha’s death and Yelena’s search",
+      "ids": [
+        "Avengers_Endgame_2019",
+        "Black_Widow_2021",
+        "Hawkeye_2021"
+      ],
+      "note": "Natasha’s death occurs in Endgame; Black Widow’s post-credits scene at her grave starts Yelena’s pursuit of Clint.",
+      "kind": "event"
+    },
+    {
+      "name": "The revised X-Men timeline",
+      "ids": [
+        "XMen_Days_of_Future_Past_2014",
+        "XMen_Apocalypse_2016"
+      ],
+      "note": "The 1973 intervention sets up the revised timeline in which Apocalypse occurs.",
+      "kind": "event"
+    },
+    {
+      "name": "The TVA after He Who Remains",
+      "ids": [
+        "Loki_2021",
+        "Loki_Season_2_2023"
+      ],
+      "note": "Season 2 picks up from the Season 1 finale. Quantumania’s credits preview Victor Timely; they are not an intervening chapter in Loki’s TVA story.",
+      "kind": "event"
+    },
+    {
+      "name": "Janet’s return (zombie timeline)",
+      "ids": [
+        "Ant_Man_and_the_Wasp_2018",
+        "What_If_2021"
+      ],
+      "note": "In the alternate version of the Quantum Realm rescue, Janet brings back the infection. This is separate from the alternate Thanos invasion branch.",
+      "kind": "event"
+    },
+    {
+      "name": "Phil Coulson’s death and return",
+      "ids": [
+        "Avengers_2012",
+        "Agents_of_SHIELD_2013"
+      ],
+      "note": "Coulson’s death in The Avengers sets up the mystery of his return in Season 1. The Winter Soldier connects separately through HYDRA’s exposure.",
+      "kind": "event"
+    },
+    {
+      "name": "Rocket and Nebula after the Snap",
+      "ids": [
+        "Avengers_Infinity_War_2018",
+        "Avengers_Endgame_2019"
+      ],
+      "note": "Rocket and Nebula survive the Snap. Both participate in the Time Heist and fight alongside the reunited team.",
+      "kind": "event"
+    },
+    {
+      "name": "Marvel Zombies spin-off",
+      "ids": [
+        "What_If_2021",
+        "Marvel_Zombies_2025"
+      ],
+      "note": "Season 1, episode 5, What If… Zombies?! (2021), introduced the zombie world. Marvel Zombies (2025) is a separate four-part spin-off that expands that world, not a direct continuation of the episode’s cliffhanger.",
+      "kind": "event"
+    },
+    {
+      "name": "Miguel’s canon-event examples",
+      "ids": [
+        "Spider_Man_2002",
+        "Spider_Man_Across_the_Spider_Verse_2023"
+      ],
+      "kind": "event",
+      "note": "Across reuses footage of Tobey Maguire’s Peter losing Uncle Ben. It illustrates Miguel’s idea of canon events, not a new adventure for that Peter."
+    },
+    {
+      "name": "Miguel’s canon-event examples",
+      "ids": [
+        "Amazing_Spider_Man_2012",
+        "Spider_Man_Across_the_Spider_Verse_2023"
+      ],
+      "kind": "event",
+      "note": "Across reuses footage of Andrew Garfield’s Peter with Captain Stacy. The montage draws from the original film, not from No Way Home."
+    },
+    {
+      "name": "Earth-199999 dialogue callback",
+      "ids": [
+        "Spider_Man_No_Way_Home_2021",
+        "Spider_Man_Across_the_Spider_Verse_2023"
+      ],
+      "note": "Watch No Way Home first to recognize Miguel’s line about Doctor Strange and another Spider-Man. Neither character joins Miles’s story.",
+      "kind": "event"
+    },
+    {
+      "name": "Live-action Aaron Davis / Prowler cameo",
+      "ids": [
+        "Spider_Man_Homecoming_2017",
+        "Spider_Man_Across_the_Spider_Verse_2023"
+      ],
+      "note": "Homecoming introduces Donald Glover as Aaron Davis. Across shows him dressed as the Prowler. The connection identifies the callback without assuming the film establishes the cameo’s exact timeline.",
+      "kind": "event"
+    },
+    {
+      "name": "Mrs. Chen’s shop",
+      "ids": [
+        "Venom_2018",
+        "Venom_Let_There_Be_Carnage_2021",
+        "Spider_Man_Across_the_Spider_Verse_2023"
+      ],
+      "note": "The Venom films introduce and develop Mrs. Chen. The Spot briefly visits her shop in Across, so the route keeps the intervening Venom film.",
+      "kind": "event"
+    }
+  ],
+  "posters": {
+    "Incredible_Hulk_2008": {
+      "image": "posters/Incredible_Hulk_2008.webp",
+      "accent": "#6ea96f",
+      "source": "https://en.wikipedia.org/wiki/The_Incredible_Hulk",
+      "width": 245,
+      "height": 342
+    },
+    "Thor_Ragnarok_2017": {
+      "image": "posters/Thor_Ragnarok_2017.webp",
+      "accent": "#f6a443",
+      "source": "https://en.wikipedia.org/wiki/Thor%3A_Ragnarok",
+      "width": 220,
+      "height": 326
+    },
+    "Black_Panther_2018": {
+      "image": "posters/Black_Panther_2018.webp",
+      "accent": "#597d98",
+      "source": "https://en.wikipedia.org/wiki/Black_Panther_%28film%29",
+      "width": 220,
+      "height": 326
+    },
+    "Avengers_Infinity_War_2018": {
+      "image": "posters/Avengers_Infinity_War_2018.webp",
+      "accent": "#c1775d",
+      "source": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
+      "width": 220,
+      "height": 326
+    },
+    "Ant_Man_and_the_Wasp_2018": {
+      "image": "posters/Ant_Man_and_the_Wasp_2018.webp",
+      "accent": "#ea765b",
+      "source": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp",
+      "width": 220,
+      "height": 326
+    },
+    "Captain_Marvel_2019": {
+      "image": "posters/Captain_Marvel_2019.webp",
+      "accent": "#d4544b",
+      "source": "https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29",
+      "width": 220,
+      "height": 326
+    },
+    "Avengers_Endgame_2019": {
+      "image": "posters/Avengers_Endgame_2019.webp",
+      "accent": "#6a57b3",
+      "source": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame",
+      "width": 220,
+      "height": 326
+    },
+    "Spider_Man_Far_From_Home_2019": {
+      "image": "posters/Spider_Man_Far_From_Home_2019.webp",
+      "accent": "#5b7287",
+      "source": "https://en.wikipedia.org/wiki/Spider-Man%3A_Far_From_Home",
+      "width": 220,
+      "height": 326
+    },
+    "Eternals_2021": {
+      "image": "posters/Eternals_2021.webp",
+      "accent": "#bdac8d",
+      "source": "https://en.wikipedia.org/wiki/Eternals_%28film%29",
+      "width": 250,
+      "height": 370
+    },
+    "The_Marvels_2023": {
+      "image": "posters/The_Marvels_2023.webp",
+      "accent": "#747ea4",
+      "source": "https://en.wikipedia.org/wiki/The_Marvels",
+      "width": 238,
+      "height": 353
+    },
+    "Avengers_Doomsday_2026": {
+      "image": "posters/Avengers_Doomsday_2026.webp",
+      "accent": "#759072",
+      "source": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "width": 250,
+      "height": 371
+    },
+    "XMen_Origins_Wolverine_2009": {
+      "image": "posters/XMen_Origins_Wolverine_2009.webp",
+      "accent": "#ba876c",
+      "source": "https://en.wikipedia.org/wiki/X-Men_Origins%3A_Wolverine",
+      "width": 250,
+      "height": 371
+    },
+    "XMen_2000": {
+      "image": "posters/XMen_2000.webp",
+      "accent": "#6c7286",
+      "source": "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+      "width": 248,
+      "height": 368
+    },
+    "XMen_Dark_Phoenix_2019": {
+      "image": "posters/XMen_Dark_Phoenix_2019.webp",
+      "accent": "#c6675c",
+      "source": "https://en.wikipedia.org/wiki/X-Men%3A_Dark_Phoenix",
+      "width": 250,
+      "height": 370
+    },
+    "Logan_2017": {
+      "image": "posters/Logan_2017.webp",
+      "accent": "#a89285",
+      "source": "https://en.wikipedia.org/wiki/Logan_%28film%29",
+      "width": 220,
+      "height": 326
+    },
+    "Deadpool_2016": {
+      "image": "posters/Deadpool_2016.webp",
+      "accent": "#ae4e5b",
+      "source": "https://en.wikipedia.org/wiki/Deadpool_%28film%29",
+      "width": 257,
+      "height": 385
+    },
+    "Deadpool_2_2018": {
+      "image": "posters/Deadpool_2_2018.webp",
+      "accent": "#d68959",
+      "source": "https://en.wikipedia.org/wiki/Deadpool_2",
+      "width": 220,
+      "height": 326
+    },
+    "Fantastic_Four_2005": {
+      "image": "posters/Fantastic_Four_2005.webp",
+      "accent": "#996c64",
+      "source": "https://en.wikipedia.org/wiki/Fantastic_Four_%282005_film%29",
+      "width": 250,
+      "height": 347
+    },
+    "Fantastic_Four_2015": {
+      "image": "posters/Fantastic_Four_2015.webp",
+      "accent": "#7f8991",
+      "source": "https://en.wikipedia.org/wiki/Fantastic_Four_%282015_film%29",
+      "width": 250,
+      "height": 347
+    },
+    "Ms_Marvel_2022": {
+      "image": "posters/Ms_Marvel_2022.webp",
+      "accent": "#6a619c",
+      "source": "https://en.wikipedia.org/wiki/Ms._Marvel_%28miniseries%29",
+      "width": 250,
+      "height": 375
+    },
+    "Daredevil_2015": {
+      "image": "posters/Daredevil_2015.webp",
+      "accent": "#b9798b",
+      "source": "https://en.wikipedia.org/wiki/Daredevil_%28TV_series%29",
+      "width": 250,
+      "height": 375
+    },
+    "Venom_The_Last_Dance_2024": {
+      "image": "posters/Venom_The_Last_Dance_2024.webp",
+      "accent": "#795f58",
+      "source": "https://images.metahub.space/poster/small/tt16366836/img",
+      "credit": "Cinemeta poster",
+      "width": 250,
+      "height": 375
+    },
+    "Amazing_Spider_Man_2012": {
+      "image": "posters/Amazing_Spider_Man_2012.webp",
+      "accent": "#4a6d7f",
+      "source": "https://images.metahub.space/poster/small/tt0948470/img",
+      "credit": "Cinemeta poster",
+      "width": 250,
+      "height": 375
+    },
+    "Iron_Man_2008": {
+      "image": "posters/Iron_Man_2008.webp",
+      "accent": "#3d546d",
+      "source": "https://en.wikipedia.org/wiki/Iron_Man_%282008_film%29",
+      "width": 260,
+      "height": 384
+    },
+    "Iron_Man_2_2010": {
+      "image": "posters/Iron_Man_2_2010.webp",
+      "accent": "#6790a0",
+      "source": "https://en.wikipedia.org/wiki/Iron_Man_2",
+      "width": 260,
+      "height": 384
+    },
+    "Thor_2011": {
+      "image": "posters/Thor_2011.webp",
+      "accent": "#5f798c",
+      "source": "https://en.wikipedia.org/wiki/Thor_%28film%29",
+      "width": 260,
+      "height": 384
+    },
+    "Captain_America_The_First_Avenger_2011": {
+      "image": "posters/Captain_America_The_First_Avenger_2011.webp",
+      "accent": "#c97c5f",
+      "source": "https://en.wikipedia.org/wiki/Captain_America%3A_The_First_Avenger",
+      "width": 260,
+      "height": 384
+    },
+    "Avengers_2012": {
+      "image": "posters/Avengers_2012.webp",
+      "accent": "#72a2aa",
+      "source": "https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29",
+      "width": 260,
+      "height": 384
+    },
+    "Iron_Man_3_2013": {
+      "image": "posters/Iron_Man_3_2013.webp",
+      "accent": "#3c5f62",
+      "source": "https://en.wikipedia.org/wiki/Iron_Man_3",
+      "width": 260,
+      "height": 385
+    },
+    "Thor_The_Dark_World_2013": {
+      "image": "posters/Thor_The_Dark_World_2013.webp",
+      "accent": "#546974",
+      "source": "https://en.wikipedia.org/wiki/Thor%3A_The_Dark_World",
+      "width": 260,
+      "height": 384
+    },
+    "Captain_America_The_Winter_Soldier_2014": {
+      "image": "posters/Captain_America_The_Winter_Soldier_2014.webp",
+      "accent": "#454e54",
+      "source": "https://en.wikipedia.org/wiki/Captain_America%3A_The_Winter_Soldier",
+      "width": 260,
+      "height": 384
+    },
+    "Guardians_of_the_Galaxy_2014": {
+      "image": "posters/Guardians_of_the_Galaxy_2014.webp",
+      "accent": "#7492b2",
+      "source": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_%28film%29",
+      "width": 260,
+      "height": 384
+    },
+    "Avengers_Age_of_Ultron_2015": {
+      "image": "posters/Avengers_Age_of_Ultron_2015.webp",
+      "accent": "#8d5b5c",
+      "source": "https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron",
+      "width": 260,
+      "height": 384
+    },
+    "Ant_Man_2015": {
+      "image": "posters/Ant_Man_2015.webp",
+      "accent": "#80a7c1",
+      "source": "https://en.wikipedia.org/wiki/Ant-Man_%28film%29",
+      "width": 260,
+      "height": 384
+    },
+    "Captain_America_Civil_War_2016": {
+      "image": "posters/Captain_America_Civil_War_2016.webp",
+      "accent": "#674647",
+      "source": "https://en.wikipedia.org/wiki/Captain_America%3A_Civil_War",
+      "width": 260,
+      "height": 384
+    },
+    "Doctor_Strange_2016": {
+      "image": "posters/Doctor_Strange_2016.webp",
+      "accent": "#7287a2",
+      "source": "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29",
+      "width": 260,
+      "height": 384
+    },
+    "Guardians_of_the_Galaxy_Vol2_2017": {
+      "image": "posters/Guardians_of_the_Galaxy_Vol2_2017.webp",
+      "accent": "#db8d6f",
+      "source": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+      "width": 259,
+      "height": 384
+    },
+    "Spider_Man_Homecoming_2017": {
+      "image": "posters/Spider_Man_Homecoming_2017.webp",
+      "accent": "#c54047",
+      "source": "https://en.wikipedia.org/wiki/Spider-Man%3A_Homecoming",
+      "width": 260,
+      "height": 384
+    },
+    "Black_Widow_2021": {
+      "image": "posters/Black_Widow_2021.webp",
+      "accent": "#9a776f",
+      "source": "https://en.wikipedia.org/wiki/Black_Widow_%282021_film%29",
+      "width": 259,
+      "height": 384
+    },
+    "Shang_Chi_2021": {
+      "image": "posters/Shang_Chi_2021.webp",
+      "accent": "#548298",
+      "source": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings",
+      "width": 259,
+      "height": 384
+    },
+    "Spider_Man_No_Way_Home_2021": {
+      "image": "posters/Spider_Man_No_Way_Home_2021.webp",
+      "accent": "#c48e84",
+      "source": "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
+      "width": 258,
+      "height": 387
+    },
+    "Doctor_Strange_Multiverse_of_Madness_2022": {
+      "image": "posters/Doctor_Strange_Multiverse_of_Madness_2022.webp",
+      "accent": "#6a4544",
+      "source": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+      "width": 259,
+      "height": 384
+    },
+    "Thor_Love_and_Thunder_2022": {
+      "image": "posters/Thor_Love_and_Thunder_2022.webp",
+      "accent": "#505f8e",
+      "source": "https://en.wikipedia.org/wiki/Thor%3A_Love_and_Thunder",
+      "width": 260,
+      "height": 385
+    },
+    "Black_Panther_Wakanda_Forever_2022": {
+      "image": "posters/Black_Panther_Wakanda_Forever_2022.webp",
+      "accent": "#525f62",
+      "source": "https://en.wikipedia.org/wiki/Black_Panther%3A_Wakanda_Forever",
+      "width": 260,
+      "height": 385
+    },
+    "Ant_Man_and_the_Wasp_Quantumania_2023": {
+      "image": "posters/Ant_Man_and_the_Wasp_Quantumania_2023.webp",
+      "accent": "#5889b1",
+      "source": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp%3A_Quantumania",
+      "width": 260,
+      "height": 387
+    },
+    "Guardians_of_the_Galaxy_Vol3_2023": {
+      "image": "posters/Guardians_of_the_Galaxy_Vol3_2023.webp",
+      "accent": "#51407a",
+      "source": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+      "width": 259,
+      "height": 384
+    },
+    "Deadpool_3_2024": {
+      "image": "posters/Deadpool_3_2024.webp",
+      "accent": "#c8aa76",
+      "source": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+      "width": 259,
+      "height": 384
+    },
+    "Captain_America_Brave_New_World_2025": {
+      "image": "posters/Captain_America_Brave_New_World_2025.webp",
+      "accent": "#db6156",
+      "source": "https://en.wikipedia.org/wiki/Captain_America%3A_Brave_New_World",
+      "width": 259,
+      "height": 384
+    },
+    "Thunderbolts_2025": {
+      "image": "posters/Thunderbolts_2025.webp",
+      "accent": "#e3d892",
+      "source": "https://en.wikipedia.org/wiki/Thunderbolts%2A",
+      "width": 259,
+      "height": 383
+    },
+    "Fantastic_Four_MCU_2025": {
+      "image": "posters/Fantastic_Four_MCU_2025.webp",
+      "accent": "#5b9fbe",
+      "source": "https://en.wikipedia.org/wiki/The_Fantastic_Four%3A_First_Steps",
+      "width": 259,
+      "height": 383
+    },
+    "Spider_Man_Brand_New_Day_2026": {
+      "image": "posters/Spider_Man_Brand_New_Day_2026.webp",
+      "accent": "#85393e",
+      "source": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
+      "width": 258,
+      "height": 387
+    },
+    "Avengers_Secret_Wars_2027": {
+      "image": "posters/Avengers_Secret_Wars_2027.webp",
+      "accent": "#d66741",
+      "source": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+      "width": 310,
+      "height": 131
+    },
+    "X2_2003": {
+      "image": "posters/X2_2003.webp",
+      "accent": "#919dae",
+      "source": "https://en.wikipedia.org/wiki/X2_%28film%29",
+      "width": 260,
+      "height": 384
+    },
+    "XMen_The_Last_Stand_2006": {
+      "image": "posters/XMen_The_Last_Stand_2006.webp",
+      "accent": "#40515b",
+      "source": "https://en.wikipedia.org/wiki/X-Men%3A_The_Last_Stand",
+      "width": 262,
+      "height": 380
+    },
+    "XMen_First_Class_2011": {
+      "image": "posters/XMen_First_Class_2011.webp",
+      "accent": "#7da6bb",
+      "source": "https://en.wikipedia.org/wiki/X-Men%3A_First_Class",
+      "width": 259,
+      "height": 384
+    },
+    "XMen_Days_of_Future_Past_2014": {
+      "image": "posters/XMen_Days_of_Future_Past_2014.webp",
+      "accent": "#ecc68c",
+      "source": "https://en.wikipedia.org/wiki/X-Men%3A_Days_of_Future_Past",
+      "width": 259,
+      "height": 383
+    },
+    "The_Wolverine_2013": {
+      "image": "posters/The_Wolverine_2013.webp",
+      "accent": "#445e71",
+      "source": "https://en.wikipedia.org/wiki/The_Wolverine_%28film%29",
+      "width": 263,
+      "height": 378
+    },
+    "XMen_Apocalypse_2016": {
+      "image": "posters/XMen_Apocalypse_2016.webp",
+      "accent": "#859ea8",
+      "source": "https://en.wikipedia.org/wiki/X-Men%3A_Apocalypse",
+      "width": 259,
+      "height": 384
+    },
+    "Fantastic_Four_Rise_2007": {
+      "image": "posters/Fantastic_Four_Rise_2007.webp",
+      "accent": "#c16e48",
+      "source": "https://en.wikipedia.org/wiki/Fantastic_Four%3A_Rise_of_the_Silver_Surfer",
+      "width": 264,
+      "height": 378
+    },
+    "WandaVision_2021": {
+      "image": "posters/WandaVision_2021.webp",
+      "accent": "#583637",
+      "source": "https://en.wikipedia.org/wiki/WandaVision",
+      "width": 310,
+      "height": 179
+    },
+    "Falcon_and_Winter_Soldier_2021": {
+      "image": "posters/Falcon_and_Winter_Soldier_2021.webp",
+      "accent": "#896162",
+      "source": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier",
+      "width": 310,
+      "height": 174
+    },
+    "Loki_2021": {
+      "image": "posters/Loki_2021.webp",
+      "accent": "#495f40",
+      "source": "https://en.wikipedia.org/wiki/Loki_%28TV_series%29",
+      "width": 310,
+      "height": 174
+    },
+    "Loki_Season_2_2023": {
+      "image": "posters/Loki_Season_2_2023.webp",
+      "accent": "#8a9f94",
+      "source": "https://en.wikipedia.org/wiki/Loki_season_2",
+      "width": 259,
+      "height": 384
+    },
+    "What_If_2021": {
+      "image": "posters/What_If_2021.webp",
+      "accent": "#cb6867",
+      "source": "https://en.wikipedia.org/wiki/What_If...%3F_%28TV_series%29",
+      "width": 310,
+      "height": 174
+    },
+    "What_If_Season_2_2023": {
+      "image": "posters/What_If_Season_2_2023.webp",
+      "accent": "#b7505d",
+      "source": "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+      "width": 258,
+      "height": 387
+    },
+    "Hawkeye_2021": {
+      "image": "posters/Hawkeye_2021.webp",
+      "accent": "#ecdc73",
+      "source": "https://en.wikipedia.org/wiki/Hawkeye_%28miniseries%29",
+      "width": 310,
+      "height": 174
+    },
+    "Moon_Knight_2022": {
+      "image": "posters/Moon_Knight_2022.webp",
+      "accent": "#5c5252",
+      "source": "https://en.wikipedia.org/wiki/Moon_Knight_%28miniseries%29",
+      "width": 310,
+      "height": 174
+    },
+    "She_Hulk_2022": {
+      "image": "posters/She_Hulk_2022.webp",
+      "accent": "#6cc463",
+      "source": "https://en.wikipedia.org/wiki/She-Hulk%3A_Attorney_at_Law",
+      "width": 310,
+      "height": 174
+    },
+    "Werewolf_by_Night_2022": {
+      "image": "posters/Werewolf_by_Night_2022.webp",
+      "accent": "#917261",
+      "source": "https://images.metahub.space/poster/small/tt15318872/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Secret_Invasion_2023": {
+      "image": "posters/Secret_Invasion_2023.webp",
+      "accent": "#363a3c",
+      "source": "https://en.wikipedia.org/wiki/Secret_Invasion_%28miniseries%29",
+      "width": 310,
+      "height": 122
+    },
+    "I_Am_Groot_2022": {
+      "image": "posters/I_Am_Groot_2022.webp",
+      "accent": "#73db3c",
+      "source": "https://en.wikipedia.org/wiki/I_Am_Groot",
+      "width": 310,
+      "height": 174
+    },
+    "Echo_2024": {
+      "image": "posters/Echo_2024.webp",
+      "accent": "#363636",
+      "source": "https://en.wikipedia.org/wiki/Echo_%28miniseries%29",
+      "width": 310,
+      "height": 170
+    },
+    "Punisher_2017": {
+      "image": "posters/Punisher_2017.webp",
+      "accent": "#3c3d40",
+      "source": "https://en.wikipedia.org/wiki/The_Punisher_%28TV_series%29",
+      "width": 310,
+      "height": 174
+    },
+    "Daredevil_Born_Again_2025": {
+      "image": "posters/Daredevil_Born_Again_2025.webp",
+      "accent": "#aa4137",
+      "source": "https://en.wikipedia.org/wiki/Daredevil%3A_Born_Again",
+      "width": 310,
+      "height": 155
+    },
+    "Punisher_One_Last_Kill_2026": {
+      "image": "posters/Punisher_One_Last_Kill_2026.webp",
+      "accent": "#454849",
+      "source": "https://en.wikipedia.org/wiki/The_Punisher%3A_One_Last_Kill",
+      "width": 260,
+      "height": 385
+    },
+    "Guardians_Holiday_Special_2022": {
+      "image": "posters/Guardians_Holiday_Special_2022.webp",
+      "accent": "#cc6e60",
+      "source": "https://images.metahub.space/poster/small/tt13623136/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Venom_2018": {
+      "image": "posters/Venom_2018.webp",
+      "accent": "#66768c",
+      "source": "https://images.metahub.space/poster/small/tt1270797/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Venom_Let_There_Be_Carnage_2021": {
+      "image": "posters/Venom_Let_There_Be_Carnage_2021.webp",
+      "accent": "#4d83a6",
+      "source": "https://images.metahub.space/poster/small/tt7097896/img",
+      "credit": "Cinemeta poster",
+      "width": 259,
+      "height": 384
+    },
+    "Morbius_2022": {
+      "image": "posters/Morbius_2022.webp",
+      "accent": "#5b7673",
+      "source": "https://images.metahub.space/poster/small/tt5108870/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Spider_Man_2002": {
+      "image": "posters/Spider_Man_2002.webp",
+      "accent": "#dfa770",
+      "source": "https://images.metahub.space/poster/small/tt0145487/img",
+      "credit": "Cinemeta poster",
+      "width": 260,
+      "height": 383
+    },
+    "Spider_Man_2_2004": {
+      "image": "posters/Spider_Man_2_2004.webp",
+      "accent": "#d48b6e",
+      "source": "https://images.metahub.space/poster/small/tt0316654/img",
+      "credit": "Cinemeta poster",
+      "width": 259,
+      "height": 383
+    },
+    "Spider_Man_3_2007": {
+      "image": "posters/Spider_Man_3_2007.webp",
+      "accent": "#e9d6ac",
+      "source": "https://images.metahub.space/poster/small/tt0413300/img",
+      "credit": "Cinemeta poster",
+      "width": 260,
+      "height": 382
+    },
+    "Amazing_Spider_Man_2_2014": {
+      "image": "posters/Amazing_Spider_Man_2_2014.webp",
+      "accent": "#7ebfdf",
+      "source": "https://images.metahub.space/poster/small/tt1872181/img",
+      "credit": "Cinemeta poster",
+      "width": 259,
+      "height": 383
+    },
+    "Agents_of_SHIELD_2013": {
+      "image": "posters/Agents_of_SHIELD_2013.webp",
+      "accent": "#4877a0",
+      "source": "https://images.metahub.space/poster/small/tt2364582/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Agent_Carter_2015": {
+      "image": "posters/Agent_Carter_2015.webp",
+      "accent": "#b8947a",
+      "source": "https://images.metahub.space/poster/small/tt3475734/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Jessica_Jones_2015": {
+      "image": "posters/Jessica_Jones_2015.webp",
+      "accent": "#d67970",
+      "source": "https://images.metahub.space/poster/small/tt2357547/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 444
+    },
+    "Luke_Cage_2016": {
+      "image": "posters/Luke_Cage_2016.webp",
+      "accent": "#bda178",
+      "source": "https://images.metahub.space/poster/small/tt3322314/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Slingshot_2016": {
+      "image": "posters/Slingshot_2016.webp",
+      "accent": "#903a36",
+      "source": "https://images.metahub.space/poster/small/tt6313900/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Iron_Fist_2017": {
+      "image": "posters/Iron_Fist_2017.webp",
+      "accent": "#aa9377",
+      "source": "https://images.metahub.space/poster/small/tt3322310/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Defenders_2017": {
+      "image": "posters/Defenders_2017.webp",
+      "accent": "#ffffff",
+      "source": "https://images.metahub.space/poster/small/tt4230076/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 445
+    },
+    "Inhumans_2017": {
+      "image": "posters/Inhumans_2017.webp",
+      "accent": "#9a524d",
+      "source": "https://images.metahub.space/poster/small/tt4154858/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Runaways_2017": {
+      "image": "posters/Runaways_2017.webp",
+      "accent": "#936e7b",
+      "source": "https://images.metahub.space/poster/small/tt1236246/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Cloak_and_Dagger_2018": {
+      "image": "posters/Cloak_and_Dagger_2018.webp",
+      "accent": "#7c9b7d",
+      "source": "https://images.metahub.space/poster/small/tt5614844/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 441
+    },
+    "XMen_97_2024": {
+      "image": "posters/XMen_97_2024.webp",
+      "accent": "#3996c3",
+      "source": "https://images.metahub.space/poster/small/tt16026746/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Agatha_All_Along_2024": {
+      "image": "posters/Agatha_All_Along_2024.webp",
+      "accent": "#696491",
+      "source": "https://images.metahub.space/poster/small/tt15571732/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Friendly_Neighborhood_Spider_Man_2025": {
+      "image": "posters/Friendly_Neighborhood_Spider_Man_2025.webp",
+      "accent": "#bba671",
+      "source": "https://images.metahub.space/poster/small/tt16027074/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Ironheart_2025": {
+      "image": "posters/Ironheart_2025.webp",
+      "accent": "#cc4542",
+      "source": "https://images.metahub.space/poster/small/tt13623126/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Eyes_of_Wakanda_2025": {
+      "image": "posters/Eyes_of_Wakanda_2025.webp",
+      "accent": "#644462",
+      "source": "https://images.metahub.space/poster/small/tt13968252/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Marvel_Zombies_2025": {
+      "image": "posters/Marvel_Zombies_2025.webp",
+      "accent": "#b57f5c",
+      "source": "https://images.metahub.space/poster/small/tt16027014/img",
+      "credit": "Cinemeta poster",
+      "width": 300,
+      "height": 450
+    },
+    "Wonder_Man_2026": {
+      "image": "posters/Wonder_Man_2026.webp",
+      "accent": "#938274",
+      "source": "https://abc.com/news/5016685c-df6e-4dc8-9049-d1d95a24ea52/category/2743918",
+      "credit": "Artwork source",
+      "width": 310,
+      "height": 459
+    },
+    "What_If_Season_3_2024": {
+      "image": "posters/What_If_Season_3_2024.webp",
+      "accent": "#7391b7",
+      "source": "https://d23.com/the-latest-marvel-trailers-sneak-peak-at-avatar-fire-and-ash-and-much-more-d23-brazil-a-disney-experience/",
+      "credit": "Artwork source",
+      "width": 310,
+      "height": 388
+    },
+    "VisionQuest_2026": {
+      "image": "posters/VisionQuest_2026.webp",
+      "accent": "#756f7e",
+      "source": "https://www.marvel.com/tv-shows/visionquest/1",
+      "credit": "Artwork source",
+      "width": 310,
+      "height": 459
+    },
+    "XMen_Animated_1992": {
+      "image": "posters/XMen_Animated_1992.webp",
+      "accent": "#785b7f",
+      "source": "https://www.kinopoisk.ru/picture/3357696/",
+      "credit": "Artwork source",
+      "width": 310,
+      "height": 412
+    },
+    "WHIH_Newsfront_2015": {
+      "image": "posters/WHIH_Newsfront_2015.webp",
+      "accent": "#466a8a",
+      "source": "https://thetvdb.com/series/whih-newsfront",
+      "credit": "Artwork source",
+      "width": 310,
+      "height": 456
+    },
+    "Daily_Bugle_2019": {
+      "image": "posters/Daily_Bugle_2019.webp",
+      "accent": "#4f714d",
+      "source": "https://www.betaseries.com/pt-br/show/the-daily-bugle",
+      "credit": "Artwork source",
+      "width": 310,
+      "height": 171
+    },
+    "Daredevil_S3_2018": {
+      "image": "posters/Daredevil_S3_2018.jpg",
+      "accent": "#ff526f",
+      "source": "https://www.themoviedb.org/tv/61889-marvel-s-daredevil/season/3/images/posters",
+      "width": 342,
+      "height": 503
+    },
+    "All_Hail_The_King_2014": {
+      "image": "posters/All_Hail_The_King_2014.jpg",
+      "accent": "#aadc55",
+      "source": "https://www.themoviedb.org/movie/253980-marvel-one-shot-all-hail-the-king/images/posters",
+      "width": 342,
+      "height": 456
+    },
+    "I_Am_Groot_First_Steps_2022": {
+      "image": "posters/I_Am_Groot_First_Steps_2022.jpg",
+      "accent": "#93bd53",
+      "source": "https://www.imdb.com/title/tt13820496/",
+      "width": 1879,
+      "height": 2818
+    },
+    "Spider_Man_Into_the_Spider_Verse_2018": {
+      "image": "posters/Spider_Man_Into_the_Spider_Verse_2018.webp",
+      "accent": "#df405a",
+      "source": "https://images.metahub.space/poster/medium/tt4633694/img",
+      "credit": "Poster via Cinemeta",
+      "width": 424,
+      "height": 636
+    },
+    "Spider_Man_Across_the_Spider_Verse_2023": {
+      "image": "posters/Spider_Man_Across_the_Spider_Verse_2023.webp",
+      "accent": "#f04d95",
+      "source": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "credit": "Poster via Cinemeta",
+      "width": 424,
+      "height": 636
+    },
+    "Spider_Man_Beyond_the_Spider_Verse_2027": {
+      "image": "posters/Spider_Man_Beyond_the_Spider_Verse_2027.webp",
+      "accent": "#9f66ee",
+      "source": "https://www.rottentomatoes.com/m/spider_man_beyond_the_spider_verse",
+      "credit": "Promotional artwork via Rotten Tomatoes",
+      "width": 424,
+      "height": 636
+    }
+  },
+  "continuityNotes": [
+    "MCU Spider-Man: Homecoming → Infinity War → Endgame → Far From Home → No Way Home → Brand New Day. Mac Gargan's return as Scorpion is a real callback to Homecoming; it does not need a separate wire. The Raimi, Webb, and Venom crossovers join only where the films actually show them.",
+    "Fox X-Men: Days of Future Past revisits the original and younger casts and changes their history. It is not a confirmed direct lead-in to Logan or Deadpool. Deadpool & Wolverine explicitly revisits Logan; the Wolverine Wade recruits is a different version.",
+    "Guardians: The team’s path into Endgame runs through both early films and Infinity War, then continues via Love and Thunder and the Holiday Special. I Am Groot follows Groot and Rocket on a side branch that rejoins the team’s story at Infinity War. The Vol. 1 → Endgame Morag wire is a Time Heist callback, not a team shortcut. Endgame → Vol. 3 follows the 2014 Gamora, who is absent from the two intervening stories.",
+    "No assumed universe merges: the 2015 Fantastic Four is a separate reboot; the First Steps team is not the Fox team. Announcements and casting do not connect unreleased films.",
+    "Iron Man 2 → The Avengers: Fury's Avengers Initiative and Natasha's recruitment.",
+    "The Avengers → Guardians of the Galaxy: Thanos returns after his Avengers credits tease.",
+    "The Avengers → Captain America: Civil War: The New York attack is shown in the Accords briefing.",
+    "The Avengers → Avengers: Age of Ultron: Loki's scepter reappears in HYDRA's hands.",
+    "Captain America: Civil War → Ant-Man and the Wasp: Scott is under house arrest for his role in the airport fight.",
+    "Ant-Man and the Wasp → Ant-Man and the Wasp: Quantumania: Janet's missing years in the Quantum Realm are revealed.",
+    "Thor: The Dark World → Thor: Love and Thunder: Korg recounts Thor and Jane's history.",
+    "Guardians of the Galaxy Vol. 2 → Guardians of the Galaxy Vol. 3: The Ravagers return, now with the alternate Gamora.",
+    "Raimi Green Goblin: Willem Dafoe’s Norman returns in No Way Home. Norman’s legacy develops through Harry in Spider-Man 2 and Spider-Man 3, so the graph keeps that route and notes the specific Norman callback here.",
+    "Doctor Strange → Doctor Strange in the Multiverse of Madness: Christine Palmer returns, including an alternate incarnation.",
+    "The Incredible Hulk → She-Hulk: Attorney at Law: Blonsky's earlier fight with Hulk comes up in his parole case.",
+    "Daredevil → Daredevil: Born Again: Matt, Fisk, Foggy, and Karen return from the original series.",
+    "Captain America: The First Avenger → What If...?: Peggy takes the super-soldier serum in the Captain Carter branch.",
+    "Avengers: Age of Ultron → What If...?: “What If… Ultron Won?” revisits Vision’s creation in a different universe. That episode is a reference, not the entry point for the Thanos and zombie storyline.",
+    "X-Men: The Last Stand → X-Men: Days of Future Past: The original cast returns; the rewritten future changes Jean's fate.",
+    "X-Men Origins: Wolverine → Deadpool 2: The credits deliberately revisit and parody the earlier Wade Wilson.",
+    "Fantastic Four → Deadpool & Wolverine: Chris Evans returns as Johnny Storm in the Void.",
+    "Series chronology: a series card shows its premiere year, not the year of every episode. Dates in callback labels identify later seasons or episodes, such as Runaways season 3 (2019) and Agents of S.H.I.E.L.D. season 1 (2014).",
+    "Legacy and animated branches: X-Men ’97 continues the 1992 animated series rather than the Fox films. Your Friendly Neighborhood Spider-Man and Marvel Zombies are alternate-universe stories. Standalone titles may have no wire; the atlas doesn’t invent a connection to join them.",
+    "Captain Marvel → The Marvels: Carol's Kree past and her bond with Monica return.",
+    "Animated Spider-Verse: The older live-action clips point to Across as archival callbacks only. The No Way Home dialogue nod, Donald Glover’s Prowler cameo, and the Spot’s visit to Mrs. Chen have their own context wires. These are viewing references, not sequel claims.",
+    "Peter’s sequel and Matt’s branch: Brand New Day directly follows No Way Home for Peter. She-Hulk is a separate stop for Matt, not Peter."
+  ],
+  "announcedReleases": [
+    {
+      "title": "Avengers: Doomsday",
+      "release": "December 18, 2026 (U.S.)",
+      "source": "https://movies.disney.com/avengers-doomsday"
+    },
+    {
+      "title": "Avengers: Secret Wars",
+      "release": "December 2027",
+      "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+    },
+    {
+      "title": "X-Men",
+      "release": "May 5, 2028 (U.S.)",
+      "source": "https://thewaltdisneycompany.com/news/d23-2026-disney-entertainment-showcase/"
+    },
+    {
+      "title": "Ghost Rider",
+      "release": "2028, exact date not listed in Disney’s announcement",
+      "source": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/"
+    },
+    {
+      "title": "Black Panther 3",
+      "release": "December 15, 2028 (U.S.)",
+      "source": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Disney’s MCU release and phase guide",
+      "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+    },
+    {
+      "title": "Sony’s July 31, 2026 release confirmation",
+      "url": "https://www.sony.com/en/SonyInfo/blog/2026/08/04/"
+    },
+    {
+      "title": "Sony’s Brand New Day film guide",
+      "url": "https://www.sonypictures.com/movies/spidermanbrandnewday"
+    },
+    {
+      "title": "cast credits",
+      "url": "https://www.rottentomatoes.com/m/spider_man_brand_new_day/cast-and-crew"
+    },
+    {
+      "title": "Florence Pugh on returning as Yelena",
+      "url": "https://au.variety.com/2026/film/news/florence-pugh-credits-tom-holland-spider-man-brand-new-day-40859/"
+    },
+    {
+      "title": "Disney’s announced Doomsday cast",
+      "url": "https://thewaltdisneycompany.com/news/marvel-studios-avengers-doomsday-cast/"
+    },
+    {
+      "title": "updated Comic-Con cast and release announcement",
+      "url": "https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/"
+    },
+    {
+      "title": "Sony: Homecoming",
+      "url": "https://www.sonypictures.com/movies/spidermanhomecoming"
+    },
+    {
+      "title": "Far From Home",
+      "url": "https://www.sonypictures.com/movies/spidermanfarfromhome"
+    },
+    {
+      "title": "No Way Home",
+      "url": "https://www.sonypictures.com/movies/spidermannowayhome"
+    },
+    {
+      "title": "Disney+: Countdown to Doomsday guide",
+      "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday"
+    },
+    {
+      "title": "Fox's Days of Future Past synopsis",
+      "url": "https://www.disneyplus.com/browse/entity-5b3d1005-eb3b-41bb-8ac6-a025263d8106"
+    },
+    {
+      "title": "Disney on the Guardians Holiday Special and Vol. 3",
+      "url": "https://thewaltdisneycompany.com/news/how-james-gunn-and-marvel-studios-crafted-the-perfect-finale-for-guardians-of-the-galaxy-vol-3/"
+    },
+    {
+      "title": "Disney: The Marvels press kit",
+      "url": "https://press.disney.co.uk/press-kit/the-marvels"
+    },
+    {
+      "title": "Marvel: Loki and the TVA",
+      "url": "https://www.marvel.com/tv-shows/loki/1/episode-2/"
+    },
+    {
+      "title": "Sony: The Last Dance",
+      "url": "https://www.sonypictures.com/movies/venomthelastdance"
+    },
+    {
+      "title": "Disney+: VisionQuest and its returning characters",
+      "url": "https://www.disneyplus.com/explore/articles/marvel-visionquest"
+    },
+    {
+      "title": "Wonder Man and Trevor Slattery",
+      "url": "https://www.disneyplus.com/explore/articles/marvels-wonder-man"
+    },
+    {
+      "title": "Jessica Jones’s return in Daredevil: Born Again season 2",
+      "url": "https://www.disneyplus.com/explore/articles/daredevil-born-again-season-2"
+    },
+    {
+      "title": "Disney+: Loki Season 2 media kit",
+      "url": "https://press.disneyplus.com/media-kits/loki"
+    },
+    {
+      "title": "Sony: No Way Home’s returning characters",
+      "url": "https://www.sonypictures.com/movies/spidermannowayhome"
+    },
+    {
+      "title": "Clark Gregg on Coulson’s return",
+      "url": "https://www.syfy.com/syfy-wire/clark-gregg-agents-of-shield-coulson-story-philinda"
+    },
+    {
+      "title": "Disney: How What If…? reimagines Infinity War and Ant-Man and the Wasp for Marvel Zombies",
+      "url": "https://thewaltdisneycompany.com/news/marvel-animation-2025-sneak-peek/"
+    },
+    {
+      "title": "Disney+: Eyes of Wakanda",
+      "url": "https://press.disneyplus.com/news/next-on-disney-plus-august-2025"
+    },
+    {
+      "title": "What If… Zombies?!",
+      "url": "https://press.disneyplus.com/disney-plus/what-if/zombies"
+    },
+    {
+      "title": "Your Friendly Neighborhood Spider-Man",
+      "url": "https://www.disneyplus.com/whats-on/entity-b1417e49-48ad-4827-bfd6-94580ecbecd7"
+    },
+    {
+      "title": "Disney+: VisionQuest, White Vision, Tommy and the Maximoff trilogy",
+      "url": "https://www.disneyplus.com/explore/articles/marvel-visionquest"
+    },
+    {
+      "title": "VisionQuest episode summaries",
+      "url": "https://www.disneyplus.com/browse/entity-8744ec55-8d14-4631-99b4-c889a2d6013f"
+    },
+    {
+      "title": "Agatha All Along",
+      "url": "https://www.disneyplus.com/browse/entity-5e474669-a4a2-4b90-a928-5ae7f845090c"
+    },
+    {
+      "title": "Disney+: Matt Murdock’s appearances",
+      "url": "https://www.disneyplus.com/explore/articles/daredevil-born-again-cast-guide"
+    },
+    {
+      "title": "Daredevil episode guide",
+      "url": "https://www.disneyplus.com/browse/entity-b03f0bdc-ebd5-44df-a16a-1a180a88873a"
+    },
+    {
+      "title": "Sony: Matt in No Way Home",
+      "url": "https://www.sonypictures.com/movies/spidermannowayhome"
+    },
+    {
+      "title": "Disney+: Thunderbolts character and viewing guide",
+      "url": "https://www.disneyplus.com/explore/articles/thunderbolts-movie"
+    },
+    {
+      "title": "Disney+: Trevor’s history",
+      "url": "https://www.disneyplus.com/explore/articles/marvels-wonder-man"
+    },
+    {
+      "title": "Marvel: She-Hulk cast and episodes",
+      "url": "https://www.marvel.com/tv-shows/she-hulk-attorney-at-law/1"
+    },
+    {
+      "title": "D23: I Am Groot’s placement in Baby Groot’s timeline",
+      "url": "https://d23.com/how-marvel-studios-is-branching-out-with-i-am-groot/"
+    },
+    {
+      "title": "Marvel Studios’ production notes",
+      "url": "https://lumiere-a.akamaihd.net/v1/documents/i_am_groot_production_brief_final_7-26-22_daf153b8.pdf#page=2"
+    },
+    {
+      "title": "D23: The Guardians after Endgame, including 2014 Gamora and Mantis’s Holiday Special reveal",
+      "url": "https://d23.com/meet-the-characters-of-guardians-of-the-galaxy-vol-3/"
+    },
+    {
+      "title": "Marvel Studios: Bradley Cooper returns as Rocket in I Am Groot",
+      "url": "https://www.marvel.com/articles/tv-shows/sdcc-2022-marvel-studios-animation-panel"
+    },
+    {
+      "title": "D23: where Infinity War leaves Groot and Rocket",
+      "url": "https://d23.com/everything-you-need-to-know-before-seeing-marvel-studios-avengers-endgame/"
+    },
+    {
+      "title": "Disney: Quantumania picks up Scott’s story after Endgame",
+      "url": "https://news.disney.com/ant-man-and-the-wasp-quantumania"
+    },
+    {
+      "title": "Disney: Marvel Zombies is a separate four-part series, not a direct cliffhanger continuation",
+      "url": "https://thewaltdisneycompany.com/news/marvel-zombies-disney-plus/"
+    },
+    {
+      "title": "Disney+: Ms. Marvel introduces Kamala Khan",
+      "url": "https://press.disneyplus.com/news/disney-plus-debuts-trailer-for-ms-marvel"
+    },
+    {
+      "title": "Sony: Into the Spider-Verse",
+      "url": "https://www.sonypictures.com/movies/spidermanintothespiderverse"
+    },
+    {
+      "title": "Sony: Across the Spider-Verse",
+      "url": "https://www.sonypictures.com/movies/spidermanacrossthespiderverse"
+    },
+    {
+      "title": "Sony Animation: Beyond the Spider-Verse",
+      "url": "https://www.sonypicturesanimation.com/projects/films/spider-man-beyond-spider-verse"
+    },
+    {
+      "title": "GamesRadar+: the archival Spider-Man footage in Across",
+      "url": "https://www.gamesradar.com/spider-man-across-the-spider-verse-cameos-marvel-andrew-garfield-tobey-maguire/"
+    },
+    {
+      "title": "Kemp Powers on the No Way Home nod",
+      "url": "https://www.digitalspy.com/movies/a43884356/spider-man-across-spiderverse-mcu-crossover/"
+    },
+    {
+      "title": "the filmmakers on Donald Glover’s live-action cameo",
+      "url": "https://au.rollingstone.com/music/music-news/spider-man-across-the-spider-verse-phil-lord-chris-miller-ending-cameos-donald-glover-2-47821/"
+    }
+  ]
+}

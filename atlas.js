@@ -1,37 +1,15 @@
 'use strict';
-const repo='https://raw.githubusercontent.com/IndibarS/MCU-Movie-List/main/list.md';
+const repo='https://raw.githubusercontent.com/IndibarS/MCU-Movie-List/main/atlas.json';
 const $=id=>document.getElementById(id), svgNS='http://www.w3.org/2000/svg';
 const palette=['#ff687d','#7cc8ed','#ffb16c','#67d6bb','#c69df6','#f1ca62'];
 let model, posters={}, posterSizes=new Map(), visible=[], drawn=[], active=null, dims={w:1,h:1}, view={k:1,x:0,y:0}, positions=new Map(), moved=false;
-function parse(md){
- const match=md.match(/```mermaid\s*([\s\S]*?)```/i);if(!match)throw Error('Missing Mermaid graph');
- let phase=0,isMovie=true;const nodes=new Map(), edges=[];
- for(const row of match[1].split('\n')){
-   const l=row.trim(),p=l.match(/^%% MCU Phase (\d+)/);if(p){phase=+p[1];isMovie=true;continue}
-   if(l.startsWith('%%')){phase=0;if(/^%% (?:MCU|Marvel) series and specials/i.test(l))isMovie=false;else if(/^%% (?:Tom Hardy|Morbius|Tobey Maguire|Andrew Garfield)/i.test(l))isMovie=true;continue}
-   const n=l.match(/^(\w+)\["(.+)"\]$/);
-   if(n){const t=n[2].match(/^(.*) \((\d{4}.*?)\)$/);const upcoming=/upcoming/i.test(n[2]);nodes.set(n[1],{id:n[1],title:t?.[1]??n[2],year:t?.[2]?.replace(', upcoming','')??'',phase,upcoming,isMovie});continue}
-   const e=l.match(/^(\w+)\s+(?:(-->|-\.->)(?:\|([^|]*)\|)?\s*|(--|-\.)\s+(.+?)\s*(-->|\.->)\s+)(\w+)$/);
-   if(e)edges.push({from:e[1],to:e[7],label:e[3]||e[5]||'Story connection'});
- }
- if(!nodes.size||!edges.length||edges.some(e=>!nodes.has(e.from)||!nodes.has(e.to)))throw Error('Invalid graph');
- let trails=[];
- const data=md.match(/<!-- ATLAS_TRAILS\s*([\s\S]*?)\s*END_ATLAS_TRAILS -->/);
- if(data){
-  try{
-   const rows=JSON.parse(data[1]);
-   if(Array.isArray(rows))trails=rows.filter(t=>t&&typeof t.name==='string'&&typeof t.note==='string'&&Array.isArray(t.ids)&&t.ids.length>=2&&t.ids.every(id=>nodes.has(id)));
-  }catch{}
- }
- let events=[];
- const eventData=md.match(/<!-- ATLAS_EVENTS\s*([\s\S]*?)\s*END_ATLAS_EVENTS -->/);
- if(eventData){
-  try{
-   const rows=JSON.parse(eventData[1]);
-   if(Array.isArray(rows))events=rows.filter(t=>t&&typeof t.name==='string'&&typeof t.note==='string'&&Array.isArray(t.ids)&&t.ids.length>=2&&t.ids.every(id=>nodes.has(id)));
-  }catch{}
- }
- return {nodes,edges:removeShortcutWires(edges,[...trails,...events]),trails,events};
+function readAtlas(data){
+ if(data?.schemaVersion!==1||!Array.isArray(data.titles)||!Array.isArray(data.connections)||!Array.isArray(data.characterTrails)||!Array.isArray(data.eventTrails))throw Error('Invalid Atlas data');
+ const {titles,connections,characterTrails:trails,eventTrails:events}=data;
+ const nodes=new Map(titles.map(n=>[n.id,n]));
+ if(!nodes.size||nodes.size!==titles.length||!connections.length||connections.some(e=>!nodes.has(e.from)||!nodes.has(e.to)||typeof e.label!=='string'))throw Error('Invalid Atlas graph');
+ for(const t of [...trails,...events])if(!Array.isArray(t.ids)||t.ids.length<2||t.ids.some(id=>!nodes.has(id)))throw Error('Invalid Atlas trail');
+ return {nodes,edges:removeShortcutWires(connections,[...trails,...events]),trails,events};
 }
 // Reject cycles, and remove a shortcut only through the same named context.
 function removeShortcutWires(edges,tracks=[]){
@@ -211,15 +189,9 @@ $('findmovie').addEventListener('submit',e=>{
 });
 (async()=>{
  try{
-  const loadGraph=async (url,options)=>{const r=await fetch(url,options);if(!r.ok)throw Error('Could not load movie list');return parse(await r.text());};
-  try{
-   model=await loadGraph('./list.md');
-   $('sync').textContent='Connections loaded from the repository movie list.';
-  }catch{
-   model=await loadGraph(repo,{signal:AbortSignal.timeout(4500)});
-   $('sync').textContent='Connections loaded from GitHub main.';
-  }
-  posters=await fetch('./posters.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+  const fetchAtlas=async (url,options)=>{const response=await fetch(url,options);if(!response.ok)throw Error('Could not load Atlas data');const data=await response.json();return {model:readAtlas(data),posters:data.posters??{}};};
+  try{({model,posters}=await fetchAtlas(repo,{signal:AbortSignal.timeout(4500)}));$('sync').textContent='Atlas data loaded from GitHub main.'}
+  catch{({model,posters}=await fetchAtlas('./atlas.json'));$('sync').textContent='Showing the bundled Atlas data.'}
   $('poster-note').textContent='Poster sources are credited per title. Unavailable artwork uses title cards.';
   const target=location.hash.slice(1);const deepLink=model.nodes.has(target);
   if(deepLink)$('detail').hidden=false;
