@@ -17,11 +17,3 @@
 
 .circuit-wire{fill:none;stroke-width:var(--trace-width);stroke-linecap:butt;stroke-linejoin:miter}
 
-.character-trails{margin:.65rem 0;border:1px solid var(--line);border-radius:.5rem;padding:.48rem .6rem}
-.character-trails summary{cursor:pointer;color:var(--violet);font-weight:720;font-size:.88rem}
-.character-trails .trail+.trail{border-top:1px solid var(--line);margin-top:.6rem}
-#detail .character-trails h3{margin:.7rem 0 .35rem;text-transform:none;letter-spacing:0}
-#detail ol.trail-stops{display:flex;flex-wrap:wrap;column-gap:.32rem;row-gap:.25rem;list-style:none;margin:0;padding:0;font-size:.82rem}
-#detail ol.trail-stops li{padding:0;border:0}
-.trail-stops li+li::before{content:'›';padding-right:.28rem;color:var(--muted)}
-#detail .trail p{font-size:.82rem;line-height:1.36;margin:.4rem 0}

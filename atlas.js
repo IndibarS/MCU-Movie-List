@@ -7,9 +7,7 @@ function readAtlas(data){
  const {titles,connections}=data;
  const nodes=new Map(titles.map(n=>[n.id,n]));
  if(!nodes.size||nodes.size!==titles.length||!connections.length||connections.some(e=>!nodes.has(e.from)||!nodes.has(e.to)||typeof e.label!=='string'))throw Error('Invalid Atlas graph');
- const notes=rows=>Array.isArray(rows)?rows.filter(t=>t&&typeof t.name==='string'&&typeof t.note==='string'&&Array.isArray(t.ids)&&t.ids.length>=2&&t.ids.every(id=>nodes.has(id))):[];
- // Display notes are optional and never change the authored graph.
- return {nodes,edges:connections,trails:notes(data.characterTrails),events:notes(data.eventTrails)};
+ return {nodes,edges:connections};
 }
 const fallColor=n=>palette[n.phase ? (n.phase-1)%6 : [...n.id].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
 const color=n=>posters[n.id]?.accent||fallColor(n);
@@ -79,29 +77,12 @@ function paint(){
 
 }
 function make(tag,text,cls){const d=document.createElement(tag);if(text)d.textContent=text;if(cls)d.className=cls;return d}
-function select(id,move=true,keepTrails=false){
+function select(id,move=true){
  const n=model.nodes.get(id);if(!n)return;active=id;history.replaceState(null,'','#'+encodeURIComponent(id));
  const panel=$('detail');panel.hidden=false;panel.replaceChildren();const head=make('div',null,'detail-head'),close=make('button','×');close.id='close';close.setAttribute('aria-label','Close selected title');close.onclick=()=>{panel.hidden=true;active=null;history.replaceState(null,'',location.pathname+location.search);paint()};head.append(make('h2',n.title),close);panel.append(head,make('p',meta(n)));
  const actions=make('div',null,'actions');
  const imdb=make('a','Find on IMDb');imdb.href='https://www.imdb.com/find/?s=tt&q='+encodeURIComponent(n.title+' '+n.year.slice(0,4));imdb.target='_blank';imdb.rel='noopener';actions.append(imdb);
  if(posters[id]?.source){const link=make('a',posters[id].credit||'Poster source');link.href=posters[id].source;link.target='_blank';link.rel='noopener';actions.append(link)}panel.append(actions);
- for(const [heading,group] of [['Character trails',model.trails],['Event trails',model.events]]){
-  const trails=group.filter(t=>t.ids.includes(id));if(!trails.length)continue;
-  const box=make('details',null,'character-trails');box.open=keepTrails;
-  box.append(make('summary',heading+' ('+trails.length+')'));
-  for(const t of trails){
-   const p=make('section',null,'trail');p.append(make('h3',t.name));
-   const list=make('ol',null,'trail-stops');
-   t.ids.forEach(hop=>{
-    const item=make('li');
-    if(hop===id){const here=make('strong',model.nodes.get(hop).title);here.setAttribute('aria-current','step');item.append(here);}
-    else{const b=make('button',model.nodes.get(hop).title);b.type='button';b.onclick=()=>select(hop,true,true);item.append(b);}
-    list.append(item);
-   });
-   p.append(list,make('p',t.note));box.append(p);
-  }
-  panel.append(box);
- }
  const edges=around(id);panel.append(make('h3','Connections · '+edges.length));const ul=make('ul');
  for(const e of edges){const other=e.from===id?e.to:e.from,li=make('li'),b=make('button',model.nodes.get(other).title);b.onclick=()=>select(other);li.append(b,make('small',e.label));ul.append(li)}
  if(!edges.length)panel.append(make('p','No connections are listed for this title yet.'));else panel.append(ul);
