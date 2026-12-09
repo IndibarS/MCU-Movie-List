@@ -1675,10 +1675,10 @@
   ],
   "posters": {
     "Incredible_Hulk_2008": {
-      "image": "https://upload.wikimedia.org/wikipedia/en/a/aa/Hulk_%28circa_2019%29.png",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/f0/The_Incredible_Hulk_%28film%29_poster.jpg",
       "accent": "#6ea96f",
-      "width": 245,
-      "height": 342
+      "width": 260,
+      "height": 384
     },
     "Thor_Ragnarok_2017": {
       "image": "https://upload.wikimedia.org/wikipedia/en/7/7d/Thor_Ragnarok_poster.jpg",
@@ -1807,10 +1807,10 @@
       "height": 450
     },
     "Amazing_Spider_Man_2012": {
-      "image": "https://m.media-amazon.com/images/M/MV5BNjFkOTdkZDQtZGEwZC00NTcwLThjNDgtYmU3MzlhMjJhZjYxXkEyXkFqcGc%40._V1_.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/e0/The_Amazing_Spider-Man_%28film%29_poster.jpg",
       "accent": "#4a6d7f",
-      "width": 640,
-      "height": 960
+      "width": 259,
+      "height": 384
     },
     "Iron_Man_2008": {
       "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Iron_Man_%282008_film%29_poster.jpg/250px-Iron_Man_%282008_film%29_poster.jpg",
