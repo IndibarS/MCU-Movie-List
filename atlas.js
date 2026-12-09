@@ -41,7 +41,7 @@ function card(n){
  const art=document.createElement('span');art.className='art';const mon=document.createElement('span');mon.className='monogram';mon.textContent=n.title.split(/\s+/).slice(0,3).map(w=>w[0]).join('');mon.setAttribute('aria-hidden','true');art.append(mon);
  if(posters[n.id]?.image){
   const img=document.createElement('img');
-  img.src=posters[n.id].image;img.alt='';img.loading='lazy';img.decoding='async';img.onerror=()=>img.remove();art.append(img)
+  img.referrerPolicy='no-referrer';img.src=posters[n.id].image;img.alt='';img.loading='lazy';img.decoding='async';img.onerror=()=>img.remove();art.append(img)
  }
  const label=document.createElement('span'),m=document.createElement('small');label.className='caption';m.textContent=meta(n);label.append(m,document.createTextNode(n.title));b.append(art,label);b.addEventListener('click',()=>{if(!moved){select(n.id,false);if(innerWidth<=760)$('detail').scrollIntoView({block:'nearest'})}});return b;
 }
