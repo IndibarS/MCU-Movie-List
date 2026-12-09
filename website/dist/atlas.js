@@ -211,12 +211,16 @@ $('findmovie').addEventListener('submit',e=>{
 });
 (async()=>{
  try{
-  const response=await fetch('./list.md');if(!response.ok)throw Error(); model=parse(await response.text());
+  const loadGraph=async (url,options)=>{const r=await fetch(url,options);if(!r.ok)throw Error('Could not load movie list');return parse(await r.text());};
+  try{
+   model=await loadGraph('../../list.md');
+   $('sync').textContent='Connections loaded from the repository movie list.';
+  }catch{
+   model=await loadGraph(repo,{signal:AbortSignal.timeout(4500)});
+   $('sync').textContent='Connections loaded from GitHub main.';
+  }
   posters=await fetch('./posters.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
   $('poster-note').textContent='Poster sources are credited per title. Unavailable artwork uses title cards.';
-  const fuse=AbortSignal.timeout(4500);
-  try{const r=await fetch(repo,{signal:fuse});if(!r.ok)throw Error();model=parse(await r.text());$('sync').textContent='Connections loaded from GitHub main.'}
-  catch{$('sync').textContent='Showing the bundled GitHub list snapshot.'}
   const target=location.hash.slice(1);const deepLink=model.nodes.has(target);
   if(deepLink)$('detail').hidden=false;
   render();
