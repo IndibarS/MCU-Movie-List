@@ -8,51 +8,8 @@ function readAtlas(data){
  const nodes=new Map(titles.map(n=>[n.id,n]));
  if(!nodes.size||nodes.size!==titles.length||!connections.length||connections.some(e=>!nodes.has(e.from)||!nodes.has(e.to)||typeof e.label!=='string'))throw Error('Invalid Atlas graph');
  for(const t of [...trails,...events])if(!Array.isArray(t.ids)||t.ids.length<2||t.ids.some(id=>!nodes.has(id)))throw Error('Invalid Atlas trail');
- return {nodes,edges:removeShortcutWires(connections,[...trails,...events]),trails,events};
-}
-// Reject cycles, and remove a shortcut only through the same named context.
-function removeShortcutWires(edges,tracks=[]){
- const outgoing=new Map(), incoming=new Map(), unique=[];
- for(const e of edges){
-  if(!outgoing.has(e.from))outgoing.set(e.from,new Map());
-  const wire=outgoing.get(e.from);
-  if(wire.has(e.to))continue;
-  wire.set(e.to,e);unique.push(e);
-  if(!incoming.has(e.from))incoming.set(e.from,0);
-  incoming.set(e.to,(incoming.get(e.to)||0)+1);
- }
- const queue=[...incoming].filter(([,degree])=>degree===0).map(([id])=>id);
- for(let i=0;i<queue.length;i++){
-  for(const next of outgoing.get(queue[i])?.keys()||[]){
-   const degree=incoming.get(next)-1;incoming.set(next,degree);
-   if(degree===0)queue.push(next);
-  }
- }
- if(queue.length!==incoming.size)throw Error('The callback arrows contain a directed cycle.');
- const key=e=>e.from+':'+e.to, scopes=new Map();
- for(const t of tracks){
-  const scope=(t.kind||'character')+':'+t.name;
-  for(let i=1;i<t.ids.length;i++){
-   const k=t.ids[i-1]+':'+t.ids[i];
-   if(!scopes.has(k))scopes.set(k,new Set());
-   scopes.get(k).add(scope);
-  }
- }
- return unique.filter(edge=>{
-  const tags=scopes.get(key(edge));if(!tags?.size)return true;
-  return ![...tags].every(scope=>{
-   const seen=new Set(), stack=[edge.from];
-   while(stack.length){
-    const at=stack.pop();if(seen.has(at))continue;seen.add(at);
-    for(const next of outgoing.get(at)?.values()||[]){
-     if(next===edge||!scopes.get(key(next))?.has(scope))continue;
-     if(next.to===edge.to)return true;
-     stack.push(next.to);
-    }
-   }
-   return false;
-  });
- });
+ // Connections are authored in atlas.json. Trails are display notes only.
+ return {nodes,edges:connections,trails,events};
 }
 const fallColor=n=>palette[n.phase ? (n.phase-1)%6 : [...n.id].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
 const color=n=>posters[n.id]?.accent||fallColor(n);
