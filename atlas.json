@@ -969,6 +969,14 @@
       "phase": 0,
       "upcoming": false,
       "isMovie": true
+    },
+    {
+      "id": "Ultimate_Spider_Man_2012",
+      "title": "Ultimate Spider-Man",
+      "year": "2012–2017",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
     }
   ],
   "connections": [
@@ -1841,6 +1849,11 @@
       "from": "Avengers_Age_of_Ultron_2015",
       "to": "VisionQuest_2026",
       "label": "Ultron himself returns as an AI persona inside Vision’s programming"
+    },
+    {
+      "from": "Ultimate_Spider_Man_2012",
+      "to": "Spider_Man_Into_the_Spider_Verse_2018",
+      "label": "Alternate Miles Morales: the series’ Spider-Verse arc introduces a Miles who took up the mask after his Peter Parker died; the film follows a different Miles"
     }
   ],
   "posters": {
@@ -2569,6 +2582,12 @@
       "accent": "#d4544b",
       "width": 220,
       "height": 326
+    },
+    "Ultimate_Spider_Man_2012": {
+      "image": "https://lumiere-a.akamaihd.net/v1/images/p_ultimatespiderman_21236_567e3f93.jpeg?region=0%2C0%2C540%2C810",
+      "accent": "#e54d44",
+      "width": 540,
+      "height": 810
     }
   },
   "announcedReleases": [
