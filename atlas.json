@@ -588,8 +588,8 @@
     },
     {
       "id": "Daredevil_Born_Again_2025",
-      "title": "Daredevil: Born Again",
-      "year": "2025–",
+      "title": "Daredevil: Born Again Season 1",
+      "year": "2025",
       "phase": 0,
       "upcoming": false,
       "isMovie": false
@@ -636,16 +636,16 @@
     },
     {
       "id": "Jessica_Jones_2015",
-      "title": "Jessica Jones",
-      "year": "2015–2019",
+      "title": "Jessica Jones Season 1",
+      "year": "2015",
       "phase": 0,
       "upcoming": false,
       "isMovie": false
     },
     {
       "id": "Luke_Cage_2016",
-      "title": "Luke Cage",
-      "year": "2016–2018",
+      "title": "Luke Cage Season 1",
+      "year": "2016",
       "phase": 0,
       "upcoming": false,
       "isMovie": false
@@ -889,6 +889,86 @@
       "phase": 0,
       "upcoming": true,
       "isMovie": true
+    },
+    {
+      "id": "Captain_Marvel_Pager_2019",
+      "title": "Captain Marvel: Pager Mid-Credits Scene",
+      "year": "2019",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Black_Widow_Grave_2021",
+      "title": "Black Widow: Grave Post-Credits Scene",
+      "year": "2021",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Jessica_Jones_S2_2018",
+      "title": "Jessica Jones Season 2",
+      "year": "2018",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Jessica_Jones_S3_2019",
+      "title": "Jessica Jones Season 3",
+      "year": "2019",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Luke_Cage_S2_2018",
+      "title": "Luke Cage Season 2",
+      "year": "2018",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Daredevil_Born_Again_S2_2026",
+      "title": "Daredevil: Born Again Season 2",
+      "year": "2026",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Spider_Man_1967",
+      "title": "Spider-Man (1967 Animated Series)",
+      "year": "1967–1970",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Spectacular_Spider_Man_2008",
+      "title": "The Spectacular Spider-Man",
+      "year": "2008–2009",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": false
+    },
+    {
+      "id": "Blade_1998",
+      "title": "Blade",
+      "year": "1998",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
+    },
+    {
+      "id": "Elektra_2005",
+      "title": "Elektra",
+      "year": "2005",
+      "phase": 0,
+      "upcoming": false,
+      "isMovie": true
     }
   ],
   "connections": [
@@ -954,8 +1034,8 @@
     },
     {
       "from": "Captain_Marvel_2019",
-      "to": "Avengers_Endgame_2019",
-      "label": "Carol answers Fury's pager and joins the Avengers"
+      "to": "Captain_Marvel_Pager_2019",
+      "label": "The emergency pager Carol left with Fury brings her back"
     },
     {
       "from": "Captain_America_The_Winter_Soldier_2014",
@@ -1095,7 +1175,7 @@
     {
       "from": "Daredevil_Born_Again_2025",
       "to": "Punisher_One_Last_Kill_2026",
-      "label": "Frank's solo special follows his return"
+      "label": "Frank’s solo special follows his Season 1 return; its events overlap part of Season 2"
     },
     {
       "from": "Punisher_One_Last_Kill_2026",
@@ -1183,14 +1263,14 @@
       "label": "Clint's Ronin past and Natasha's sacrifice return"
     },
     {
-      "from": "Black_Widow_2021",
+      "from": "Black_Widow_Grave_2021",
       "to": "Hawkeye_2021",
-      "label": "Yelena follows Val's lead about Clint"
+      "label": "Yelena follows Val’s lead about Clint"
     },
     {
       "from": "Avengers_Endgame_2019",
       "to": "WandaVision_2021",
-      "label": "Vision's loss frames Wanda's creation of Westview"
+      "label": "Wanda returns from the Snap; her life after the battle leads to Westview"
     },
     {
       "from": "Avengers_Endgame_2019",
@@ -1465,7 +1545,7 @@
     {
       "from": "Agatha_All_Along_2024",
       "to": "VisionQuest_2026",
-      "label": "Billy helps his twin find a new body; VisionQuest follows Tommy Shepherd"
+      "label": "Billy helps his twin find a new body; VisionQuest follows Thomas Shepard"
     },
     {
       "from": "Iron_Man_3_2013",
@@ -1603,11 +1683,6 @@
       "label": "Wilson Fisk / Kingpin returns"
     },
     {
-      "from": "Defenders_2017",
-      "to": "Daredevil_Born_Again_2025",
-      "label": "Jessica Jones returns"
-    },
-    {
       "from": "Ant_Man_and_the_Wasp_2018",
       "to": "Thunderbolts_2025",
       "label": "Ava Starr / Ghost returns"
@@ -1664,8 +1739,108 @@
     },
     {
       "from": "Avengers_Endgame_2019",
+      "to": "Black_Widow_Grave_2021",
+      "label": "After Natasha’s death, Yelena visits her grave and Val points her toward Clint"
+    },
+    {
+      "from": "Avengers_Infinity_War_2018",
+      "to": "Captain_Marvel_Pager_2019",
+      "label": "Fury sends the distress call Carol answers in the mid-credits scene"
+    },
+    {
+      "from": "Captain_Marvel_Pager_2019",
+      "to": "Avengers_Endgame_2019",
+      "label": "Carol joins the Avengers after answering Fury’s call"
+    },
+    {
+      "from": "Captain_America_Civil_War_2016",
       "to": "Black_Widow_2021",
-      "label": "The post-credits scene at Natasha’s grave follows her death in Endgame"
+      "label": "Natasha goes on the run after helping Steve and Bucky escape"
+    },
+    {
+      "from": "Black_Widow_2021",
+      "to": "Avengers_Infinity_War_2018",
+      "label": "Natasha sets out to reunite the fugitive Avengers and fights alongside Steve and Sam"
+    },
+    {
+      "from": "Defenders_2017",
+      "to": "Jessica_Jones_S2_2018",
+      "label": "Jessica returns to her own investigations after teaming up against the Hand"
+    },
+    {
+      "from": "Jessica_Jones_S2_2018",
+      "to": "Jessica_Jones_S3_2019",
+      "label": "The fallout from Jessica’s mother’s death fractures her relationship with Trish"
+    },
+    {
+      "from": "Defenders_2017",
+      "to": "Luke_Cage_S2_2018",
+      "label": "Luke’s story returns to Harlem after the team defeats the Hand"
+    },
+    {
+      "from": "Luke_Cage_S2_2018",
+      "to": "Jessica_Jones_S3_2019",
+      "label": "Luke returns in Jessica’s finale and talks to her about what to do about Trish"
+    },
+    {
+      "from": "Jessica_Jones_S3_2019",
+      "to": "Daredevil_Born_Again_S2_2026",
+      "label": "Jessica returns to help Matt, and reunites with Luke"
+    },
+    {
+      "from": "Daredevil_Born_Again_2025",
+      "to": "Daredevil_Born_Again_S2_2026",
+      "label": "Matt’s resistance to Mayor Fisk continues"
+    },
+    {
+      "from": "Eyes_of_Wakanda_2025",
+      "to": "Black_Panther_2018",
+      "label": "The finale sets up the vibranium axe Killmonger takes from the museum"
+    },
+    {
+      "from": "XMen_Apocalypse_2016",
+      "to": "XMen_Dark_Phoenix_2019",
+      "label": "Jean Grey and the younger X-Men team return as her powers become the focus"
+    },
+    {
+      "from": "Agent_Carter_2015",
+      "to": "Avengers_Endgame_2019",
+      "label": "Edwin Jarvis returns with Howard Stark during the Time Heist’s 1970 stop"
+    },
+    {
+      "from": "Spider_Man_2002",
+      "to": "Spider_Man_No_Way_Home_2021",
+      "label": "Norman Osborn returns, and his death by his own glider is explicitly recalled"
+    },
+    {
+      "from": "Avengers_Infinity_War_2018",
+      "to": "WandaVision_2021",
+      "label": "Vision’s death in Wakanda is the loss Wanda confronts at Westview"
+    },
+    {
+      "from": "Spider_Man_1967",
+      "to": "Spider_Man_Into_the_Spider_Verse_2018",
+      "label": "Credits callback: Miguel meets the 1967 Spider-Man in a recreation of the pointing gag"
+    },
+    {
+      "from": "Spectacular_Spider_Man_2008",
+      "to": "Spider_Man_Across_the_Spider_Verse_2023",
+      "label": "Spider Society cameo: Josh Keaton returns as the Spectacular Spider-Man"
+    },
+    {
+      "from": "Blade_1998",
+      "to": "Deadpool_3_2024",
+      "label": "Legacy character callback: Wesley Snipes returns as Blade in the Void"
+    },
+    {
+      "from": "Elektra_2005",
+      "to": "Deadpool_3_2024",
+      "label": "Legacy character callback: Jennifer Garner returns as Elektra in the Void"
+    },
+    {
+      "from": "Avengers_Age_of_Ultron_2015",
+      "to": "VisionQuest_2026",
+      "label": "Ultron himself returns as an AI persona inside Vision’s programming"
     }
   ],
   "posters": {
@@ -2334,6 +2509,66 @@
       "accent": "#9f66ee",
       "width": 1280,
       "height": 1920
+    },
+    "Jessica_Jones_S3_2019": {
+      "image": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536296.jpg",
+      "accent": "#966d9b",
+      "width": 210,
+      "height": 295
+    },
+    "Jessica_Jones_S2_2018": {
+      "image": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536295.jpg",
+      "accent": "#805f98",
+      "width": 210,
+      "height": 295
+    },
+    "Luke_Cage_S2_2018": {
+      "image": "https://static.tvmaze.com/uploads/images/medium_portrait/159/397944.jpg",
+      "accent": "#b99554",
+      "width": 210,
+      "height": 295
+    },
+    "Daredevil_Born_Again_S2_2026": {
+      "image": "https://static.tvmaze.com/uploads/images/medium_portrait/611/1528800.jpg",
+      "accent": "#ae403d",
+      "width": 210,
+      "height": 295
+    },
+    "Spider_Man_1967": {
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/40/Spiderman1967.jpg/250px-Spiderman1967.jpg",
+      "accent": "#e95b51",
+      "width": 250,
+      "height": 175
+    },
+    "Black_Widow_Grave_2021": {
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e9/Black_Widow_%282021_film%29_poster.jpg/250px-Black_Widow_%282021_film%29_poster.jpg",
+      "accent": "#9a776f",
+      "width": 250,
+      "height": 371
+    },
+    "Spectacular_Spider_Man_2008": {
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d1/The_Spectacular_Spider-Man_%28TV_series%29_logo.svg/250px-The_Spectacular_Spider-Man_%28TV_series%29_logo.svg.png",
+      "accent": "#e65852",
+      "width": 250,
+      "height": 122
+    },
+    "Blade_1998": {
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/19/Blade_movie.jpg",
+      "accent": "#b54944",
+      "width": 258,
+      "height": 387
+    },
+    "Elektra_2005": {
+      "image": "https://upload.wikimedia.org/wikipedia/en/2/21/Elektra_teaser.jpg",
+      "accent": "#d13c41",
+      "width": 259,
+      "height": 383
+    },
+    "Captain_Marvel_Pager_2019": {
+      "image": "https://upload.wikimedia.org/wikipedia/en/4/4e/Captain_Marvel_%28film%29_poster.jpg",
+      "accent": "#d4544b",
+      "width": 220,
+      "height": 326
     }
   },
   "announcedReleases": [
