@@ -2939,27 +2939,27 @@
       "label": "Tiamut's remains become Celestial Island, the source of adamantium"
     },
     {
-      "from": "Falcon_and_Winter_Soldier_2021",
+      "from": "Falcon_and_Winter_Soldier_2021_S1E06",
       "to": "Captain_America_Brave_New_World_2025",
       "label": "Sam's Captain America mantle, Joaquín Torres, and Isaiah Bradley return"
     },
     {
       "from": "Guardians_of_the_Galaxy_2014",
-      "to": "I_Am_Groot_First_Steps_2022",
+      "to": "I_Am_Groot_First_Steps_2022_S1E01",
       "label": "The potted Baby Groot from the credits takes his first steps"
     },
     {
-      "from": "I_Am_Groot_First_Steps_2022",
+      "from": "I_Am_Groot_First_Steps_2022_S1E01",
       "to": "Guardians_of_the_Galaxy_Vol2_2017",
       "label": "Baby Groot is already out of his pot when Vol. 2 begins"
     },
     {
       "from": "Guardians_of_the_Galaxy_Vol2_2017",
-      "to": "I_Am_Groot_2022",
+      "to": "I_Am_Groot_2022_S1E02",
       "label": "Baby Groot’s later adventures happen after the main story, before the teenage-Groot credits scene"
     },
     {
-      "from": "I_Am_Groot_2022",
+      "from": "I_Am_Groot_2022_S2E05",
       "to": "Avengers_Infinity_War_2018",
       "label": "Baby Groot grows into the teen who joins Rocket and Thor on the way to Wakanda"
     },
@@ -2999,17 +2999,17 @@
       "label": "Strange and Wong refer to the Spider-Man incident"
     },
     {
-      "from": "Daredevil_2015",
-      "to": "Punisher_2017",
+      "from": "Daredevil_2015_S2E13",
+      "to": "Punisher_2017_S1E01",
       "label": "Frank Castle gets his own story after appearing in Daredevil season 2"
     },
     {
-      "from": "Punisher_2017",
-      "to": "Daredevil_Born_Again_2025",
+      "from": "Punisher_2017_S2E13",
+      "to": "Daredevil_Born_Again_2025_S1E04",
       "label": "Frank Castle returns and confronts the use of his symbol"
     },
     {
-      "from": "Daredevil_Born_Again_2025",
+      "from": "Daredevil_Born_Again_2025_S1E09",
       "to": "Punisher_One_Last_Kill_2026",
       "label": "Frank’s solo special follows his Season 1 return; its events overlap part of Season 2"
     },
@@ -3095,87 +3095,87 @@
     },
     {
       "from": "Avengers_Endgame_2019",
-      "to": "Hawkeye_2021",
+      "to": "Hawkeye_2021_S1E01",
       "label": "Clint's Ronin past and Natasha's sacrifice return"
     },
     {
       "from": "Black_Widow_Grave_2021",
-      "to": "Hawkeye_2021",
+      "to": "Hawkeye_2021_S1E04",
       "label": "Yelena follows Val’s lead about Clint"
     },
     {
       "from": "Avengers_Endgame_2019",
-      "to": "WandaVision_2021",
+      "to": "WandaVision_2021_S1E08",
       "label": "Wanda returns from the Snap; her life after the battle leads to Westview"
     },
     {
       "from": "Avengers_Endgame_2019",
-      "to": "Falcon_and_Winter_Soldier_2021",
+      "to": "Falcon_and_Winter_Soldier_2021_S1E01",
       "label": "Sam grapples with the shield Steve passed to him"
     },
     {
       "from": "Avengers_Endgame_2019",
-      "to": "Loki_2021",
+      "to": "Loki_2021_S1E01",
       "label": "The alternate 2012 Loki's escape with the Tesseract is revisited"
     },
     {
-      "from": "Loki_2021",
+      "from": "Loki_2021_S1E06",
       "to": "Ant_Man_and_the_Wasp_Quantumania_2023",
       "label": "He Who Remains and Kang are variants, not the same individual"
     },
     {
-      "from": "Loki_2021",
+      "from": "Loki_2021_S1E05",
       "to": "Deadpool_3_2024",
       "label": "The TVA and the Void return"
     },
     {
-      "from": "WandaVision_2021",
+      "from": "WandaVision_2021_S1E09",
       "to": "Doctor_Strange_Multiverse_of_Madness_2022",
       "label": "Wanda's children and the Darkhold return"
     },
     {
-      "from": "WandaVision_2021",
+      "from": "WandaVision_2021_S1E07",
       "to": "The_Marvels_2023",
       "label": "Monica returns with powers acquired at Westview"
     },
     {
       "from": "Captain_Marvel_2019",
-      "to": "Secret_Invasion_2023",
+      "to": "Secret_Invasion_2023_S1E01",
       "label": "Talos, Fury, and the search for a home for the Skrulls return"
     },
     {
-      "from": "Ms_Marvel_2022",
+      "from": "Ms_Marvel_2022_S1E06",
       "to": "The_Marvels_2023",
       "label": "Kamala's bangle and her switch with Carol return"
     },
     {
-      "from": "Ms_Marvel_2022",
-      "to": "Marvel_Zombies_2025",
+      "from": "Ms_Marvel_2022_S1E01",
+      "to": "Marvel_Zombies_2025_S1E01",
       "label": "Character background: meet Kamala Khan before following her alternate-universe counterpart"
     },
     {
-      "from": "Hawkeye_2021",
+      "from": "Hawkeye_2021_S1E06",
       "to": "The_Marvels_2023",
       "label": "Kate Bishop returns when Kamala approaches her"
     },
     {
       "from": "Shang_Chi_2021",
-      "to": "What_If_Season_2_2023",
+      "to": "What_If_Season_2_2023_S2E07",
       "label": "Alternate Wenwu and the Ten Rings in Hela's branch"
     },
     {
-      "from": "Hawkeye_2021",
-      "to": "Echo_2024",
+      "from": "Hawkeye_2021_S1E06",
+      "to": "Echo_2024_S1E01",
       "label": "Maya's history with Ronin and Fisk is revisited"
     },
     {
-      "from": "Echo_2024",
-      "to": "Daredevil_Born_Again_2025",
+      "from": "Echo_2024_S1E05",
+      "to": "Daredevil_Born_Again_2025_S1E01",
       "label": "Fisk's bid for political power follows his credits-scene interest in the mayoral race"
     },
     {
       "from": "Avengers_Infinity_War_2018",
-      "to": "What_If_2021",
+      "to": "What_If_2021_S1E05",
       "label": "Thanos invades in the alternate What If… Zombies?! timeline"
     },
     {
@@ -3250,88 +3250,87 @@
     },
     {
       "from": "Captain_America_The_First_Avenger_2011",
-      "to": "Agent_Carter_2015",
+      "to": "Agent_Carter_2015_S1E01",
       "label": "Peggy and Howard Stark return in the postwar SSR"
     },
     {
-      "from": "Jessica_Jones_2015",
-      "to": "Luke_Cage_2016",
+      "from": "Jessica_Jones_2015_S1E13",
+      "to": "Luke_Cage_2016_S1E01",
       "label": "Luke gets his own series after his debut in Jessica Jones"
     },
     {
-      "from": "Luke_Cage_2016",
-      "to": "Defenders_2017",
+      "from": "Luke_Cage_2016_S1E13",
+      "to": "Defenders_2017_S1E01",
       "label": "Luke returns and teams up with the other Defenders"
     },
     {
-      "from": "Iron_Fist_2017",
-      "to": "Defenders_2017",
-      "label": "Danny and Colleen's conflict with the Hand carries over",
-      "fromSeason": 1
+      "from": "Iron_Fist_2017_S1E13",
+      "to": "Defenders_2017_S1E01",
+      "label": "Danny and Colleen's conflict with the Hand carries over"
     },
     {
-      "from": "Daredevil_2015",
-      "to": "Defenders_2017",
+      "from": "Daredevil_2015_S2E13",
+      "to": "Defenders_2017_S1E01",
       "label": "Matt and Elektra return in the Hand storyline"
     },
     {
-      "from": "Cloak_and_Dagger_2018",
+      "from": "Cloak_and_Dagger_2018_S2E10",
       "to": "Runaways_2017_S3E08",
       "label": "Tandy and Tyrone appear in the 2019 Runaways episode Devil's Torture Chamber"
     },
     {
-      "from": "Inhumans_2017",
+      "from": "Inhumans_2017_S1E01",
       "to": "Doctor_Strange_Multiverse_of_Madness_2022",
       "label": "Anson Mount returns as an alternate Black Bolt"
     },
     {
       "from": "Spider_Man_Far_From_Home_2019",
-      "to": "VisionQuest_2026",
+      "to": "VisionQuest_2026_S1E01",
       "label": "Tony Stark's E.D.I.T.H. returns"
     },
     {
       "from": "Shang_Chi_2021",
-      "to": "Wonder_Man_2026",
+      "to": "Wonder_Man_2026_S1E01",
       "label": "Trevor Slattery returns from his Ta Lo adventure"
     },
     {
       "from": "Black_Panther_Wakanda_Forever_2022",
-      "to": "Ironheart_2025",
+      "to": "Ironheart_2025_S1E01",
       "label": "Riri Williams returns following her encounter with Wakanda and Talokan"
     },
     {
-      "from": "What_If_2021",
-      "to": "What_If_Season_2_2023",
-      "label": "Captain Carter and Strange Supreme return"
+      "from": "What_If_2021_S1E09",
+      "to": "What_If_Season_2_2023_S2E09",
+      "label": "Captain Carter and Strange Supreme cross paths again"
     },
     {
-      "from": "What_If_Season_2_2023",
-      "to": "What_If_Season_3_2024",
+      "from": "What_If_Season_2_2023_S2E09",
+      "to": "What_If_Season_3_2024_S3E07",
       "label": "Captain Carter and Kahhori return in the Watchers storyline"
     },
     {
-      "from": "What_If_2021",
-      "to": "Marvel_Zombies_2025",
+      "from": "What_If_2021_S1E05",
+      "to": "Marvel_Zombies_2025_S1E01",
       "label": "Separate spin-off expands the world from S1E5 What If… Zombies?!; not a direct cliffhanger sequel"
     },
     {
-      "from": "XMen_Animated_1992",
-      "to": "XMen_97_2024",
+      "from": "XMen_Animated_1992_S5E14",
+      "to": "XMen_97_2024_S1E01",
       "label": "The animated team returns after the original series finale"
     },
     {
       "from": "Ant_Man_and_the_Wasp_Quantumania_2023",
-      "to": "Loki_Season_2_2023",
+      "to": "Loki_Season_2_2023_S2E03",
       "label": "Victor Timely's credits-scene tease pays off"
     },
     {
       "from": "Avengers_Age_of_Ultron_2015",
-      "to": "WHIH_Newsfront_2015",
+      "to": "WHIH_Newsfront_2015_S2E01",
       "label": "The in-universe broadcasts cover the aftermath of Sokovia"
     },
     {
       "from": "Spider_Man_Far_From_Home_2019",
-      "to": "Daily_Bugle_2019",
+      "to": "Daily_Bugle_2019_S1E01",
       "label": "The companion broadcasts follow Jameson's Spider-Man exposé"
     },
     {
@@ -3341,7 +3340,7 @@
     },
     {
       "from": "Spider_Man_No_Way_Home_2021",
-      "to": "She_Hulk_2022",
+      "to": "She_Hulk_2022_S1E08",
       "label": "Matt Murdock later appears as Jennifer’s opposing counsel and as Daredevil"
     },
     {
@@ -3355,23 +3354,23 @@
       "label": "Bucky returns from his Wakandan refuge and joins the defense"
     },
     {
-      "from": "WandaVision_2021",
-      "to": "Agatha_All_Along_2024",
+      "from": "WandaVision_2021_S1E09",
+      "to": "Agatha_All_Along_2024_S1E01",
       "label": "Agatha breaks Wanda’s spell; Billy returns and helps Tommy find a new body"
     },
     {
-      "from": "Defenders_2017",
-      "to": "Daredevil_S3_2018",
+      "from": "Defenders_2017_S1E08",
+      "to": "Daredevil_S3_2018_S3E01",
       "label": "Matt survives the Midland Circle collapse and returns to Hell’s Kitchen"
     },
     {
-      "from": "Daredevil_S3_2018",
+      "from": "Daredevil_S3_2018_S3E13",
       "to": "Spider_Man_No_Way_Home_2021",
       "label": "Matt Murdock returns as Peter Parker’s lawyer"
     },
     {
-      "from": "Agatha_All_Along_2024",
-      "to": "VisionQuest_2026",
+      "from": "Agatha_All_Along_2024_S1E09",
+      "to": "VisionQuest_2026_S1E01",
       "label": "Billy helps his twin find a new body; VisionQuest follows Thomas Shepard"
     },
     {
@@ -3385,13 +3384,13 @@
       "label": "Trevor returns as Wenwu’s prisoner after the Ten Rings break him out"
     },
     {
-      "from": "Hawkeye_2021",
+      "from": "Hawkeye_2021_S1E06",
       "to": "Thunderbolts_2025",
       "label": "Yelena returns after confronting Clint over Natasha’s death"
     },
     {
-      "from": "Daredevil_S3_2018",
-      "to": "Hawkeye_2021",
+      "from": "Daredevil_S3_2018_S3E13",
+      "to": "Hawkeye_2021_S1E05",
       "label": "Wilson Fisk returns as Kingpin"
     },
     {
@@ -3411,7 +3410,7 @@
     },
     {
       "from": "Shang_Chi_2021",
-      "to": "Ms_Marvel_2022",
+      "to": "Ms_Marvel_2022_S1E06",
       "label": "Carol Danvers returns in the credits after appearing in Shang-Chi"
     },
     {
@@ -3425,13 +3424,13 @@
       "label": "Bruce Banner / Hulk returns"
     },
     {
-      "from": "Loki_2021",
-      "to": "Loki_Season_2_2023",
+      "from": "Loki_2021_S1E06",
+      "to": "Loki_Season_2_2023_S2E01",
       "label": "The TVA crisis continues directly from the Season 1 finale"
     },
     {
       "from": "Ant_Man_and_the_Wasp_2018",
-      "to": "What_If_2021",
+      "to": "What_If_2021_S1E05",
       "label": "Alternate 2018 rescue: Janet brings the infection back from the Quantum Realm"
     },
     {
@@ -3455,23 +3454,23 @@
       "label": "Sokovia's destruction is shown in the Accords briefing"
     },
     {
-      "from": "She_Hulk_2022",
+      "from": "She_Hulk_2022_S1E09",
       "to": "Spider_Man_Brand_New_Day_2026",
       "label": "Bruce Banner returns"
     },
     {
       "from": "Shang_Chi_2021",
-      "to": "She_Hulk_2022",
+      "to": "She_Hulk_2022_S1E03",
       "label": "Wong and Blonsky's fight is explained at the parole hearing"
     },
     {
-      "from": "WandaVision_2021",
-      "to": "VisionQuest_2026",
+      "from": "WandaVision_2021_S1E09",
+      "to": "VisionQuest_2026_S1E01",
       "label": "White Vision's story resumes after Westview"
     },
     {
-      "from": "She_Hulk_2022",
-      "to": "Daredevil_Born_Again_2025",
+      "from": "She_Hulk_2022_S1E08",
+      "to": "Daredevil_Born_Again_2025_S1E01",
       "label": "Matt returns to a lead role in Hell’s Kitchen"
     },
     {
@@ -3481,12 +3480,12 @@
     },
     {
       "from": "Doctor_Strange_Multiverse_of_Madness_2022",
-      "to": "She_Hulk_2022",
+      "to": "She_Hulk_2022_S1E03",
       "label": "Wong returns, now called on for Jennifer’s legal cases"
     },
     {
-      "from": "Jessica_Jones_2015",
-      "to": "Defenders_2017",
+      "from": "Jessica_Jones_2015_S1E13",
+      "to": "Defenders_2017_S1E01",
       "label": "Jessica returns to investigate the Hand; the Luke Cage branch tracks Luke, not Jessica"
     },
     {
@@ -3500,8 +3499,8 @@
       "label": "Groot and the other snapped Guardians return; Rocket and Nebula survive and join the Time Heist; Wanda also returns"
     },
     {
-      "from": "Daredevil_2015",
-      "to": "Daredevil_S3_2018",
+      "from": "Daredevil_2015_S2E10",
+      "to": "Daredevil_S3_2018_S3E01",
       "label": "Wilson Fisk / Kingpin returns"
     },
     {
@@ -3516,7 +3515,7 @@
     },
     {
       "from": "Captain_Marvel_2019",
-      "to": "WandaVision_2021",
+      "to": "WandaVision_2021_S1E04",
       "label": "Monica Rambeau returns"
     },
     {
@@ -3541,7 +3540,7 @@
     },
     {
       "from": "Avengers_2012",
-      "to": "Hawkeye_2021",
+      "to": "Hawkeye_2021_S1E01",
       "label": "Kate witnesses the Battle of New York"
     },
     {
@@ -3585,37 +3584,37 @@
       "label": "Natasha sets out to reunite the fugitive Avengers and fights alongside Steve and Sam"
     },
     {
-      "from": "Defenders_2017",
-      "to": "Jessica_Jones_S2_2018",
+      "from": "Defenders_2017_S1E08",
+      "to": "Jessica_Jones_S2_2018_S2E01",
       "label": "Jessica returns to her own investigations after teaming up against the Hand"
     },
     {
-      "from": "Jessica_Jones_S2_2018",
-      "to": "Jessica_Jones_S3_2019",
+      "from": "Jessica_Jones_S2_2018_S2E13",
+      "to": "Jessica_Jones_S3_2019_S3E01",
       "label": "The fallout from Jessica’s mother’s death fractures her relationship with Trish"
     },
     {
-      "from": "Defenders_2017",
-      "to": "Luke_Cage_S2_2018",
+      "from": "Defenders_2017_S1E08",
+      "to": "Luke_Cage_S2_2018_S2E01",
       "label": "Luke’s story returns to Harlem after the team defeats the Hand"
     },
     {
-      "from": "Luke_Cage_S2_2018",
-      "to": "Jessica_Jones_S3_2019",
+      "from": "Luke_Cage_S2_2018_S2E13",
+      "to": "Jessica_Jones_S3_2019_S3E13",
       "label": "Luke returns in Jessica’s finale and talks to her about what to do about Trish"
     },
     {
-      "from": "Jessica_Jones_S3_2019",
-      "to": "Daredevil_Born_Again_S2_2026",
-      "label": "Jessica returns to help Matt, and reunites with Luke"
+      "from": "Jessica_Jones_S3_2019_S3E13",
+      "to": "Daredevil_Born_Again_S2_2026_S2E06",
+      "label": "Jessica returns to help Matt"
     },
     {
-      "from": "Daredevil_Born_Again_2025",
-      "to": "Daredevil_Born_Again_S2_2026",
+      "from": "Daredevil_Born_Again_2025_S1E09",
+      "to": "Daredevil_Born_Again_S2_2026_S2E01",
       "label": "Matt’s resistance to Mayor Fisk continues"
     },
     {
-      "from": "Eyes_of_Wakanda_2025",
+      "from": "Eyes_of_Wakanda_2025_S1E04",
       "to": "Black_Panther_2018",
       "label": "The finale sets up the vibranium axe Killmonger takes from the museum"
     },
@@ -3625,7 +3624,7 @@
       "label": "Jean Grey and the younger X-Men team return as her powers become the focus"
     },
     {
-      "from": "Agent_Carter_2015",
+      "from": "Agent_Carter_2015_S2E10",
       "to": "Avengers_Endgame_2019",
       "label": "Edwin Jarvis returns with Howard Stark during the Time Heist’s 1970 stop"
     },
@@ -3636,16 +3635,16 @@
     },
     {
       "from": "Avengers_Infinity_War_2018",
-      "to": "WandaVision_2021",
+      "to": "WandaVision_2021_S1E08",
       "label": "Vision’s death in Wakanda is the loss Wanda confronts at Westview"
     },
     {
-      "from": "Spider_Man_1967",
+      "from": "Spider_Man_1967_S1E19",
       "to": "Spider_Man_Into_the_Spider_Verse_2018",
       "label": "Credits callback: Miguel meets the 1967 Spider-Man in a recreation of the pointing gag"
     },
     {
-      "from": "Spectacular_Spider_Man_2008",
+      "from": "Spectacular_Spider_Man_2008_S2E13",
       "to": "Spider_Man_Across_the_Spider_Verse_2023",
       "label": "Spider Society cameo: Josh Keaton returns as the Spectacular Spider-Man"
     },
@@ -3661,11 +3660,11 @@
     },
     {
       "from": "Avengers_Age_of_Ultron_2015",
-      "to": "VisionQuest_2026",
+      "to": "VisionQuest_2026_S1E01",
       "label": "Ultron himself returns as an AI persona inside Vision’s programming"
     },
     {
-      "from": "Ultimate_Spider_Man_2012",
+      "from": "Ultimate_Spider_Man_2012_S4E26",
       "to": "Spider_Man_Across_the_Spider_Verse_2023",
       "label": "Spider Society cameo: the animated series’ Peter Parker is among the Spider-People who surround Miles before his escape"
     },
@@ -3681,7 +3680,7 @@
     },
     {
       "from": "Agents_of_SHIELD_2013_S3E11",
-      "to": "Slingshot_2016",
+      "to": "Slingshot_2016_S1E01",
       "label": "Yo-Yo Rodriguez's standalone mission revisits her early S.H.I.E.L.D. service"
     },
     {

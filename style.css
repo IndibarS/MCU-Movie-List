@@ -97,6 +97,4 @@ body.map-pressed .movie-search{opacity:0;pointer-events:none}
 .season-heading{left:130px;right:12px;top:21px}
 .season-heading small{font-size:14px;line-height:1.1;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
 .season-heading strong{font-size:25px}
-.series-connections{color:var(--text);background:none;border:0;padding:0;text-align:left;cursor:pointer}
-.series-connections:hover strong,.series-connections.selected strong{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--ink)}
 .episode-guide-empty{align-self:center;color:var(--text);font-size:12px}
