@@ -61,13 +61,18 @@ const displayTitle=n=>n.episode?n.episode+' · '+n.title:n.title;
 const specials=new Set(['Werewolf_by_Night_2022','Guardians_Holiday_Special_2022','Punisher_One_Last_Kill_2026','All_Hail_The_King_2014']);
 const meta=n=>[n.year,n.upcoming?'Upcoming':n.phase?'Phase '+n.phase:n.isMovie?'':specials.has(n.id)?'Special':'Series'].filter(Boolean).join(' · ');
 // Apply only the latest camera state once per display frame.
-const world=$('world');
-let viewFrame=null,overviewLayer=null;
+const world=$('world'),lineLayer=$('lines');
+let viewFrame=null,overviewLayer=null,lastTraceZoom=null;
 function transform(){
  if(viewFrame!==null)return;
  viewFrame=requestAnimationFrame(()=>{
   viewFrame=null;
   world.style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.k+')';
+  if(view.k!==lastTraceZoom){
+   lastTraceZoom=view.k;
+   // A one-CSS-pixel floor, independent of which poster tiles are ready.
+   lineLayer.style.setProperty('--wire-min',`${1/view.k}px`);
+  }
   overviewLayer?.update(view);
  });
 }
@@ -314,7 +319,7 @@ function render(){
  });
  canvas.append(paths,pads);
    for(const n of tiles){const p=positions.get(n.id),b=n.episodes?seasonCard(n,portDocks):card(n);b.style.left=p.x-p.width/2+'px';b.style.top=p.y-p.height/2+'px';b.style.width=p.width+'px';b.style.height=p.height+'px';layer.append(b)}
- overviewLayer=globalThis.AtlasOverview?.create({world,nodes:layer,lines:canvas,width:dims.w,height:dims.h,onReady:transform});
+ overviewLayer=globalThis.AtlasOverview?.create({world,nodes:layer,width:dims.w,height:dims.h,onReady:transform});
  fit();
  paint();
 }

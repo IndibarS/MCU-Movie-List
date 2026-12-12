@@ -2,7 +2,7 @@
 (function(root){
 'use strict';
 const START=.21,FULL=.16;
-function create({world,nodes,lines,width,height,onReady}){
+function create({world,nodes,width,height,onReady}){
  let building=false,disabled=false,previous=-1;
  const idle=f=>typeof requestIdleCallback==='function'?requestIdleCallback(f,{timeout:250}):setTimeout(f,16);
  const frameIds=()=>Array.from(nodes.children);
@@ -55,21 +55,6 @@ function create({world,nodes,lines,width,height,onReady}){
   }
   ctx.strokeStyle=ink;ctx.lineWidth=4.6;rect(ctx,x,y,w,h,5);ctx.stroke();ctx.restore();
  }
- const strokePaths=new WeakMap();
- function paintWire(ctx,el,level){
-  if(el.localName==='path'){
-   let path=strokePaths.get(el);
-   if(!path){path=new Path2D(el.getAttribute('d'));strokePaths.set(el,path)}
-   ctx.strokeStyle=el.getAttribute('stroke');ctx.lineWidth=Math.max(2.3,1.5/level);ctx.stroke(path);
-  }else if(el.localName==='rect'){
-   ctx.fillStyle=el.getAttribute('fill');
-   ctx.fillRect(+el.getAttribute('x'),+el.getAttribute('y'),+el.getAttribute('width'),+el.getAttribute('height'));
-  }else if(el.localName==='polygon'){
-   const pts=el.getAttribute('points').split(' ').map(p=>p.split(',').map(Number));
-   ctx.beginPath();for(let i=0;i<pts.length;i++)i?ctx.lineTo(...pts[i]):ctx.moveTo(...pts[i]);
-   ctx.closePath();ctx.fillStyle=el.getAttribute('fill');ctx.fill();
-  }
- }
  function waitImage(img){
   if(img.complete&&img.naturalWidth)return Promise.resolve();
   img.loading='eager';
@@ -104,10 +89,9 @@ function create({world,nodes,lines,width,height,onReady}){
  }
  const baseTiles=tilesFor(base,{left:0,top:0,right:width,bottom:height});
  const baseIDs=new Set(baseTiles.map(t=>t.id));
- function index(el,wire){
-  const b=wire?el.getBBox():{x:parseFloat(el.style.left),y:parseFloat(el.style.top),width:parseFloat(el.style.width),height:parseFloat(el.style.height)};
-  const slop=wire?5:0;
-  return {el,x:b.x-slop,y:b.y-slop,r:b.x+b.width+slop,b:b.y+b.height+slop,wire};
+ function index(el){
+  const x=parseFloat(el.style.left),y=parseFloat(el.style.top);
+  return {el,x,y,r:x+parseFloat(el.style.width),b:y+parseFloat(el.style.height)};
  }
  function bake(tile){
   const cell=document.createElement('div'),pic=document.createElement('canvas');
@@ -120,7 +104,7 @@ function create({world,nodes,lines,width,height,onReady}){
   ctx.setTransform(level,0,0,level,GUTTER-x*level,GUTTER-y*level);ctx.imageSmoothingQuality='high';
   for(const item of scene){
    if(item.x>=x+w+g||item.r<=x-g||item.y>=y+h+g||item.b<=y-g)continue;
-   if(item.wire)paintWire(ctx,item.el,level);else paintCard(ctx,item.el);
+   paintCard(ctx,item.el);
   }
   cell.append(pic);cache.set(tile.id,{cell,tick:++clock});
  }
@@ -156,7 +140,7 @@ function create({world,nodes,lines,width,height,onReady}){
   });
  }
  async function prepare(){
-  if(disabled||building||scene||typeof Path2D!=='function')return;
+  if(disabled||building||scene)return;
   building=true;
   try{
    await Promise.all([...nodes.querySelectorAll('img')].map(waitImage));
@@ -169,7 +153,7 @@ function create({world,nodes,lines,width,height,onReady}){
     idle(ready);
    });
    if(nodes.querySelector('.season-backdrop:not([data-baked="true"])'))return;
-   scene=[...frameIds().map(el=>index(el,false)),...[...lines.querySelectorAll('.circuit-wire, .circuit-start, .circuit-arrow')].map(el=>index(el,true))];
+   scene=frameIds().map(index);
    schedule();
   }catch(e){disabled=true;console.warn('Atlas tiles could not be prepared',e)}
   finally{building=false}
