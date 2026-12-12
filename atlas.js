@@ -124,6 +124,23 @@ document.addEventListener('pointermove',e=>{
  searchDock.classList.toggle('near-top',e.clientY<=48);
 });
 document.documentElement.addEventListener('pointerleave',()=>searchDock.classList.remove('near-top'));
+// These keys belong to the Atlas whenever its page has keyboard focus.
+document.addEventListener('keydown',e=>{
+ if(!e.ctrlKey||e.altKey||e.metaKey||e.isComposing)return;
+ const find=e.key.toLowerCase()==='f';
+ const zoomIn=e.key==='+'||e.key==='='||e.code==='NumpadAdd';
+ const zoomOut=e.key==='-'||e.code==='NumpadSubtract';
+ if(!find&&!zoomIn&&!zoomOut)return;
+ e.preventDefault();
+ if(points.size)return;
+ if(find){
+  if(getComputedStyle(searchToggle).display!=='none')setSearchOpen(true);
+  searchQuery.focus({preventScroll:true});
+  searchQuery.select();
+ }else{
+  zoom(zoomIn?1.25:.8);
+ }
+},true);
 document.addEventListener('keydown',e=>{
  if(e.defaultPrevented||e.isComposing||e.ctrlKey||e.altKey||e.metaKey||points.size)return;
  if([...e.key].length!==1||!e.key.trim()||['+','-'].includes(e.key))return;
