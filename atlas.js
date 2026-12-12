@@ -97,9 +97,10 @@ function select(id,move=true){
 let points=new Map(),initialDist=0;
 const map=$('map');
 document.addEventListener('click',e=>{
- if(active===null||e.target.closest?.('#detail, .node, .search-option, .search-go'))return;
+ const from=selector=>e.composedPath().some(el=>el.matches?.(selector));
+ if(active===null||from('#detail, .node, .search-option, .search-go'))return;
  // Releasing a drag must not count as an outside click.
- if(moved&&e.detail!==0&&map.contains(e.target)&&!e.target.closest?.('.zoom'))return;
+ if(moved&&e.detail!==0&&from('#map')&&!from('.zoom'))return;
  dismissDetail();
 });
 document.addEventListener('keydown',e=>{
