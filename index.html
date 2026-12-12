@@ -1,16 +1,44 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#100e16"><meta name="description" content="A poster-based map of MCU movies, character returns and crossovers."><title>MCU Connection Atlas</title><link rel="stylesheet" href="style.css"><script defer src="dagre.min.js"></script><script defer src="circuit.js"></script><script defer src="atlas.js"></script></head>
-<body><header class="top"><a class="brand" href="./"><span>MCU</span> CONNECTION ATLAS</a><a class="repo" href="https://github.com/IndibarS/MCU-Movie-List/blob/main/atlas.json" target="_blank" rel="noopener">GitHub Atlas data</a></header>
-<main><section class="intro"><div><p class="eyebrow">THE MARVEL CINEMATIC UNIVERSE</p><h1>Follow the connections.</h1><p>Pick a poster to see where a character, crossover, or story thread leads.</p></div><div class="stats"><span><b id="titles">–</b> titles</span><span><b id="links">–</b> connections</span></div></section>
-<section class="explorer" aria-label="Explore the MCU">
-<form class="movie-search" id="findmovie" role="search">
- <label for="query" class="sr-only">Find a movie or series</label>
- <input id="query" type="search" list="movie-titles" placeholder="Find a movie or series…" autocomplete="off">
- <datalist id="movie-titles"></datalist>
- <button type="submit">Find</button>
- <span id="search-status" role="status" class="search-status"></span>
-</form>
-<div class="workspace"><div class="content"><div id="map" aria-label="Connection map" tabindex="0"><div id="world"><svg id="lines" aria-hidden="true"></svg><div id="nodes"></div></div><div class="zoom" role="group" aria-label="Zoom controls"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button></div><div class="map-hint">Drag to pan · Scroll to zoom</div></div><p id="empty" hidden role="status">No titles are available.</p></div>
-<aside id="detail" aria-label="Selected title" hidden></aside></div>
-<div class="legend"><span class="line">Watch for context → later callback</span><span class="note">Contains spoilers · Poster artwork belongs to its respective owners</span></div>
-</section>
-<footer><span id="sync">Loading the GitHub movie list…</span></footer></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <meta name="theme-color" content="#100d17">
+ <meta name="description" content="A poster-based map of MCU movies, character returns and crossovers.">
+ <title>MCU Connection Atlas</title>
+ <link rel="stylesheet" href="style.css">
+ <script defer src="dagre.min.js"></script>
+ <script defer src="circuit.js"></script>
+ <script defer src="atlas.js"></script>
+</head>
+<body>
+<main aria-label="MCU Connection Atlas">
+ <div class="search-dock" id="search-dock" role="search" aria-label="Find a movie or series">
+  <button id="search-toggle" type="button" aria-label="Toggle search" aria-controls="findmovie" aria-expanded="false">
+   <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/></svg>
+  </button>
+  <form class="movie-search" id="findmovie">
+   <label for="query" class="sr-only">Find a movie or series</label>
+   <input id="query" type="search" list="movie-titles" placeholder="Find a movie or series…" autocomplete="off">
+   <datalist id="movie-titles"></datalist>
+   <button type="submit">Find</button>
+   <span id="search-status" class="sr-only" role="status"></span>
+  </form>
+ </div>
+ <div id="map" aria-label="Connection map" tabindex="0">
+  <div id="world"><svg id="lines" aria-hidden="true"></svg><div id="nodes"></div></div>
+  <div class="zoom" role="group" aria-label="Zoom controls">
+   <button id="minus" type="button" aria-label="Zoom out">−</button>
+   <button id="plus" type="button" aria-label="Zoom in">+</button>
+   <button id="fit" type="button">Fit</button>
+  </div>
+ </div>
+ <div class="stats" aria-label="Map counts">
+  <span><b id="titles">–</b> titles</span>
+  <span><b id="links">–</b> connections</span>
+ </div>
+ <p id="empty" role="alert" hidden>No titles are available.</p>
+ <aside id="detail" aria-label="Selected title" hidden></aside>
+</main>
+</body>
+</html>

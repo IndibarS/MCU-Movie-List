@@ -43,7 +43,7 @@ function card(n){
   const img=document.createElement('img');
   img.draggable=false;img.referrerPolicy='no-referrer';img.src=posters[n.id].image;img.alt='';img.loading='lazy';img.decoding='async';img.onerror=()=>img.remove();art.append(img)
  }
- const label=document.createElement('span'),m=document.createElement('small');label.className='caption';m.textContent=meta(n);label.append(m,document.createTextNode(n.title));b.append(art,label);b.addEventListener('click',e=>{if(!moved||e.detail===0){select(n.id,false);if(innerWidth<=760)$('detail').scrollIntoView({block:'nearest'})}});return b;
+ const label=document.createElement('span'),m=document.createElement('small');label.className='caption';m.textContent=meta(n);label.append(m,document.createTextNode(n.title));b.append(art,label);b.addEventListener('click',e=>{if(!moved||e.detail===0){select(n.id,false)}});return b;
 }
 function render(){
  visible=[...model.nodes.values()];posterSizes=normalizedPosterSizes(visible,posters);drawn=model.edges;$('empty').hidden=!!visible.length;
@@ -90,8 +90,31 @@ function select(id,move=true){
 }
 let points=new Map(),initialDist=0;
 const map=$('map');
+const searchDock=$('search-dock'),searchToggle=$('search-toggle'),searchQuery=$('query');
+function setSearchOpen(open){
+ searchDock.classList.toggle('is-open',open);
+ searchToggle.setAttribute('aria-expanded',String(open));
+}
+searchToggle.onclick=()=>{
+ const opening=!searchDock.classList.contains('is-open');
+ setSearchOpen(opening);
+ if(opening)searchQuery.focus();
+};
+document.addEventListener('pointermove',e=>{
+ if(e.pointerType==='touch'||points.size||e.buttons)return;
+ searchDock.classList.toggle('near-top',e.clientY<=48);
+});
+document.documentElement.addEventListener('pointerleave',()=>searchDock.classList.remove('near-top'));
+searchDock.addEventListener('keydown',e=>{
+ if(e.key!=='Escape')return;
+ e.preventDefault();
+ setSearchOpen(false);
+ searchDock.classList.remove('near-top');
+ if(getComputedStyle(searchToggle).display!=='none')searchToggle.focus();
+ else map.focus({preventScroll:true});
+});
 map.addEventListener('dragstart',e=>e.preventDefault());
-map.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('.zoom'))return;if(!points.size)moved=false;points.set(e.pointerId,[e.clientX,e.clientY]);if(points.size===2){moved=true;const [a,b]=[...points.values()];initialDist=Math.hypot(a[0]-b[0],a[1]-b[1])}},true);
+map.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('.zoom'))return;if(!points.size){moved=false;document.body.classList.add('map-pressed');searchDock.classList.remove('near-top');setSearchOpen(false)}points.set(e.pointerId,[e.clientX,e.clientY]);if(points.size===2){moved=true;const [a,b]=[...points.values()];initialDist=Math.hypot(a[0]-b[0],a[1]-b[1])}},true);
 map.addEventListener('pointermove',e=>{
  const old=points.get(e.pointerId);if(!old)return;
  const dx=e.clientX-old[0],dy=e.clientY-old[1];if(!moved&&points.size===1&&Math.hypot(dx,dy)<5)return;
@@ -100,8 +123,18 @@ map.addEventListener('pointermove',e=>{
  else{view.x+=dx;view.y+=dy;transform()}
 });
 // Keep a drag from turning into a click at release. The next press resets it.
-window.addEventListener('pointerup',e=>{if(points.delete(e.pointerId)&&!points.size)map.classList.remove('drag')});
-window.addEventListener('pointercancel',e=>{if(points.delete(e.pointerId)){moved=true;if(!points.size)map.classList.remove('drag')}});
+function releasePointer(e){
+ if(!points.delete(e.pointerId))return;
+ if(e.type==='pointercancel')moved=true;
+ if(!points.size){map.classList.remove('drag');document.body.classList.remove('map-pressed')}
+}
+window.addEventListener('pointerup',releasePointer);
+window.addEventListener('pointercancel',releasePointer);
+window.addEventListener('blur',()=>{
+ if(!points.size)return;
+ points.clear();moved=true;
+ map.classList.remove('drag');document.body.classList.remove('map-pressed');
+});
 map.addEventListener('wheel',e=>{if(e.target.closest('.zoom'))return;e.preventDefault();const r=map.getBoundingClientRect();zoom(Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
 map.addEventListener('keydown',e=>{if(e.target!==map)return;const delta={ArrowLeft:[55,0],ArrowRight:[-55,0],ArrowUp:[0,55],ArrowDown:[0,-55]}[e.key];if(delta){e.preventDefault();view.x+=delta[0];view.y+=delta[1];transform()}else if(e.key==='+')zoom(1.25);else if(e.key==='-')zoom(.8)});
 $('plus').onclick=()=>zoom(1.25);$('minus').onclick=()=>zoom(.8);$('fit').onclick=fit;
@@ -132,10 +165,9 @@ $('findmovie').addEventListener('submit',e=>{
   if(!response.ok)throw Error('Could not load Atlas data');
   const data=await response.json();
   model=readAtlas(data);posters=data.posters??{};
-  $('sync').textContent='Showing the deployed Atlas data.';
   const target=location.hash.slice(1);const deepLink=model.nodes.has(target);
   if(deepLink)$('detail').hidden=false;
   render();
   if(deepLink)select(target,true);else center('Spider_Man_Brand_New_Day_2026');
- }catch(e){$('sync').textContent='Could not load the atlas.';$('empty').textContent='The atlas could not load. Reload to try again.';$('empty').hidden=false;console.error(e)}
+ }catch(e){$('empty').textContent='The atlas could not load. Reload to try again.';$('empty').hidden=false;console.error(e)}
 })();
