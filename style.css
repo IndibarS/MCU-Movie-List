@@ -96,3 +96,12 @@ body.map-pressed .movie-search{opacity:0;pointer-events:none}
 .season-heading small{color:var(--muted);font-size:14px;font-weight:700;line-height:1.1;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
 .season-heading strong{font-size:20px;line-height:1.1}
 .episode-guide-empty{align-self:center;color:var(--text);font-size:12px}
+
+/* Keep artwork and the full graph visible, but skip detail paint at map scale. */
+#world.is-overview .season-frame::before{display:none}
+#world.is-overview .season-frame::after{mask:none}
+#world.is-overview :is(.season-heading,.season-episodes,.caption){display:none}
+#world.is-overview :is(.node,.season-frame),#world.is-moving :is(.node,.season-frame){box-shadow:none}
+#world.is-moving:not(.is-overview) .season-frame::before{
+ filter:none;background:linear-gradient(90deg,#201928,#191521)
+}

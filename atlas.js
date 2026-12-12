@@ -60,7 +60,29 @@ const color=n=>posters[n.seriesId??n.id]?.accent||fallColor(model.seriesById.get
 const displayTitle=n=>n.episode?n.episode+' · '+n.title:n.title;
 const specials=new Set(['Werewolf_by_Night_2022','Guardians_Holiday_Special_2022','Punisher_One_Last_Kill_2026','All_Hail_The_King_2014']);
 const meta=n=>[n.year,n.upcoming?'Upcoming':n.phase?'Phase '+n.phase:n.isMovie?'':specials.has(n.id)?'Special':'Series'].filter(Boolean).join(' · ');
-function transform(){ $('world').style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.k+')' }
+// Apply only the latest camera state once per display frame.
+const world=$('world');
+let viewFrame=null,overview=false,motionTimer=null,motionUntil=0;
+function transform(){
+ if(viewFrame!==null)return;
+ viewFrame=requestAnimationFrame(()=>{
+  viewFrame=null;
+  const nextOverview=overview?view.k<.41:view.k<.34;
+  if(nextOverview!==overview){overview=nextOverview;world.classList.toggle('is-overview',overview)}
+  world.style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.k+')';
+ });
+}
+function cameraMotion(){
+ motionUntil=performance.now()+150;
+ if(motionTimer!==null)return;
+ world.classList.add('is-moving');
+ function settle(){
+  const remaining=motionUntil-performance.now();
+  if(remaining>0){motionTimer=setTimeout(settle,remaining);return}
+  motionTimer=null;world.classList.remove('is-moving');
+ }
+ motionTimer=setTimeout(settle,150);
+}
 function fit(){
  const el=$('map');if(!el.clientWidth)return;view.k=Math.min(1.1,Math.max(.035,Math.min((el.clientWidth-30)/dims.w,(el.clientHeight-30)/dims.h)));
  view.x=(el.clientWidth-dims.w*view.k)/2;view.y=(el.clientHeight-dims.h*view.k)/2;transform();
@@ -70,7 +92,7 @@ function center(id,searchZoom=false){
  view.k=searchZoom?Math.min(1.45,el.clientWidth/224,el.clientHeight/264):(el.clientWidth>720?.81:.69);view.x=el.clientWidth/2-p.x*view.k;view.y=el.clientHeight/2-p.y*view.k;transform();
 }
 function zoom(f,x=$('map').clientWidth/2,y=$('map').clientHeight/2){
- const next=Math.min(2.5,Math.max(.035,view.k*f));view.x=x-(x-view.x)*next/view.k;view.y=y-(y-view.y)*next/view.k;view.k=next;transform();
+ const next=Math.min(2.5,Math.max(.035,view.k*f));if(next===view.k)return;cameraMotion();view.x=x-(x-view.x)*next/view.k;view.y=y-(y-view.y)*next/view.k;view.k=next;transform();
 }
 const around=id=>model.edges.filter(e=>e.from===id||e.to===id);
 const episodeTarget=id=>model.seriesById.get(id)?.firstEpisode??id;
@@ -114,7 +136,7 @@ function seasonCard(frame,portDocks){
  }
  if(stops.length>1)card.style.setProperty('--dock-mask','linear-gradient(to right,'+stops.join(',')+',#000 100%)');
  if(poster){
-  const art=make('img',null,'season-art');art.src=poster;art.alt='';art.draggable=false;art.referrerPolicy='no-referrer';card.style.setProperty('--season-art','url('+JSON.stringify(poster)+')');
+  const art=make('img',null,'season-art');art.src=poster;art.alt='';art.decoding='async';art.draggable=false;art.referrerPolicy='no-referrer';card.style.setProperty('--season-art','url('+JSON.stringify(poster)+')');
   art.onerror=()=>art.remove();card.append(art);
  }
  const heading=make('header',null,'season-heading');
@@ -354,7 +376,7 @@ map.addEventListener('pointermove',e=>{
  const dx=e.clientX-old[0],dy=e.clientY-old[1];if(!moved&&points.size===1&&Math.hypot(dx,dy)<5)return;
  points.set(e.pointerId,[e.clientX,e.clientY]);moved=true;map.classList.add('drag');if(!map.hasPointerCapture(e.pointerId))map.setPointerCapture(e.pointerId);
  if(points.size===2){const [a,b]=[...points.values()],dist=Math.hypot(a[0]-b[0],a[1]-b[1]),r=map.getBoundingClientRect();if(initialDist>0&&dist>0)zoom(dist/initialDist,(a[0]+b[0])/2-r.left,(a[1]+b[1])/2-r.top);initialDist=dist}
- else{view.x+=dx;view.y+=dy;transform()}
+ else{cameraMotion();view.x+=dx;view.y+=dy;transform()}
 });
 // Keep a drag from turning into a click at release. The next press resets it.
 function releasePointer(e){
