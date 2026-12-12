@@ -102,3 +102,6 @@ body.map-pressed .movie-search{opacity:0;pointer-events:none}
 .atlas-overview{position:absolute;top:0;left:0;display:none;pointer-events:none}
 #world.has-baked-overview .atlas-overview{display:block}
 #world.has-baked-overview :is(#nodes,#lines){opacity:var(--atlas-live,1);transition:opacity 90ms linear}
+
+.atlas-tile,.atlas-tile-image{position:absolute;display:block;pointer-events:none}
+.atlas-tile{overflow:hidden}

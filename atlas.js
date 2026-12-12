@@ -68,7 +68,7 @@ function transform(){
  viewFrame=requestAnimationFrame(()=>{
   viewFrame=null;
   world.style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.k+')';
-  overviewLayer?.update(view.k);
+  overviewLayer?.update(view);
  });
 }
 function fit(){
