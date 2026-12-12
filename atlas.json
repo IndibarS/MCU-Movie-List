@@ -448,7 +448,24 @@
       "year": "2021",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/394/985739.jpg",
+          "episodes": [
+            { "title": "Filmed Before a Live Studio Audience", "year": "2021", "episodeNumber": 1 },
+            { "title": "Don't Touch That Dial", "year": "2021", "episodeNumber": 2 },
+            { "title": "Now in Color", "year": "2021", "episodeNumber": 3 },
+            { "title": "We Interrupt This Program", "year": "2021", "episodeNumber": 4 },
+            { "title": "On a Very Special Episode…", "year": "2021", "episodeNumber": 5 },
+            { "title": "All-New Halloween Spooktacular!", "year": "2021", "episodeNumber": 6 },
+            { "title": "Breaking the Fourth Wall", "year": "2021", "episodeNumber": 7 },
+            { "title": "Previously On", "year": "2021", "episodeNumber": 8 },
+            { "title": "The Series Finale", "year": "2021", "episodeNumber": 9 }
+          ]
+        }
+      ]
     },
     {
       "id": "Falcon_and_Winter_Soldier_2021",
@@ -456,7 +473,21 @@
       "year": "2021",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": null,
+          "episodes": [
+            { "title": "New World Order", "year": "2021", "episodeNumber": 1 },
+            { "title": "The Star Spangled Man", "year": "2021", "episodeNumber": 2 },
+            { "title": "Power Broker", "year": "2021", "episodeNumber": 3 },
+            { "title": "The Whole World Is Watching", "year": "2021", "episodeNumber": 4 },
+            { "title": "Truth", "year": "2021", "episodeNumber": 5 },
+            { "title": "One World, One People", "year": "2021", "episodeNumber": 6 }
+          ]
+        }
+      ]
     },
     {
       "id": "Loki_2021",
@@ -464,7 +495,21 @@
       "year": "2021",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/363/909018.jpg",
+          "episodes": [
+            { "title": "Glorious Purpose", "year": "2021", "episodeNumber": 1 },
+            { "title": "The Variant", "year": "2021", "episodeNumber": 2 },
+            { "title": "Lamentis", "year": "2021", "episodeNumber": 3 },
+            { "title": "The Nexus Event", "year": "2021", "episodeNumber": 4 },
+            { "title": "Journey Into Mystery", "year": "2021", "episodeNumber": 5 },
+            { "title": "For All Time. Always.", "year": "2021", "episodeNumber": 6 }
+          ]
+        }
+      ]
     },
     {
       "id": "Loki_Season_2_2023",
@@ -472,7 +517,21 @@
       "year": "2023",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/477/1193470.jpg",
+          "episodes": [
+            { "title": "Ouroboros", "year": "2023", "episodeNumber": 1 },
+            { "title": "Breaking Brad", "year": "2023", "episodeNumber": 2 },
+            { "title": "1893", "year": "2023", "episodeNumber": 3 },
+            { "title": "Heart of the TVA", "year": "2023", "episodeNumber": 4 },
+            { "title": "Science/Fiction", "year": "2023", "episodeNumber": 5 },
+            { "title": "Glorious Purpose", "year": "2023", "episodeNumber": 6 }
+          ]
+        }
+      ]
     },
     {
       "id": "What_If_2021",
@@ -480,7 +539,24 @@
       "year": "2021",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/363/909034.jpg",
+          "episodes": [
+            { "title": "What If… Captain Carter Were the First Avenger?", "year": "2021", "episodeNumber": 1 },
+            { "title": "What If… T'Challa Became a Star-Lord?", "year": "2021", "episodeNumber": 2 },
+            { "title": "What If... The World Lost its Mightiest Heroes?", "year": "2021", "episodeNumber": 3 },
+            { "title": "What If… Doctor Strange Lost His Heart Instead of His Hands?", "year": "2021", "episodeNumber": 4 },
+            { "title": "What If... Zombies!?", "year": "2021", "episodeNumber": 5 },
+            { "title": "What If… Killmonger Rescued Tony Stark?", "year": "2021", "episodeNumber": 6 },
+            { "title": "What If… Thor Were an Only Child?", "year": "2021", "episodeNumber": 7 },
+            { "title": "What If... Ultron Won?", "year": "2021", "episodeNumber": 8 },
+            { "title": "What If... The Watcher Broke His Oath?", "year": "2021", "episodeNumber": 9 }
+          ]
+        }
+      ]
     },
     {
       "id": "What_If_Season_2_2023",
@@ -488,7 +564,24 @@
       "year": "2023",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/487/1217726.jpg",
+          "episodes": [
+            { "title": "What If... Nebula Joined the Nova Corps?", "year": "2023", "episodeNumber": 1 },
+            { "title": "What If... Peter Quill Attacked Earth's Mightiest Heroes?", "year": "2023", "episodeNumber": 2 },
+            { "title": "What If... Happy Hogan Saved Christmas?", "year": "2023", "episodeNumber": 3 },
+            { "title": "What If... Iron Man Crashed into the Grandmaster?", "year": "2023", "episodeNumber": 4 },
+            { "title": "What If... Captain Carter Fought the Hydra Stomper?", "year": "2023", "episodeNumber": 5 },
+            { "title": "What If... Kahhori Reshaped the World?", "year": "2023", "episodeNumber": 6 },
+            { "title": "What If... Hela Found the Ten Rings?", "year": "2023", "episodeNumber": 7 },
+            { "title": "What If... The Avengers Assembled in 1602?", "year": "2023", "episodeNumber": 8 },
+            { "title": "What If... Strange Supreme Intervened?", "year": "2023", "episodeNumber": 9 }
+          ]
+        }
+      ]
     },
     {
       "id": "Hawkeye_2021",
@@ -496,7 +589,21 @@
       "year": "2021",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/369/922967.jpg",
+          "episodes": [
+            { "title": "Never Meet Your Heroes", "year": "2021", "episodeNumber": 1 },
+            { "title": "Hide and Seek", "year": "2021", "episodeNumber": 2 },
+            { "title": "Echoes", "year": "2021", "episodeNumber": 3 },
+            { "title": "Partners, Am I Right?", "year": "2021", "episodeNumber": 4 },
+            { "title": "Ronin", "year": "2021", "episodeNumber": 5 },
+            { "title": "So This Is Christmas?", "year": "2021", "episodeNumber": 6 }
+          ]
+        }
+      ]
     },
     {
       "id": "Moon_Knight_2022",
@@ -504,7 +611,21 @@
       "year": "2022",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/396/990441.jpg",
+          "episodes": [
+            { "title": "The Goldfish Problem", "year": "2022", "episodeNumber": 1 },
+            { "title": "Summon the Suit", "year": "2022", "episodeNumber": 2 },
+            { "title": "The Friendly Type", "year": "2022", "episodeNumber": 3 },
+            { "title": "The Tomb", "year": "2022", "episodeNumber": 4 },
+            { "title": "Asylum", "year": "2022", "episodeNumber": 5 },
+            { "title": "Gods and Monsters", "year": "2022", "episodeNumber": 6 }
+          ]
+        }
+      ]
     },
     {
       "id": "Ms_Marvel_2022",
@@ -512,7 +633,21 @@
       "year": "2022",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/412/1030958.jpg",
+          "episodes": [
+            { "title": "Generation Why", "year": "2022", "episodeNumber": 1 },
+            { "title": "Crushed", "year": "2022", "episodeNumber": 2 },
+            { "title": "Destined", "year": "2022", "episodeNumber": 3 },
+            { "title": "Seeing Red", "year": "2022", "episodeNumber": 4 },
+            { "title": "Time and Again", "year": "2022", "episodeNumber": 5 },
+            { "title": "No Normal", "year": "2022", "episodeNumber": 6 }
+          ]
+        }
+      ]
     },
     {
       "id": "She_Hulk_2022",
@@ -520,7 +655,24 @@
       "year": "2022",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/416/1042189.jpg",
+          "episodes": [
+            { "title": "A Normal Amount of Rage", "year": "2022", "episodeNumber": 1 },
+            { "title": "Superhuman Law", "year": "2022", "episodeNumber": 2 },
+            { "title": "The People vs. Emil Blonsky", "year": "2022", "episodeNumber": 3 },
+            { "title": "Is This Not Real Magic?", "year": "2022", "episodeNumber": 4 },
+            { "title": "Mean, Green, and Straight Poured into These Jeans", "year": "2022", "episodeNumber": 5 },
+            { "title": "Just Jen", "year": "2022", "episodeNumber": 6 },
+            { "title": "The Retreat", "year": "2022", "episodeNumber": 7 },
+            { "title": "Ribbit and Rip it", "year": "2022", "episodeNumber": 8 },
+            { "title": "Whose Show Is This?", "year": "2022", "episodeNumber": 9 }
+          ]
+        }
+      ]
     },
     {
       "id": "Werewolf_by_Night_2022",
@@ -536,7 +688,21 @@
       "year": "2023",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/426/1067116.jpg",
+          "episodes": [
+            { "title": "Resurrection", "year": "2023", "episodeNumber": 1 },
+            { "title": "Promises", "year": "2023", "episodeNumber": 2 },
+            { "title": "Betrayed", "year": "2023", "episodeNumber": 3 },
+            { "title": "Beloved", "year": "2023", "episodeNumber": 4 },
+            { "title": "Harvest", "year": "2023", "episodeNumber": 5 },
+            { "title": "Home", "year": "2023", "episodeNumber": 6 }
+          ]
+        }
+      ]
     },
     {
       "id": "I_Am_Groot_First_Steps_2022",
@@ -544,7 +710,16 @@
       "year": "2022",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://m.media-amazon.com/images/M/MV5BZWI5NDZiNTYtYjI5Yy00MTNlLWI2ZjktMWFlNDMyYmQ5YTE3XkEyXkFqcGc%40._V1_.jpg",
+          "episodes": [
+            { "title": "Groot's First Steps", "year": "2022", "episodeNumber": 1 }
+          ]
+        }
+      ]
     },
     {
       "id": "I_Am_Groot_2022",
@@ -552,7 +727,30 @@
       "year": "2022–2023",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/416/1041836.jpg",
+          "episodes": [
+            { "title": "The Little Guy", "year": "2022", "episodeNumber": 2 },
+            { "title": "Groot's Pursuit", "year": "2022", "episodeNumber": 3 },
+            { "title": "Groot Takes a Bath", "year": "2022", "episodeNumber": 4 },
+            { "title": "Magnum Opus", "year": "2022", "episodeNumber": 5 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/472/1182458.jpg",
+          "episodes": [
+            { "title": "Are You My Groot?", "year": "2023", "episodeNumber": 1 },
+            { "title": "Groot Noses Around", "year": "2023", "episodeNumber": 2 },
+            { "title": "Groot's Snow Day", "year": "2023", "episodeNumber": 3 },
+            { "title": "Groot's Sweet Treat", "year": "2023", "episodeNumber": 4 },
+            { "title": "Groot and the Great Prophecy", "year": "2023", "episodeNumber": 5 }
+          ]
+        }
+      ]
     },
     {
       "id": "Echo_2024",
@@ -560,7 +758,20 @@
       "year": "2024",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/485/1213825.jpg",
+          "episodes": [
+            { "title": "Chafa", "year": "2024", "episodeNumber": 1 },
+            { "title": "Lowak", "year": "2024", "episodeNumber": 2 },
+            { "title": "Tuklo", "year": "2024", "episodeNumber": 3 },
+            { "title": "Taloa", "year": "2024", "episodeNumber": 4 },
+            { "title": "Maya", "year": "2024", "episodeNumber": 5 }
+          ]
+        }
+      ]
     },
     {
       "id": "Daredevil_2015",
@@ -568,7 +779,47 @@
       "year": "2015–2016",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/24/60850.jpg",
+          "episodes": [
+            { "title": "Into the Ring", "year": "2015", "episodeNumber": 1 },
+            { "title": "Cut Man", "year": "2015", "episodeNumber": 2 },
+            { "title": "Rabbit in a Snowstorm", "year": "2015", "episodeNumber": 3 },
+            { "title": "In the Blood", "year": "2015", "episodeNumber": 4 },
+            { "title": "World on Fire", "year": "2015", "episodeNumber": 5 },
+            { "title": "Condemned", "year": "2015", "episodeNumber": 6 },
+            { "title": "Stick", "year": "2015", "episodeNumber": 7 },
+            { "title": "Shadows in the Glass", "year": "2015", "episodeNumber": 8 },
+            { "title": "Speak of the Devil", "year": "2015", "episodeNumber": 9 },
+            { "title": "Nelson v. Murdock", "year": "2015", "episodeNumber": 10 },
+            { "title": "The Path of the Righteous", "year": "2015", "episodeNumber": 11 },
+            { "title": "The Ones We Leave Behind", "year": "2015", "episodeNumber": 12 },
+            { "title": "Daredevil", "year": "2015", "episodeNumber": 13 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/49/123156.jpg",
+          "episodes": [
+            { "title": "Bang", "year": "2016", "episodeNumber": 1 },
+            { "title": "Dogs to a Gunfight", "year": "2016", "episodeNumber": 2 },
+            { "title": "New York's Finest", "year": "2016", "episodeNumber": 3 },
+            { "title": "Penny and Dime", "year": "2016", "episodeNumber": 4 },
+            { "title": "Kinbaku", "year": "2016", "episodeNumber": 5 },
+            { "title": "Regrets Only", "year": "2016", "episodeNumber": 6 },
+            { "title": "Semper Fidelis", "year": "2016", "episodeNumber": 7 },
+            { "title": "Guilty as Sin", "year": "2016", "episodeNumber": 8 },
+            { "title": "Seven Minutes in Heaven", "year": "2016", "episodeNumber": 9 },
+            { "title": "The Man in the Box", "year": "2016", "episodeNumber": 10 },
+            { "title": ".380", "year": "2016", "episodeNumber": 11 },
+            { "title": "The Dark at the End of the Tunnel", "year": "2016", "episodeNumber": 12 },
+            { "title": "A Cold Day in Hell's Kitchen", "year": "2016", "episodeNumber": 13 }
+          ]
+        }
+      ]
     },
     {
       "id": "Daredevil_S3_2018",
@@ -576,7 +827,28 @@
       "year": "2018",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 3,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536297.jpg",
+          "episodes": [
+            { "title": "Resurrection", "year": "2018", "episodeNumber": 1 },
+            { "title": "Please", "year": "2018", "episodeNumber": 2 },
+            { "title": "No Good Deed", "year": "2018", "episodeNumber": 3 },
+            { "title": "Blindsided", "year": "2018", "episodeNumber": 4 },
+            { "title": "The Perfect Game", "year": "2018", "episodeNumber": 5 },
+            { "title": "The Devil You Know", "year": "2018", "episodeNumber": 6 },
+            { "title": "Aftermath", "year": "2018", "episodeNumber": 7 },
+            { "title": "Upstairs/Downstairs", "year": "2018", "episodeNumber": 8 },
+            { "title": "Revelations", "year": "2018", "episodeNumber": 9 },
+            { "title": "Karen", "year": "2018", "episodeNumber": 10 },
+            { "title": "Reunion", "year": "2018", "episodeNumber": 11 },
+            { "title": "One Last Shot", "year": "2018", "episodeNumber": 12 },
+            { "title": "A New Napkin", "year": "2018", "episodeNumber": 13 }
+          ]
+        }
+      ]
     },
     {
       "id": "Punisher_2017",
@@ -584,7 +856,47 @@
       "year": "2017–2019",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536287.jpg",
+          "episodes": [
+            { "title": "3AM", "year": "2017", "episodeNumber": 1 },
+            { "title": "Two Dead Men", "year": "2017", "episodeNumber": 2 },
+            { "title": "Kandahar", "year": "2017", "episodeNumber": 3 },
+            { "title": "Resupply", "year": "2017", "episodeNumber": 4 },
+            { "title": "Gunner", "year": "2017", "episodeNumber": 5 },
+            { "title": "The Judas Goat", "year": "2017", "episodeNumber": 6 },
+            { "title": "Crosshairs", "year": "2017", "episodeNumber": 7 },
+            { "title": "Cold Steel", "year": "2017", "episodeNumber": 8 },
+            { "title": "Front Toward Enemy", "year": "2017", "episodeNumber": 9 },
+            { "title": "Virtue of the Vicious", "year": "2017", "episodeNumber": 10 },
+            { "title": "Danger Close", "year": "2017", "episodeNumber": 11 },
+            { "title": "Home", "year": "2017", "episodeNumber": 12 },
+            { "title": "Memento Mori", "year": "2017", "episodeNumber": 13 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536288.jpg",
+          "episodes": [
+            { "title": "Roadhouse Blues", "year": "2019", "episodeNumber": 1 },
+            { "title": "Fight or Flight", "year": "2019", "episodeNumber": 2 },
+            { "title": "Trouble the Water", "year": "2019", "episodeNumber": 3 },
+            { "title": "Scar Tissue", "year": "2019", "episodeNumber": 4 },
+            { "title": "One-Eyed Jacks", "year": "2019", "episodeNumber": 5 },
+            { "title": "Nakazat", "year": "2019", "episodeNumber": 6 },
+            { "title": "One Bad Day", "year": "2019", "episodeNumber": 7 },
+            { "title": "My Brother's Keeper", "year": "2019", "episodeNumber": 8 },
+            { "title": "Flustercluck", "year": "2019", "episodeNumber": 9 },
+            { "title": "The Dark Hearts of Men", "year": "2019", "episodeNumber": 10 },
+            { "title": "The Abyss", "year": "2019", "episodeNumber": 11 },
+            { "title": "Collision Course", "year": "2019", "episodeNumber": 12 },
+            { "title": "The Whirlwind", "year": "2019", "episodeNumber": 13 }
+          ]
+        }
+      ]
     },
     {
       "id": "Daredevil_Born_Again_2025",
@@ -592,7 +904,24 @@
       "year": "2025",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/552/1380878.jpg",
+          "episodes": [
+            { "title": "Heaven’s Half Hour", "year": "2025", "episodeNumber": 1 },
+            { "title": "Optics", "year": "2025", "episodeNumber": 2 },
+            { "title": "The Hollow of His Hand", "year": "2025", "episodeNumber": 3 },
+            { "title": "Sic Semper Systema", "year": "2025", "episodeNumber": 4 },
+            { "title": "With Interest", "year": "2025", "episodeNumber": 5 },
+            { "title": "Excessive Force", "year": "2025", "episodeNumber": 6 },
+            { "title": "Art for Art’s Sake", "year": "2025", "episodeNumber": 7 },
+            { "title": "Isle of Joy", "year": "2025", "episodeNumber": 8 },
+            { "title": "Straight to Hell", "year": "2025", "episodeNumber": 9 }
+          ]
+        }
+      ]
     },
     {
       "id": "Punisher_One_Last_Kill_2026",
@@ -1220,7 +1549,39 @@
       "year": "2015–2016",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/24/60845.jpg",
+          "episodes": [
+            { "title": "Now Is Not the End", "year": "2015", "episodeNumber": 1 },
+            { "title": "Bridge and Tunnel", "year": "2015", "episodeNumber": 2 },
+            { "title": "Time and Tide", "year": "2015", "episodeNumber": 3 },
+            { "title": "The Blitzkrieg Button", "year": "2015", "episodeNumber": 4 },
+            { "title": "The Iron Ceiling", "year": "2015", "episodeNumber": 5 },
+            { "title": "A Sin to Err", "year": "2015", "episodeNumber": 6 },
+            { "title": "Snafu", "year": "2015", "episodeNumber": 7 },
+            { "title": "Valediction", "year": "2015", "episodeNumber": 8 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/40/100824.jpg",
+          "episodes": [
+            { "title": "The Lady in the Lake", "year": "2016", "episodeNumber": 1 },
+            { "title": "A View in the Dark", "year": "2016", "episodeNumber": 2 },
+            { "title": "Better Angels", "year": "2016", "episodeNumber": 3 },
+            { "title": "Smoke & Mirrors", "year": "2016", "episodeNumber": 4 },
+            { "title": "The Atomic Job", "year": "2016", "episodeNumber": 5 },
+            { "title": "Life of the Party", "year": "2016", "episodeNumber": 6 },
+            { "title": "Monsters", "year": "2016", "episodeNumber": 7 },
+            { "title": "The Edge of Mystery", "year": "2016", "episodeNumber": 8 },
+            { "title": "A Little Song and Dance", "year": "2016", "episodeNumber": 9 },
+            { "title": "Hollywood Ending", "year": "2016", "episodeNumber": 10 }
+          ]
+        }
+      ]
     },
     {
       "id": "Jessica_Jones_2015",
@@ -1228,7 +1589,28 @@
       "year": "2015",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/48/120767.jpg",
+          "episodes": [
+            { "title": "AKA Ladies Night", "year": "2015", "episodeNumber": 1 },
+            { "title": "AKA Crush Syndrome", "year": "2015", "episodeNumber": 2 },
+            { "title": "AKA It's Called Whiskey", "year": "2015", "episodeNumber": 3 },
+            { "title": "AKA 99 Friends", "year": "2015", "episodeNumber": 4 },
+            { "title": "AKA The Sandwich Saved Me", "year": "2015", "episodeNumber": 5 },
+            { "title": "AKA You're a Winner!", "year": "2015", "episodeNumber": 6 },
+            { "title": "AKA Top Shelf Perverts", "year": "2015", "episodeNumber": 7 },
+            { "title": "AKA WWJD?", "year": "2015", "episodeNumber": 8 },
+            { "title": "AKA Sin Bin", "year": "2015", "episodeNumber": 9 },
+            { "title": "AKA 1,000 Cuts", "year": "2015", "episodeNumber": 10 },
+            { "title": "AKA I've Got the Blues", "year": "2015", "episodeNumber": 11 },
+            { "title": "AKA Take a Bloody Number", "year": "2015", "episodeNumber": 12 },
+            { "title": "AKA Smile", "year": "2015", "episodeNumber": 13 }
+          ]
+        }
+      ]
     },
     {
       "id": "Luke_Cage_2016",
@@ -1236,7 +1618,28 @@
       "year": "2016",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/159/397945.jpg",
+          "episodes": [
+            { "title": "Moment of Truth", "year": "2016", "episodeNumber": 1 },
+            { "title": "Code of the Streets", "year": "2016", "episodeNumber": 2 },
+            { "title": "Who's Gonna Take the Weight?", "year": "2016", "episodeNumber": 3 },
+            { "title": "Step in the Arena", "year": "2016", "episodeNumber": 4 },
+            { "title": "Just to Get a Rep", "year": "2016", "episodeNumber": 5 },
+            { "title": "Suckas Need Bodyguards", "year": "2016", "episodeNumber": 6 },
+            { "title": "Manifest", "year": "2016", "episodeNumber": 7 },
+            { "title": "Blowin' Up the Spot", "year": "2016", "episodeNumber": 8 },
+            { "title": "DWYCK", "year": "2016", "episodeNumber": 9 },
+            { "title": "Take It Personal", "year": "2016", "episodeNumber": 10 },
+            { "title": "Now You're Mine", "year": "2016", "episodeNumber": 11 },
+            { "title": "Soliloquy of Chaos", "year": "2016", "episodeNumber": 12 },
+            { "title": "You Know My Steez", "year": "2016", "episodeNumber": 13 }
+          ]
+        }
+      ]
     },
     {
       "id": "Slingshot_2016",
@@ -1244,7 +1647,21 @@
       "year": "2016",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": null,
+          "episodes": [
+            { "title": "Vendetta", "year": "2016", "episodeNumber": 1 },
+            { "title": "John Hancock", "year": "2016", "episodeNumber": 2 },
+            { "title": "Progress", "year": "2016", "episodeNumber": 3 },
+            { "title": "Reunion", "year": "2016", "episodeNumber": 4 },
+            { "title": "Deal Breaker", "year": "2016", "episodeNumber": 5 },
+            { "title": "Justicia", "year": "2016", "episodeNumber": 6 }
+          ]
+        }
+      ]
     },
     {
       "id": "Iron_Fist_2017",
@@ -1252,7 +1669,44 @@
       "year": "2017–2018",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/162/407337.jpg",
+          "episodes": [
+            { "title": "Snow Gives Way", "year": "2017", "episodeNumber": 1 },
+            { "title": "Shadow Hawk Takes Flight", "year": "2017", "episodeNumber": 2 },
+            { "title": "Rolling Thunder Cannon Punch", "year": "2017", "episodeNumber": 3 },
+            { "title": "Eight Diagram Dragon Palm", "year": "2017", "episodeNumber": 4 },
+            { "title": "Under Leaf Pluck Lotus", "year": "2017", "episodeNumber": 5 },
+            { "title": "Immortal Emerges from Cave", "year": "2017", "episodeNumber": 6 },
+            { "title": "Felling Tree with Roots", "year": "2017", "episodeNumber": 7 },
+            { "title": "The Blessing of Many Fractures", "year": "2017", "episodeNumber": 8 },
+            { "title": "The Mistress of All Agonies", "year": "2017", "episodeNumber": 9 },
+            { "title": "Black Tiger Steals Heart", "year": "2017", "episodeNumber": 10 },
+            { "title": "Lead Horse Back to Stable", "year": "2017", "episodeNumber": 11 },
+            { "title": "Bar the Big Boss", "year": "2017", "episodeNumber": 12 },
+            { "title": "Dragon Plays with Fire", "year": "2017", "episodeNumber": 13 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/166/417191.jpg",
+          "episodes": [
+            { "title": "The Fury of Iron Fist", "year": "2018", "episodeNumber": 1 },
+            { "title": "The City's Not for Burning", "year": "2018", "episodeNumber": 2 },
+            { "title": "This Deadly Secret...", "year": "2018", "episodeNumber": 3 },
+            { "title": "Target: Iron Fist", "year": "2018", "episodeNumber": 4 },
+            { "title": "Heart of the Dragon", "year": "2018", "episodeNumber": 5 },
+            { "title": "The Dragon Dies at Dawn", "year": "2018", "episodeNumber": 6 },
+            { "title": "Morning of the Mindstorm", "year": "2018", "episodeNumber": 7 },
+            { "title": "Citadel on the Edge of Vengeance", "year": "2018", "episodeNumber": 8 },
+            { "title": "War Without End", "year": "2018", "episodeNumber": 9 },
+            { "title": "A Duel of Iron", "year": "2018", "episodeNumber": 10 }
+          ]
+        }
+      ]
     },
     {
       "id": "Defenders_2017",
@@ -1260,7 +1714,23 @@
       "year": "2017",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536213.jpg",
+          "episodes": [
+            { "title": "The H Word", "year": "2017", "episodeNumber": 1 },
+            { "title": "Mean Right Hook", "year": "2017", "episodeNumber": 2 },
+            { "title": "Worst Behavior", "year": "2017", "episodeNumber": 3 },
+            { "title": "Royal Dragon", "year": "2017", "episodeNumber": 4 },
+            { "title": "Take Shelter", "year": "2017", "episodeNumber": 5 },
+            { "title": "Ashes, Ashes", "year": "2017", "episodeNumber": 6 },
+            { "title": "Fish in the Jailhouse", "year": "2017", "episodeNumber": 7 },
+            { "title": "The Defenders", "year": "2017", "episodeNumber": 8 }
+          ]
+        }
+      ]
     },
     {
       "id": "Inhumans_2017",
@@ -1268,7 +1738,23 @@
       "year": "2017",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/394/985757.jpg",
+          "episodes": [
+            { "title": "Behold... The Inhumans", "year": "2017", "episodeNumber": 1 },
+            { "title": "Those Who Would Destroy Us", "year": "2017", "episodeNumber": 2 },
+            { "title": "Divide and Conquer", "year": "2017", "episodeNumber": 3 },
+            { "title": "Make Way for... Medusa", "year": "2017", "episodeNumber": 4 },
+            { "title": "Something Inhuman This Way Comes", "year": "2017", "episodeNumber": 5 },
+            { "title": "The Gentleman's Name Is Gorgon", "year": "2017", "episodeNumber": 6 },
+            { "title": "Havoc in the Hidden Land", "year": "2017", "episodeNumber": 7 },
+            { "title": "... And Finally: Black Bolt", "year": "2017", "episodeNumber": 8 }
+          ]
+        }
+      ]
     },
     {
       "id": "Runaways_2017",
@@ -1276,7 +1762,60 @@
       "year": "2017–2019",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/213/534660.jpg",
+          "episodes": [
+            { "title": "Reunion", "year": "2017", "episodeNumber": 1 },
+            { "title": "Rewind", "year": "2017", "episodeNumber": 2 },
+            { "title": "Destiny", "year": "2017", "episodeNumber": 3 },
+            { "title": "Fifteen", "year": "2017", "episodeNumber": 4 },
+            { "title": "Kingdom", "year": "2017", "episodeNumber": 5 },
+            { "title": "Metamorphosis", "year": "2017", "episodeNumber": 6 },
+            { "title": "Refraction", "year": "2017", "episodeNumber": 7 },
+            { "title": "Tsunami", "year": "2017", "episodeNumber": 8 },
+            { "title": "Doomsday", "year": "2018", "episodeNumber": 9 },
+            { "title": "Hostile", "year": "2018", "episodeNumber": 10 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/213/534661.jpg",
+          "episodes": [
+            { "title": "Gimme Shelter", "year": "2018", "episodeNumber": 1 },
+            { "title": "Radio On", "year": "2018", "episodeNumber": 2 },
+            { "title": "Double Zeros", "year": "2018", "episodeNumber": 3 },
+            { "title": "Old School", "year": "2018", "episodeNumber": 4 },
+            { "title": "Rock Bottom", "year": "2018", "episodeNumber": 5 },
+            { "title": "Bury Another", "year": "2018", "episodeNumber": 6 },
+            { "title": "Last Rites", "year": "2018", "episodeNumber": 7 },
+            { "title": "Past Life", "year": "2018", "episodeNumber": 8 },
+            { "title": "Big Shot", "year": "2018", "episodeNumber": 9 },
+            { "title": "Hostile Takeover", "year": "2018", "episodeNumber": 10 },
+            { "title": "Last Waltz", "year": "2018", "episodeNumber": 11 },
+            { "title": "Earth Angel", "year": "2018", "episodeNumber": 12 },
+            { "title": "Split Up", "year": "2018", "episodeNumber": 13 }
+          ]
+        },
+        {
+          "number": 3,
+          "poster": null,
+          "episodes": [
+            { "title": "Smoke and Mirrors", "year": "2019", "episodeNumber": 1 },
+            { "title": "The Great Escape", "year": "2019", "episodeNumber": 2 },
+            { "title": "Lord of Lies", "year": "2019", "episodeNumber": 3 },
+            { "title": "Rite of Thunder", "year": "2019", "episodeNumber": 4 },
+            { "title": "Enter the Dreamland", "year": "2019", "episodeNumber": 5 },
+            { "title": "Merry Meet Again", "year": "2019", "episodeNumber": 6 },
+            { "title": "Left-Hand Path", "year": "2019", "episodeNumber": 7 },
+            { "title": "Devil's Torture Chamber", "year": "2019", "episodeNumber": 8 },
+            { "title": "The Broken Circle", "year": "2019", "episodeNumber": 9 },
+            { "title": "Cheat the Gallows", "year": "2019", "episodeNumber": 10 }
+          ]
+        }
+      ]
     },
     {
       "id": "Cloak_and_Dagger_2018",
@@ -1284,7 +1823,41 @@
       "year": "2018–2019",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536293.jpg",
+          "episodes": [
+            { "title": "First Light", "year": "2018", "episodeNumber": 1 },
+            { "title": "Suicide Sprints", "year": "2018", "episodeNumber": 2 },
+            { "title": "Stained Glass", "year": "2018", "episodeNumber": 3 },
+            { "title": "Call/Response", "year": "2018", "episodeNumber": 4 },
+            { "title": "Princeton Offense", "year": "2018", "episodeNumber": 5 },
+            { "title": "Funhouse Mirrors", "year": "2018", "episodeNumber": 6 },
+            { "title": "Lotus Eaters", "year": "2018", "episodeNumber": 7 },
+            { "title": "Ghost Stories", "year": "2018", "episodeNumber": 8 },
+            { "title": "Back Breaker", "year": "2018", "episodeNumber": 9 },
+            { "title": "Colony Collapse", "year": "2018", "episodeNumber": 10 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536294.jpg",
+          "episodes": [
+            { "title": "Restless Energy", "year": "2019", "episodeNumber": 1 },
+            { "title": "White Lines", "year": "2019", "episodeNumber": 2 },
+            { "title": "Shadow Selves", "year": "2019", "episodeNumber": 3 },
+            { "title": "Rabbit Hold", "year": "2019", "episodeNumber": 4 },
+            { "title": "Alignment Chart", "year": "2019", "episodeNumber": 5 },
+            { "title": "B Sides", "year": "2019", "episodeNumber": 6 },
+            { "title": "Vikingtown Sound", "year": "2019", "episodeNumber": 7 },
+            { "title": "Two Player", "year": "2019", "episodeNumber": 8 },
+            { "title": "Blue Note", "year": "2019", "episodeNumber": 9 },
+            { "title": "Level Up", "year": "2019", "episodeNumber": 10 }
+          ]
+        }
+      ]
     },
     {
       "id": "XMen_Animated_1992",
@@ -1292,7 +1865,115 @@
       "year": "1992–1997",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": null,
+          "episodes": [
+            { "title": "Night of the Sentinels Part I", "year": "1992", "episodeNumber": 1 },
+            { "title": "Night of the Sentinels Part II", "year": "1992", "episodeNumber": 2 },
+            { "title": "Enter Magneto", "year": "1992", "episodeNumber": 3 },
+            { "title": "Deadly Reunions", "year": "1993", "episodeNumber": 4 },
+            { "title": "Captive Hearts", "year": "1993", "episodeNumber": 5 },
+            { "title": "Cold Vengeance", "year": "1993", "episodeNumber": 6 },
+            { "title": "Slave Island", "year": "1993", "episodeNumber": 7 },
+            { "title": "The Unstoppable Juggernaut", "year": "1993", "episodeNumber": 8 },
+            { "title": "The Cure", "year": "1993", "episodeNumber": 9 },
+            { "title": "Come the Apocalypse", "year": "1993", "episodeNumber": 10 },
+            { "title": "Days of Future Past Part I", "year": "1993", "episodeNumber": 11 },
+            { "title": "Days of Future Past Part II", "year": "1993", "episodeNumber": 12 },
+            { "title": "The Final Decision", "year": "1993", "episodeNumber": 13 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": null,
+          "episodes": [
+            { "title": "Till Death Do Us Part Part One", "year": "1993", "episodeNumber": 1 },
+            { "title": "Till Death Do Us Part Part Two", "year": "1993", "episodeNumber": 2 },
+            { "title": "Whatever It Takes", "year": "1993", "episodeNumber": 3 },
+            { "title": "Red Dawn", "year": "1993", "episodeNumber": 4 },
+            { "title": "Repo Man", "year": "1993", "episodeNumber": 5 },
+            { "title": "X-Ternally Yours", "year": "1993", "episodeNumber": 6 },
+            { "title": "Time Fugitives - Part One", "year": "1993", "episodeNumber": 7 },
+            { "title": "Time Fugitives - Part Two", "year": "1993", "episodeNumber": 8 },
+            { "title": "A Rogue's Tale", "year": "1994", "episodeNumber": 9 },
+            { "title": "Beauty & the Beast", "year": "1994", "episodeNumber": 10 },
+            { "title": "Mojovision", "year": "1994", "episodeNumber": 11 },
+            { "title": "Reunion - Part One", "year": "1994", "episodeNumber": 12 },
+            { "title": "Reunion - Part Two", "year": "1994", "episodeNumber": 13 }
+          ]
+        },
+        {
+          "number": 3,
+          "poster": null,
+          "episodes": [
+            { "title": "Out of the Past - Part I", "year": "1994", "episodeNumber": 1 },
+            { "title": "Out of the Past - Part II", "year": "1994", "episodeNumber": 2 },
+            { "title": "The Phoenix Saga - Part I Sacrifice", "year": "1994", "episodeNumber": 3 },
+            { "title": "The Phoenix Saga - Part II The Dark Shroud", "year": "1994", "episodeNumber": 4 },
+            { "title": "The Phoenix Saga - Part III Cry of the Banshee", "year": "1994", "episodeNumber": 5 },
+            { "title": "The Phoenix Saga - Part IV The Starjammers", "year": "1994", "episodeNumber": 6 },
+            { "title": "The Phoenix Saga - Part V Child of Light", "year": "1994", "episodeNumber": 7 },
+            { "title": "Savage Land, Strange Heart - Part One", "year": "1994", "episodeNumber": 8 },
+            { "title": "Savage Land, Strange Heart - Part Two", "year": "1994", "episodeNumber": 9 },
+            { "title": "Obsession", "year": "1994", "episodeNumber": 10 },
+            { "title": "The Dark Phoenix - Part I Dazzled", "year": "1994", "episodeNumber": 11 },
+            { "title": "The Dark Phoenix - Part II The Inner Circle", "year": "1994", "episodeNumber": 12 },
+            { "title": "The Dark Phoenix - Part III The Dark Phoenix", "year": "1994", "episodeNumber": 13 },
+            { "title": "The Dark Phoenix - Part IV The Fate of the Phoenix", "year": "1994", "episodeNumber": 14 },
+            { "title": "Cold Comfort", "year": "1995", "episodeNumber": 15 },
+            { "title": "Orphan's End", "year": "1995", "episodeNumber": 16 },
+            { "title": "The Juggernaut Returns", "year": "1995", "episodeNumber": 17 },
+            { "title": "Nightcrawler", "year": "1995", "episodeNumber": 18 },
+            { "title": "Weapon X, Lies, and Video Tape", "year": "1995", "episodeNumber": 19 }
+          ]
+        },
+        {
+          "number": 4,
+          "poster": null,
+          "episodes": [
+            { "title": "One Man's Worth - Part 1", "year": "1995", "episodeNumber": 1 },
+            { "title": "One Man's Worth Part II", "year": "1995", "episodeNumber": 2 },
+            { "title": "Courage", "year": "1995", "episodeNumber": 3 },
+            { "title": "Proteus Part I", "year": "1995", "episodeNumber": 4 },
+            { "title": "Proteus Part II", "year": "1995", "episodeNumber": 5 },
+            { "title": "Sanctuary Part I", "year": "1995", "episodeNumber": 6 },
+            { "title": "Sanctuary Part II", "year": "1995", "episodeNumber": 7 },
+            { "title": "Beyond Good & Evil Part 1", "year": "1995", "episodeNumber": 8 },
+            { "title": "Beyond Good and Evil Part Two", "year": "1995", "episodeNumber": 9 },
+            { "title": "Beyond Good and Evil Part 3", "year": "1995", "episodeNumber": 10 },
+            { "title": "Beyond Good and Evil Part 4", "year": "1995", "episodeNumber": 11 },
+            { "title": "Have Yourself a Morlock Little X-Mas", "year": "1995", "episodeNumber": 12 },
+            { "title": "Lotus and the Steel", "year": "1996", "episodeNumber": 13 },
+            { "title": "Love in Vain", "year": "1996", "episodeNumber": 14 },
+            { "title": "Secrets, Not Long Buried", "year": "1996", "episodeNumber": 15 },
+            { "title": "Xavier Remembers", "year": "1996", "episodeNumber": 16 },
+            { "title": "Family Ties", "year": "1996", "episodeNumber": 17 }
+          ]
+        },
+        {
+          "number": 5,
+          "poster": null,
+          "episodes": [
+            { "title": "Phalanx Covenant Part One", "year": "1996", "episodeNumber": 1 },
+            { "title": "The Phalanx Covenant Part II", "year": "1996", "episodeNumber": 2 },
+            { "title": "A Deal with the Devil", "year": "1996", "episodeNumber": 3 },
+            { "title": "No Mutant is an Island", "year": "1996", "episodeNumber": 4 },
+            { "title": "Longshot", "year": "1996", "episodeNumber": 5 },
+            { "title": "Bloodlines", "year": "1996", "episodeNumber": 6 },
+            { "title": "Storm Front Part I", "year": "1996", "episodeNumber": 7 },
+            { "title": "Storm Front Part II", "year": "1996", "episodeNumber": 8 },
+            { "title": "Jubilee's Fairytale Theatre", "year": "1996", "episodeNumber": 9 },
+            { "title": "The Fifth Horseman", "year": "1997", "episodeNumber": 10 },
+            { "title": "Old Soldiers", "year": "1997", "episodeNumber": 11 },
+            { "title": "Hidden Agendas", "year": "1997", "episodeNumber": 12 },
+            { "title": "Descent", "year": "1997", "episodeNumber": 13 },
+            { "title": "Graduation Day", "year": "1997", "episodeNumber": 14 }
+          ]
+        }
+      ]
     },
     {
       "id": "XMen_97_2024",
@@ -1300,7 +1981,40 @@
       "year": "2024–",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/504/1261028.jpg",
+          "episodes": [
+            { "title": "To Me, My X-Men", "year": "2024", "episodeNumber": 1 },
+            { "title": "Mutant Liberation Begins", "year": "2024", "episodeNumber": 2 },
+            { "title": "Fire Made Flesh", "year": "2024", "episodeNumber": 3 },
+            { "title": "Motendo / Lifedeath - Part 1", "year": "2024", "episodeNumber": 4 },
+            { "title": "Remember It", "year": "2024", "episodeNumber": 5 },
+            { "title": "Lifedeath - Part 2", "year": "2024", "episodeNumber": 6 },
+            { "title": "Bright Eyes", "year": "2024", "episodeNumber": 7 },
+            { "title": "Tolerance is Extinction - Part 1", "year": "2024", "episodeNumber": 8 },
+            { "title": "Tolerance is Extinction - Part 2", "year": "2024", "episodeNumber": 9 },
+            { "title": "Tolerance is Extinction - Part 3", "year": "2024", "episodeNumber": 10 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/630/1576862.jpg",
+          "episodes": [
+            { "title": "Days of Past Future", "year": "2026", "episodeNumber": 1 },
+            { "title": "A Force to be Reckoned With", "year": "2026", "episodeNumber": 2 },
+            { "title": "Rise of Apocalypse – Part 1", "year": "2026", "episodeNumber": 3 },
+            { "title": "Rise of Apocalypse – Part 2", "year": "2026", "episodeNumber": 4 },
+            { "title": "Weapon X, Lies, and DVDs", "year": "2026", "episodeNumber": 5 },
+            { "title": "Danger.exe", "year": "2026", "episodeNumber": 6 },
+            { "title": "Strange Land, Savage Heart", "year": "2026", "episodeNumber": 7 },
+            { "title": "The Dead Man's Hand", "year": "2026", "episodeNumber": 8 },
+            { "title": "Survival of the Fittest", "year": "2026", "episodeNumber": 9 }
+          ]
+        }
+      ]
     },
     {
       "id": "Agatha_All_Along_2024",
@@ -1308,7 +2022,24 @@
       "year": "2024",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/536/1341492.jpg",
+          "episodes": [
+            { "title": "Seekest Thou the Road", "year": "2024", "episodeNumber": 1 },
+            { "title": "Circle Sewn with Fate Unlock Thy Hidden Gate", "year": "2024", "episodeNumber": 2 },
+            { "title": "Through Many Miles of Tricks and Trials", "year": "2024", "episodeNumber": 3 },
+            { "title": "If I Can't Reach You Let My Song Teach You", "year": "2024", "episodeNumber": 4 },
+            { "title": "Darkest Hour, Wake Thy Power", "year": "2024", "episodeNumber": 5 },
+            { "title": "Familiar by Thy Side", "year": "2024", "episodeNumber": 6 },
+            { "title": "Death's Hand in Mine", "year": "2024", "episodeNumber": 7 },
+            { "title": "Follow Me My Friend To Glory at the End", "year": "2024", "episodeNumber": 8 },
+            { "title": "Maiden Mother Crone", "year": "2024", "episodeNumber": 9 }
+          ]
+        }
+      ]
     },
     {
       "id": "What_If_Season_3_2024",
@@ -1316,7 +2047,23 @@
       "year": "2024",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 3,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/543/1358423.jpg",
+          "episodes": [
+            { "title": "What If... The Hulk Fought the Mech Avengers?", "year": "2024", "episodeNumber": 1 },
+            { "title": "What If... Agatha Went to Hollywood?", "year": "2024", "episodeNumber": 2 },
+            { "title": "What If... The Red Guardian Stopped the Winter Soldier?", "year": "2024", "episodeNumber": 3 },
+            { "title": "What If... Howard the Duck Got Hitched?", "year": "2024", "episodeNumber": 4 },
+            { "title": "What If... The Emergence Destroyed the Earth?", "year": "2024", "episodeNumber": 5 },
+            { "title": "What If... 1872?", "year": "2024", "episodeNumber": 6 },
+            { "title": "What If... The Watcher Disappeared?", "year": "2024", "episodeNumber": 7 },
+            { "title": "What If... What If?", "year": "2024", "episodeNumber": 8 }
+          ]
+        }
+      ]
     },
     {
       "id": "Friendly_Neighborhood_Spider_Man_2025",
@@ -1324,7 +2071,25 @@
       "year": "2025–",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374263.jpg",
+          "episodes": [
+            { "title": "Amazing Fantasy", "year": "2025", "episodeNumber": 1 },
+            { "title": "The Parker Luck", "year": "2025", "episodeNumber": 2 },
+            { "title": "Secret Identity Crisis", "year": "2025", "episodeNumber": 3 },
+            { "title": "Hitting the Big Time", "year": "2025", "episodeNumber": 4 },
+            { "title": "The Unicorn Unleashed", "year": "2025", "episodeNumber": 5 },
+            { "title": "Duel with the Devil", "year": "2025", "episodeNumber": 6 },
+            { "title": "Scorpion Rising", "year": "2025", "episodeNumber": 7 },
+            { "title": "Tangled Web", "year": "2025", "episodeNumber": 8 },
+            { "title": "Hero or Menace", "year": "2025", "episodeNumber": 9 },
+            { "title": "If This Be My Destiny...", "year": "2025", "episodeNumber": 10 }
+          ]
+        }
+      ]
     },
     {
       "id": "Ironheart_2025",
@@ -1332,7 +2097,21 @@
       "year": "2025",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/571/1428207.jpg",
+          "episodes": [
+            { "title": "Take Me Home", "year": "2025", "episodeNumber": 1 },
+            { "title": "Will the Real Natalie Please Stand Up?", "year": "2025", "episodeNumber": 2 },
+            { "title": "We in Danger, Girl", "year": "2025", "episodeNumber": 3 },
+            { "title": "Bad Magic", "year": "2025", "episodeNumber": 4 },
+            { "title": "Karma's a Glitch", "year": "2025", "episodeNumber": 5 },
+            { "title": "The Past Is the Past", "year": "2025", "episodeNumber": 6 }
+          ]
+        }
+      ]
     },
     {
       "id": "Eyes_of_Wakanda_2025",
@@ -1340,7 +2119,19 @@
       "year": "2025",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/580/1451377.jpg",
+          "episodes": [
+            { "title": "Into the Lion's Den", "year": "2025", "episodeNumber": 1 },
+            { "title": "Legends and Lies", "year": "2025", "episodeNumber": 2 },
+            { "title": "Lost and Found", "year": "2025", "episodeNumber": 3 },
+            { "title": "The Last Panther", "year": "2025", "episodeNumber": 4 }
+          ]
+        }
+      ]
     },
     {
       "id": "Marvel_Zombies_2025",
@@ -1348,7 +2139,19 @@
       "year": "2025",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/586/1466485.jpg",
+          "episodes": [
+            { "title": "Episode 1", "year": "2025", "episodeNumber": 1 },
+            { "title": "Episode 2", "year": "2025", "episodeNumber": 2 },
+            { "title": "Episode 3", "year": "2025", "episodeNumber": 3 },
+            { "title": "Episode 4", "year": "2025", "episodeNumber": 4 }
+          ]
+        }
+      ]
     },
     {
       "id": "Wonder_Man_2026",
@@ -1356,7 +2159,23 @@
       "year": "2026–",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/619/1547685.jpg",
+          "episodes": [
+            { "title": "Matinee", "year": "2026", "episodeNumber": 1 },
+            { "title": "Self-Tape", "year": "2026", "episodeNumber": 2 },
+            { "title": "Pacoima", "year": "2026", "episodeNumber": 3 },
+            { "title": "Doorman", "year": "2026", "episodeNumber": 4 },
+            { "title": "Found Footage", "year": "2026", "episodeNumber": 5 },
+            { "title": "Callback", "year": "2026", "episodeNumber": 6 },
+            { "title": "Kathy Friedman", "year": "2026", "episodeNumber": 7 },
+            { "title": "Yucca Valley", "year": "2026", "episodeNumber": 8 }
+          ]
+        }
+      ]
     },
     {
       "id": "VisionQuest_2026",
@@ -1364,7 +2183,23 @@
       "year": "2026",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/637/1592620.jpg",
+          "episodes": [
+            { "title": "No Strings", "year": "2026", "episodeNumber": 1 },
+            { "title": "Theseus", "year": "2026", "episodeNumber": 2 },
+            { "title": "Reboot", "year": "2026", "episodeNumber": 3 },
+            { "title": "Malware", "year": "2026", "episodeNumber": 4 },
+            { "title": "Firewall", "year": "2026", "episodeNumber": 5 },
+            { "title": "Deadlock", "year": "2026", "episodeNumber": 6 },
+            { "title": "Immolation", "year": "2026", "episodeNumber": 7 },
+            { "title": "Forever", "year": "2026", "episodeNumber": 8 }
+          ]
+        }
+      ]
     },
     {
       "id": "WHIH_Newsfront_2015",
@@ -1372,7 +2207,31 @@
       "year": "2015–2016",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": null,
+          "episodes": [
+            { "title": "WHIH: NEWSFRONT Promo", "year": "2015", "episodeNumber": 1 },
+            { "title": "WHiH: Newsfront Top Stories", "year": "2015", "episodeNumber": 2 },
+            { "title": "WHIH EXCLUSIVE: 2012 VistaCorp break-in security footage involving cyber-criminal Scott Lang", "year": "2015", "episodeNumber": 3 },
+            { "title": "WIRED Insider Interviews Darren Cross, CEO of Pym Technologies", "year": "2015", "episodeNumber": 4 },
+            { "title": "WHIH EXCLUSIVE: Scott Lang Interview", "year": "2015", "episodeNumber": 5 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": null,
+          "episodes": [
+            { "title": "AVENGERS IMPACT: A WHIH Newsfront Special Report", "year": "2016", "episodeNumber": 1 },
+            { "title": "WHIH Newsfront: The Cost of Saving the World", "year": "2016", "episodeNumber": 2 },
+            { "title": "WHIH Newsfront: The Avengers and The White House", "year": "2016", "episodeNumber": 3 },
+            { "title": "WHIH Newsfront Exclusive: President Ellis Discusses the Avengers", "year": "2016", "episodeNumber": 4 },
+            { "title": "WHIH Breaking News: Attack in Lagos", "year": "2016", "episodeNumber": 5 }
+          ]
+        }
+      ]
     },
     {
       "id": "Daily_Bugle_2019",
@@ -1380,7 +2239,62 @@
       "year": "2019–2022",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_Daily_Bugle_%28web_series%29_logo.jpeg",
+          "episodes": [
+            { "title": "Spider-Man Responsible for Death of Mysterio", "year": "2019", "episodeNumber": 1 },
+            { "title": "Amateur Footage from Tower Bridge Attack", "year": "2019", "episodeNumber": 2 },
+            { "title": "Spider-Man is an Evil Psychopath - Abusing Powers", "year": "2019", "episodeNumber": 3 },
+            { "title": "Bombshell Exclusive: Spider-Man Unmasked!", "year": "2019", "episodeNumber": 4 },
+            { "title": "Coney Island to Spider-Man: Bug Off, WEBHEAD!", "year": "2019", "episodeNumber": 5 },
+            { "title": "Prime Minister to President: Pay Up!", "year": "2019", "episodeNumber": 6 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_Daily_Bugle_%28web_series%29_logo.jpeg",
+          "episodes": [
+            { "title": "The Daily Bugle Joins TikTok", "year": "2021", "episodeNumber": 1 },
+            { "title": "Tell Us You Hate Spider-Man...", "year": "2021", "episodeNumber": 2 },
+            { "title": "Join Us as an Intern", "year": "2021", "episodeNumber": 3 },
+            { "title": "Lightning and Sand Storms in NYC?", "year": "2021", "episodeNumber": 4 },
+            { "title": "Do YOU Have What it Takes", "year": "2021", "episodeNumber": 5 },
+            { "title": "Burning Questions with Betty Brant - Guest: Coach Wilson", "year": "2021", "episodeNumber": 6 },
+            { "title": "Burning Questions with Betty Brant - Guest: Flash Thompson", "year": "2021", "episodeNumber": 7 },
+            { "title": "Burning Questions with Betty Brant - Guest: Ned Leeds", "year": "2021", "episodeNumber": 8 },
+            { "title": "Put a Finger Down: Daily Bugle Edition", "year": "2021", "episodeNumber": 9 },
+            { "title": "Breaking News! Peter Parker aka. Spider-Man has been Released!", "year": "2021", "episodeNumber": 10 },
+            { "title": "Burning Questions with Betty Brant - Guest: Peter Parker", "year": "2021", "episodeNumber": 11 },
+            { "title": "I was Definitely Hired for my Journalist Skills and No Other Reason, Right??", "year": "2021", "episodeNumber": 12 },
+            { "title": "\"Get your fix on Daily Bugle Supplements today! #Sponsored\"", "year": "2022", "episodeNumber": 13 }
+          ]
+        },
+        {
+          "number": 3,
+          "poster": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_Daily_Bugle_%28web_series%29_logo.jpeg",
+          "episodes": [
+            { "title": "BREAKING NEWS about Dr. Michael Morbius from our NEW Social Correspondent", "year": "2022", "episodeNumber": 1 },
+            { "title": "Dr. Michael Morbius is missing!", "year": "2022", "episodeNumber": 2 },
+            { "title": "Dr. Michael Morbius has been found looking… healthier than ever", "year": "2022", "episodeNumber": 3 },
+            { "title": "A super creature spotted in New York City!", "year": "2022", "episodeNumber": 4 }
+          ]
+        },
+        {
+          "number": 4,
+          "poster": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_Daily_Bugle_%28web_series%29_logo.jpeg",
+          "episodes": [
+            { "title": "Spider-Man's Web of Lies...", "year": "2022", "episodeNumber": 1 },
+            { "title": "Spider Sycophant Revealed", "year": "2022", "episodeNumber": 2 },
+            { "title": "Sticky Street Job!", "year": "2022", "episodeNumber": 3 },
+            { "title": "Spider-Menace Tip Line", "year": "2022", "episodeNumber": 4 },
+            { "title": "Savies! The New Selfies", "year": "2022", "episodeNumber": 5 },
+            { "title": "Spider-Menace Strikes Again!", "year": "2022", "episodeNumber": 6 }
+          ]
+        }
+      ]
     },
     {
       "id": "Venom_2018",
@@ -1500,7 +2414,28 @@
       "year": "2018",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536295.jpg",
+          "episodes": [
+            { "title": "AKA Start at the Beginning", "year": "2018", "episodeNumber": 1 },
+            { "title": "AKA Freak Accident", "year": "2018", "episodeNumber": 2 },
+            { "title": "AKA Sole Survivor", "year": "2018", "episodeNumber": 3 },
+            { "title": "AKA God Help the Hobo", "year": "2018", "episodeNumber": 4 },
+            { "title": "AKA The Octopus", "year": "2018", "episodeNumber": 5 },
+            { "title": "AKA Facetime", "year": "2018", "episodeNumber": 6 },
+            { "title": "AKA I Want Your Cray Cray", "year": "2018", "episodeNumber": 7 },
+            { "title": "AKA Ain't We Got Fun", "year": "2018", "episodeNumber": 8 },
+            { "title": "AKA Shark in the Bathtub, Monster in the Bed", "year": "2018", "episodeNumber": 9 },
+            { "title": "AKA Pork Chop", "year": "2018", "episodeNumber": 10 },
+            { "title": "AKA Three Lives and Counting", "year": "2018", "episodeNumber": 11 },
+            { "title": "AKA Pray for My Patsy", "year": "2018", "episodeNumber": 12 },
+            { "title": "AKA Playland", "year": "2018", "episodeNumber": 13 }
+          ]
+        }
+      ]
     },
     {
       "id": "Jessica_Jones_S3_2019",
@@ -1508,7 +2443,28 @@
       "year": "2019",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 3,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536296.jpg",
+          "episodes": [
+            { "title": "A.K.A The Perfect Burger", "year": "2019", "episodeNumber": 1 },
+            { "title": "A.K.A You're Welcome", "year": "2019", "episodeNumber": 2 },
+            { "title": "A.K.A I Have No Spleen", "year": "2019", "episodeNumber": 3 },
+            { "title": "A.K.A Customer Service is Standing By", "year": "2019", "episodeNumber": 4 },
+            { "title": "A.K.A I Wish", "year": "2019", "episodeNumber": 5 },
+            { "title": "A.K.A Sorry Face", "year": "2019", "episodeNumber": 6 },
+            { "title": "A.K.A The Double Half-Wappinger", "year": "2019", "episodeNumber": 7 },
+            { "title": "A.K.A Camera Friendly", "year": "2019", "episodeNumber": 8 },
+            { "title": "A.K.A I Did Something Today", "year": "2019", "episodeNumber": 9 },
+            { "title": "A.K.A Hero Pants", "year": "2019", "episodeNumber": 10 },
+            { "title": "A.K.A Hellcat", "year": "2019", "episodeNumber": 11 },
+            { "title": "A.K.A A Lotta Worms", "year": "2019", "episodeNumber": 12 },
+            { "title": "A.K.A Everything", "year": "2019", "episodeNumber": 13 }
+          ]
+        }
+      ]
     },
     {
       "id": "Luke_Cage_S2_2018",
@@ -1516,7 +2472,28 @@
       "year": "2018",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/159/397944.jpg",
+          "episodes": [
+            { "title": "Soul Brother #1", "year": "2018", "episodeNumber": 1 },
+            { "title": "Straighten It Out", "year": "2018", "episodeNumber": 2 },
+            { "title": "Wig Out", "year": "2018", "episodeNumber": 3 },
+            { "title": "I Get Physical", "year": "2018", "episodeNumber": 4 },
+            { "title": "All Souled Out", "year": "2018", "episodeNumber": 5 },
+            { "title": "The Basement", "year": "2018", "episodeNumber": 6 },
+            { "title": "On and On", "year": "2018", "episodeNumber": 7 },
+            { "title": "If It Ain't Rough, It Ain't Right", "year": "2018", "episodeNumber": 8 },
+            { "title": "For Pete's Sake", "year": "2018", "episodeNumber": 9 },
+            { "title": "The Main Ingredient", "year": "2018", "episodeNumber": 10 },
+            { "title": "The Creator", "year": "2018", "episodeNumber": 11 },
+            { "title": "Can't Front on Me", "year": "2018", "episodeNumber": 12 },
+            { "title": "They Reminisce Over You", "year": "2018", "episodeNumber": 13 }
+          ]
+        }
+      ]
     },
     {
       "id": "Daredevil_Born_Again_S2_2026",
@@ -1524,7 +2501,23 @@
       "year": "2026",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/611/1528800.jpg",
+          "episodes": [
+            { "title": "The Northern Star", "year": "2026", "episodeNumber": 1 },
+            { "title": "Shoot the Moon", "year": "2026", "episodeNumber": 2 },
+            { "title": "The Scales & the Sword", "year": "2026", "episodeNumber": 3 },
+            { "title": "Gloves Off", "year": "2026", "episodeNumber": 4 },
+            { "title": "The Grand Design", "year": "2026", "episodeNumber": 5 },
+            { "title": "Requiem", "year": "2026", "episodeNumber": 6 },
+            { "title": "The Hateful Darkness", "year": "2026", "episodeNumber": 7 },
+            { "title": "The Southern Cross", "year": "2026", "episodeNumber": 8 }
+          ]
+        }
+      ]
     },
     {
       "id": "Spider_Man_1967",
@@ -1532,7 +2525,79 @@
       "year": "1967–1970",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": null,
+          "episodes": [
+            { "title": "The Power of Dr. Octopus/Sub-Zero for Spidey", "year": "1967", "episodeNumber": 1 },
+            { "title": "Where Crawls the Lizard/Electro the Human Lightning Bolt", "year": "1967", "episodeNumber": 2 },
+            { "title": "The Menace of Mysterio", "year": "1967", "episodeNumber": 3 },
+            { "title": "The Sky is Falling/Captured by J. Jonah Jameson", "year": "1967", "episodeNumber": 4 },
+            { "title": "Never Step on a Scorpion/Sands of Crime", "year": "1967", "episodeNumber": 5 },
+            { "title": "Diet of Destruction/The Witching Hour", "year": "1967", "episodeNumber": 6 },
+            { "title": "Kilowatt Kaper/The Peril of Parafino", "year": "1967", "episodeNumber": 7 },
+            { "title": "Horn of the Rhino", "year": "1967", "episodeNumber": 8 },
+            { "title": "The One-Eyed Idol/Fifth Avenue Phantom", "year": "1967", "episodeNumber": 9 },
+            { "title": "The Revenge of Dr. Magneto/The Sinister Prime Minister", "year": "1967", "episodeNumber": 10 },
+            { "title": "The Night of the Villains/Here Comes Trubble", "year": "1967", "episodeNumber": 11 },
+            { "title": "Spider-Man Meets Dr. Noah Boddy/The Fantastic Fakir", "year": "1967", "episodeNumber": 12 },
+            { "title": "Return of the Flying Dutchman/Farewell Performance", "year": "1967", "episodeNumber": 13 },
+            { "title": "The Golden Rhino/Blueprint For Crime", "year": "1967", "episodeNumber": 14 },
+            { "title": "The Spider and the Fly/The Slippery Doctor Von Schlick", "year": "1967", "episodeNumber": 15 },
+            { "title": "The Vulture's Prey/The Dark Terrors", "year": "1967", "episodeNumber": 16 },
+            { "title": "The Terrible Triumph of Dr. Octopus/Magic Malice", "year": "1967", "episodeNumber": 17 },
+            { "title": "Fountain of Terror/Fiddler on the Loose", "year": "1968", "episodeNumber": 18 },
+            { "title": "To Catch a Spider/Double Identity", "year": "1968", "episodeNumber": 19 },
+            { "title": "Sting of the Scorpion/Trick or Treachery", "year": "1968", "episodeNumber": 20 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": null,
+          "episodes": [
+            { "title": "The Origin of Spiderman", "year": "1968", "episodeNumber": 1 },
+            { "title": "King Pinned", "year": "1968", "episodeNumber": 2 },
+            { "title": "Swing City", "year": "1968", "episodeNumber": 3 },
+            { "title": "Criminals in the Clouds", "year": "1968", "episodeNumber": 4 },
+            { "title": "Menace from the Bottom of the World", "year": "1968", "episodeNumber": 5 },
+            { "title": "Diamond Dust", "year": "1968", "episodeNumber": 6 },
+            { "title": "Spiderman Battles the Molemen", "year": "1968", "episodeNumber": 7 },
+            { "title": "Phantom from the Depths of Time", "year": "1968", "episodeNumber": 8 },
+            { "title": "The Evil Sorcerer", "year": "1968", "episodeNumber": 9 },
+            { "title": "Vine", "year": "1968", "episodeNumber": 10 },
+            { "title": "Pardo Presents", "year": "1968", "episodeNumber": 11 },
+            { "title": "Cloud City of Gold", "year": "1968", "episodeNumber": 12 },
+            { "title": "Neptune's Nose Cone", "year": "1968", "episodeNumber": 13 },
+            { "title": "Home", "year": "1968", "episodeNumber": 14 },
+            { "title": "Blotto", "year": "1968", "episodeNumber": 15 },
+            { "title": "Thunder Rumble", "year": "1968", "episodeNumber": 16 },
+            { "title": "Spiderman Meets Skyboy", "year": "1969", "episodeNumber": 17 },
+            { "title": "Cold Storage", "year": "1969", "episodeNumber": 18 },
+            { "title": "To Cage a Spider", "year": "1969", "episodeNumber": 19 }
+          ]
+        },
+        {
+          "number": 3,
+          "poster": null,
+          "episodes": [
+            { "title": "The Winged Thing/Conner's Reptiles", "year": "1970", "episodeNumber": 1 },
+            { "title": "Trouble with Snow/Spiderman vs. Desperado", "year": "1970", "episodeNumber": 2 },
+            { "title": "Sky Harbor/The Big Brainwasher", "year": "1970", "episodeNumber": 3 },
+            { "title": "The Vanishing Doctor Vespasian/The Scourge of the Scarf", "year": "1970", "episodeNumber": 4 },
+            { "title": "Super Swami/The Birth of Micro Man", "year": "1970", "episodeNumber": 5 },
+            { "title": "Knight Must Fall/The Devious Dr. Dumpty", "year": "1970", "episodeNumber": 6 },
+            { "title": "Up from Nowhere", "year": "1970", "episodeNumber": 7 },
+            { "title": "Rollarama", "year": "1970", "episodeNumber": 8 },
+            { "title": "Rhino/The Madness of Mysterio", "year": "1970", "episodeNumber": 9 },
+            { "title": "Revolt in the Fifth Dimension", "year": "1970", "episodeNumber": 10 },
+            { "title": "Specialists and Slaves", "year": "1970", "episodeNumber": 11 },
+            { "title": "Down to Earth", "year": "1970", "episodeNumber": 12 },
+            { "title": "Trip to Tomorrow", "year": "1970", "episodeNumber": 13 }
+          ]
+        }
+      ]
     },
     {
       "id": "Spectacular_Spider_Man_2008",
@@ -1540,7 +2605,47 @@
       "year": "2008–2009",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": null,
+          "episodes": [
+            { "title": "Survival of the Fittest", "year": "2008", "episodeNumber": 1 },
+            { "title": "Interactions", "year": "2008", "episodeNumber": 2 },
+            { "title": "Natural Selection", "year": "2008", "episodeNumber": 3 },
+            { "title": "Market Forces", "year": "2008", "episodeNumber": 4 },
+            { "title": "Competition", "year": "2008", "episodeNumber": 5 },
+            { "title": "The Invisible Hand", "year": "2008", "episodeNumber": 6 },
+            { "title": "Catalysts", "year": "2008", "episodeNumber": 7 },
+            { "title": "Reaction", "year": "2008", "episodeNumber": 8 },
+            { "title": "The Uncertainty Principle", "year": "2008", "episodeNumber": 9 },
+            { "title": "Persona", "year": "2008", "episodeNumber": 10 },
+            { "title": "Group Therapy", "year": "2008", "episodeNumber": 11 },
+            { "title": "Intervention", "year": "2008", "episodeNumber": 12 },
+            { "title": "Nature vs. Nurture", "year": "2008", "episodeNumber": 13 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": null,
+          "episodes": [
+            { "title": "Blueprints", "year": "2009", "episodeNumber": 1 },
+            { "title": "Destructive Testing", "year": "2009", "episodeNumber": 2 },
+            { "title": "Reinforcement", "year": "2009", "episodeNumber": 3 },
+            { "title": "Shear Strength", "year": "2009", "episodeNumber": 4 },
+            { "title": "First Steps", "year": "2009", "episodeNumber": 5 },
+            { "title": "Growing Pains", "year": "2009", "episodeNumber": 6 },
+            { "title": "Identity Crisis", "year": "2009", "episodeNumber": 7 },
+            { "title": "Accomplices", "year": "2009", "episodeNumber": 8 },
+            { "title": "Probable Cause", "year": "2009", "episodeNumber": 9 },
+            { "title": "Gangland", "year": "2009", "episodeNumber": 10 },
+            { "title": "Subtext", "year": "2009", "episodeNumber": 11 },
+            { "title": "Opening Night", "year": "2009", "episodeNumber": 12 },
+            { "title": "Final Curtain", "year": "2009", "episodeNumber": 13 }
+          ]
+        }
+      ]
     },
     {
       "id": "Blade_1998",
@@ -1564,7 +2669,137 @@
       "year": "2012–2017",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "seasons": [
+        {
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536298.jpg",
+          "episodes": [
+            { "title": "Great Power", "year": "2012", "episodeNumber": 1 },
+            { "title": "Great Responsibility", "year": "2012", "episodeNumber": 2 },
+            { "title": "Doomed!", "year": "2012", "episodeNumber": 3 },
+            { "title": "Venom", "year": "2012", "episodeNumber": 4 },
+            { "title": "Flight of the Iron Spider", "year": "2012", "episodeNumber": 5 },
+            { "title": "Why I Hate Gym", "year": "2012", "episodeNumber": 6 },
+            { "title": "Exclusive", "year": "2012", "episodeNumber": 7 },
+            { "title": "Back in Black", "year": "2012", "episodeNumber": 8 },
+            { "title": "Field Trip", "year": "2012", "episodeNumber": 9 },
+            { "title": "Freaky", "year": "2012", "episodeNumber": 10 },
+            { "title": "Venomous", "year": "2012", "episodeNumber": 11 },
+            { "title": "Me Time", "year": "2012", "episodeNumber": 12 },
+            { "title": "Strange", "year": "2012", "episodeNumber": 13 },
+            { "title": "Awesome", "year": "2012", "episodeNumber": 14 },
+            { "title": "For Your Eye Only", "year": "2012", "episodeNumber": 15 },
+            { "title": "Beetle Mania", "year": "2012", "episodeNumber": 16 },
+            { "title": "Snow Day", "year": "2012", "episodeNumber": 17 },
+            { "title": "Damage", "year": "2012", "episodeNumber": 18 },
+            { "title": "Home Sick Hulk", "year": "2012", "episodeNumber": 19 },
+            { "title": "Run Pig Run", "year": "2012", "episodeNumber": 20 },
+            { "title": "I Am Spider-Man", "year": "2012", "episodeNumber": 21 },
+            { "title": "The Iron Octopus", "year": "2012", "episodeNumber": 22 },
+            { "title": "Not a Toy", "year": "2012", "episodeNumber": 23 },
+            { "title": "The Attack of the Beetle", "year": "2012", "episodeNumber": 24 },
+            { "title": "Revealed", "year": "2012", "episodeNumber": 25 },
+            { "title": "The Rise of the Goblin", "year": "2012", "episodeNumber": 26 }
+          ]
+        },
+        {
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536299.jpg",
+          "episodes": [
+            { "title": "The Lizard", "year": "2013", "episodeNumber": 1 },
+            { "title": "Electro", "year": "2013", "episodeNumber": 2 },
+            { "title": "The Rhino", "year": "2013", "episodeNumber": 3 },
+            { "title": "Kraven the Hunter", "year": "2013", "episodeNumber": 4 },
+            { "title": "Hawkeye", "year": "2013", "episodeNumber": 5 },
+            { "title": "The Sinister Six", "year": "2013", "episodeNumber": 6 },
+            { "title": "Spidah-Man!", "year": "2013", "episodeNumber": 7 },
+            { "title": "Carnage", "year": "2013", "episodeNumber": 8 },
+            { "title": "House Arrest", "year": "2013", "episodeNumber": 9 },
+            { "title": "The Man-Wolf", "year": "2013", "episodeNumber": 10 },
+            { "title": "Swarm", "year": "2013", "episodeNumber": 11 },
+            { "title": "Itsy Bitsy Spider-Man", "year": "2013", "episodeNumber": 12 },
+            { "title": "Journey of the Iron Fist", "year": "2013", "episodeNumber": 13 },
+            { "title": "The Incredible Spider-Hulk", "year": "2013", "episodeNumber": 14 },
+            { "title": "Stan by Me", "year": "2013", "episodeNumber": 15 },
+            { "title": "Ultimate Deadpool", "year": "2013", "episodeNumber": 16 },
+            { "title": "Venom Bomb", "year": "2013", "episodeNumber": 17 },
+            { "title": "Guardians of the Galaxy", "year": "2013", "episodeNumber": 18 },
+            { "title": "The Parent Trap", "year": "2013", "episodeNumber": 19 },
+            { "title": "Game Over", "year": "2013", "episodeNumber": 20 },
+            { "title": "Blade", "year": "2013", "episodeNumber": 21 },
+            { "title": "The Howling Commandos", "year": "2013", "episodeNumber": 22 },
+            { "title": "Second Chance Hero", "year": "2013", "episodeNumber": 23 },
+            { "title": "Sandman Returns", "year": "2013", "episodeNumber": 24 },
+            { "title": "Return of the Sinister Six", "year": "2013", "episodeNumber": 25 },
+            { "title": "Ultimate", "year": "2013", "episodeNumber": 26 }
+          ]
+        },
+        {
+          "number": 3,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536300.jpg",
+          "episodes": [
+            { "title": "The Return of the Guardians of the Galaxy", "year": "2014", "episodeNumber": 1 },
+            { "title": "The Avenging Spider-Man, Part One", "year": "2014", "episodeNumber": 2 },
+            { "title": "The Avenging Spider-Man, Part Two", "year": "2014", "episodeNumber": 3 },
+            { "title": "Agent Venom", "year": "2014", "episodeNumber": 4 },
+            { "title": "Cloak and Dagger", "year": "2014", "episodeNumber": 5 },
+            { "title": "The Next Iron Spider", "year": "2014", "episodeNumber": 6 },
+            { "title": "The Vulture", "year": "2014", "episodeNumber": 7 },
+            { "title": "The Savage Spider-Man", "year": "2014", "episodeNumber": 8 },
+            { "title": "Halloween Night at the Museum", "year": "2014", "episodeNumber": 9 },
+            { "title": "New Warriors", "year": "2014", "episodeNumber": 10 },
+            { "title": "Nightmare on Christmas", "year": "2014", "episodeNumber": 11 },
+            { "title": "The Spider-Verse, Part One", "year": "2015", "episodeNumber": 12 },
+            { "title": "The Spider-Verse, Part Two", "year": "2015", "episodeNumber": 13 },
+            { "title": "The Spider-Verse, Part Three", "year": "2015", "episodeNumber": 14 },
+            { "title": "The Spider-Verse, Part Four", "year": "2015", "episodeNumber": 15 },
+            { "title": "S.H.I.E.L.D. Academy", "year": "2015", "episodeNumber": 16 },
+            { "title": "Rampaging Rhino", "year": "2015", "episodeNumber": 17 },
+            { "title": "Ant-Man", "year": "2015", "episodeNumber": 18 },
+            { "title": "Burrito Run", "year": "2015", "episodeNumber": 19 },
+            { "title": "Inhumanity", "year": "2015", "episodeNumber": 20 },
+            { "title": "Attack of the Synthezoids", "year": "2015", "episodeNumber": 21 },
+            { "title": "The Revenge of Arnim Zola", "year": "2015", "episodeNumber": 22 },
+            { "title": "Contest of Champions, Part One", "year": "2015", "episodeNumber": 23 },
+            { "title": "Contest of Champions, Part Two", "year": "2015", "episodeNumber": 24 },
+            { "title": "Contest of Champions, Part Three", "year": "2015", "episodeNumber": 25 },
+            { "title": "Contest of Champions, Part Four", "year": "2015", "episodeNumber": 26 }
+          ]
+        },
+        {
+          "number": 4,
+          "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536301.jpg",
+          "episodes": [
+            { "title": "Hydra Attacks - Part 1", "year": "2016", "episodeNumber": 1 },
+            { "title": "Hydra Attacks - Part 2", "year": "2016", "episodeNumber": 2 },
+            { "title": "Miles from Home", "year": "2016", "episodeNumber": 3 },
+            { "title": "Iron Vulture", "year": "2016", "episodeNumber": 4 },
+            { "title": "Lizards", "year": "2016", "episodeNumber": 5 },
+            { "title": "Double Agent Venom", "year": "2016", "episodeNumber": 6 },
+            { "title": "Beached", "year": "2016", "episodeNumber": 7 },
+            { "title": "Anti-Venom", "year": "2016", "episodeNumber": 8 },
+            { "title": "Force of Nature", "year": "2016", "episodeNumber": 9 },
+            { "title": "The New Sinister Six - Part 1", "year": "2016", "episodeNumber": 10 },
+            { "title": "The New Sinister Six - Part 2", "year": "2016", "episodeNumber": 11 },
+            { "title": "Agent Web", "year": "2016", "episodeNumber": 12 },
+            { "title": "Symbiote Saga - Part 1", "year": "2016", "episodeNumber": 13 },
+            { "title": "Symbiote Saga - Part 2", "year": "2016", "episodeNumber": 14 },
+            { "title": "Symbiote Saga - Part 3", "year": "2016", "episodeNumber": 15 },
+            { "title": "Return to the Spider-Verse - Part 1", "year": "2016", "episodeNumber": 16 },
+            { "title": "Return to the Spider-Verse - Part 2", "year": "2016", "episodeNumber": 17 },
+            { "title": "Return to the Spider-Verse - Part 3", "year": "2016", "episodeNumber": 18 },
+            { "title": "Return to the Spider-Verse - Part 4", "year": "2016", "episodeNumber": 19 },
+            { "title": "Strange Little Halloween", "year": "2016", "episodeNumber": 20 },
+            { "title": "Spider Slayers - Part 1", "year": "2016", "episodeNumber": 21 },
+            { "title": "Spider Slayers - Part 2", "year": "2016", "episodeNumber": 22 },
+            { "title": "Spider Slayers - Part 3", "year": "2016", "episodeNumber": 23 },
+            { "title": "The Moon Knight Before Christmas", "year": "2016", "episodeNumber": 24 },
+            { "title": "Graduation Day - Part 1", "year": "2017", "episodeNumber": 25 },
+            { "title": "Graduation Day - Part 2", "year": "2017", "episodeNumber": 26 }
+          ]
+        }
+      ]
     }
   ],
   "connections": [
@@ -2031,7 +3266,8 @@
     {
       "from": "Iron_Fist_2017",
       "to": "Defenders_2017",
-      "label": "Danny and Colleen's conflict with the Hand carries over"
+      "label": "Danny and Colleen's conflict with the Hand carries over",
+      "fromSeason": 1
     },
     {
       "from": "Daredevil_2015",
@@ -2040,7 +3276,7 @@
     },
     {
       "from": "Cloak_and_Dagger_2018",
-      "to": "Runaways_2017",
+      "to": "Runaways_2017_S3E08",
       "label": "Tandy and Tyrone appear in the 2019 Runaways episode Devil's Torture Chamber"
     },
     {

@@ -38,6 +38,8 @@ function routeGraph(input,edges){
  const cols=Math.ceil(w/STEP)+1,rows=Math.ceil(h/STEP)+1,size=cols*rows;
  const blocked=new Uint8Array(size), lanes=[new Uint8Array(size),new Uint8Array(size)];
  const costs=new Float64Array(size*2),parents=new Int32Array(size*2);
+ costs.fill(Infinity);
+ let touched=[];
  for(const n of limits){
   const x0=Math.max(0,Math.ceil((n.x-n.width/2-CLEAR)/STEP)),x1=Math.min(cols-1,Math.floor((n.x+n.width/2+CLEAR)/STEP));
   const y0=Math.max(0,Math.ceil((n.y-n.height/2-CLEAR)/STEP)),y1=Math.min(rows-1,Math.floor((n.y+n.height/2+CLEAR)/STEP));
@@ -71,9 +73,11 @@ function routeGraph(input,edges){
  }
  function search(s,t){
   if(s.gx<0||t.gx<0||blocked[s.index]||blocked[t.index])return null;
-  costs.fill(Infinity);parents.fill(-1);
-  const start=s.index*2+s.axis,heap=new MinHeap();costs[start]=0;
-  const estimate=(x,y)=>(Math.abs(x-t.gx)+Math.abs(y-t.gy))*STEP;
+  for(const state of touched)costs[state]=Infinity;
+  touched=[];
+  const start=s.index*2+s.axis,heap=new MinHeap();costs[start]=0;parents[start]=-1;touched.push(start);
+  // Favor forward progress across the large board; obstacle and lane costs still apply.
+  const estimate=(x,y)=>(Math.abs(x-t.gx)+Math.abs(y-t.gy))*STEP*1.75;
   heap.push(start,estimate(s.gx,s.gy),0);
   while(heap.size){
    const [state,g]=heap.pop();if(costs[state]!==g)continue;
@@ -93,6 +97,7 @@ function routeGraph(input,edges){
     const shared=lanes[dir][n]+lanes[dir][at], crossing=lanes[1-dir][n];
     const ng=g+STEP+(ori!==dir?33:0)+(n===t.index&&dir!==t.axis?33:0)+shared*17+crossing*7;
     if(ng>=costs[next])continue;
+    if(costs[next]===Infinity)touched.push(next);
     costs[next]=ng;parents[next]=state;heap.push(next,ng+estimate(nx,ny),ng);
    }
   }

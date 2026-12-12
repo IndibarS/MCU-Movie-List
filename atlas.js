@@ -4,8 +4,8 @@ const palette=['#ff687d','#7cc8ed','#ffb16c','#67d6bb','#c69df6','#f1ca62'];
 let model, posters={}, visible=[], drawn=[], active=null, dims={w:1,h:1}, view={k:1,x:0,y:0}, positions=new Map(), moved=false;
 function readAtlas(data){
  if(data?.schemaVersion!==1||!Array.isArray(data.titles)||!Array.isArray(data.connections))throw Error('Invalid Atlas data');
- const {titles,connections}=data;
- const nodes=new Map(), frames=new Map(), seriesById=new Map();
+ const {titles}=data,connections=[...data.connections];
+ const nodes=new Map(), frames=new Map(), seriesById=new Map(), linked=new Set(connections.flatMap(e=>[e.from,e.to]));
  function add(node){
   if(!node?.id||nodes.has(node.id))throw Error('Duplicate or missing Atlas node ID');
   nodes.set(node.id,node);
@@ -13,15 +13,16 @@ function readAtlas(data){
  for(const series of titles){
   if(!series.seasons?.length){add(series);continue}
   seriesById.set(series.id,series);
-  series.firstEpisode=null;
+  series.firstEpisode=null;series.frameIds=[];
+  if(linked.has(series.id)||series.seasons.some(s=>!s.episodes.length))add(series);
   for(const {number,poster,episodes} of series.seasons){
    const id=series.id+'_S'+String(number).padStart(2,'0');
-   if(frames.has(id)||!episodes.length)throw Error('Invalid Atlas season');
-   const frame={id,series,number,poster,width:24+48*episodes.length,height:228,episodes:[]};
-   frames.set(id,frame);
-   for(const [i,{title,year}] of episodes.entries()){
-    const key='S'+number+'E'+String(i+1).padStart(2,'0');
-    const episode={id:series.id+'_'+key,title,year,episode:key,seriesId:series.id,seriesTitle:series.title,frameId:id,index:i,offset:36+48*i-frame.width/2};
+   if(frames.has(id)||!Array.isArray(episodes))throw Error('Invalid Atlas season');
+   const frame={id,series,number,poster,width:Math.max(288,24+48*episodes.length),height:228,episodes:[]};
+   frames.set(id,frame);series.frameIds.push(id);
+   for(const [i,{title,year,episodeNumber}] of episodes.entries()){
+    const key='S'+number+'E'+String(episodeNumber??i+1).padStart(2,'0');
+    const episode={id:series.id+'_'+key,title,year,episode:key,seriesId:series.id,seriesTitle:series.title,frameId:id,index:i,offset:24+48*i-24*episodes.length};
     add(episode);frame.episodes.push(episode);
     series.firstEpisode??=episode.id;
    }
@@ -34,6 +35,14 @@ function readAtlas(data){
   if(outgoing.get(from).has(to))throw Error('Duplicate Atlas connection');
   outgoing.get(from).add(to);
   indegree.set(to,indegree.get(to)+1);
+ }
+ for(const s of seriesById.values()){
+  for(let i=1;i<s.frameIds.length;i++){
+   const from=frames.get(s.frameIds[i-1]).episodes.at(-1),to=frames.get(s.frameIds[i]).episodes[0];
+   if(!from||!to||outgoing.get(from.id).has(to.id))continue;
+   connections.push({from:from.id,to:to.id,label:'Continue with the next season.'});
+   outgoing.get(from.id).add(to.id);indegree.set(to.id,indegree.get(to.id)+1);
+  }
  }
  const ready=[...nodes.keys()].filter(id=>indegree.get(id)===0);
  for(let i=0;i<ready.length;i++){
@@ -63,7 +72,7 @@ function zoom(f,x=$('map').clientWidth/2,y=$('map').clientHeight/2){
  const next=Math.min(2.5,Math.max(.035,view.k*f));view.x=x-(x-view.x)*next/view.k;view.y=y-(y-view.y)*next/view.k;view.k=next;transform();
 }
 const around=id=>model.edges.filter(e=>e.from===id||e.to===id);
-const episodeTarget=id=>model.seriesById.get(id)?.firstEpisode??id;
+const episodeTarget=id=>model.nodes.has(id)?id:model.seriesById.get(id)?.firstEpisode??id;
 // Equal visible artwork area, with no shared frame or forced aspect ratio.
 function normalizedPosterSizes(nodes,assets,area=12000){
  const ratios=new Map();
@@ -85,16 +94,22 @@ function card(n){
  b.addEventListener('click',e=>{if(!moved||e.detail===0){if(active===n.id)dismissDetail();else select(n.id,false)}});return b;
 }
 function seasonCard(frame){
- const {series,number,poster,episodes}=frame, card=make('section',null,'season-frame');
+ const {series,number,episodes}=frame, card=make('section',null,'season-frame'),poster=frame.poster??posters[series.id]?.image;
  card.style.setProperty('--ink',color(series));
- card.setAttribute('aria-label',series.title+' · Season '+number);
+ const name=series.title.replace(/\s+Seasons? \d+.*$/,'');
+ card.setAttribute('aria-label',name+' · Season '+number);
  if(poster){
   const art=make('img',null,'season-art');art.src=poster;art.alt='';art.draggable=false;art.referrerPolicy='no-referrer';card.style.setProperty('--season-art','url('+JSON.stringify(poster)+')');
   art.onerror=()=>art.remove();card.append(art);
  }
- const heading=make('header',null,'season-heading');
- heading.append(make('small',series.title),make('strong','Season '+number));
+ const linked=model.nodes.has(series.id),heading=make(linked?'button':'header',null,'season-heading'+(linked?' series-connections':''));
+ heading.append(make('small',name),make('strong','Season '+number));
+ if(linked){
+  heading.type='button';heading.dataset.id=series.id;heading.title='View connections for '+series.title;
+  heading.onclick=e=>{if(!moved||e.detail===0)select(series.id,false)};
+ }
  const rows=make('div',null,'season-episodes');
+ if(!episodes.length)rows.append(make('span','Episode guide not available','episode-guide-empty'));
  for(const n of episodes){
   const b=make('button',null,'episode-row');b.type='button';b.title=displayTitle(n);b.dataset.id=n.id;
   b.setAttribute('aria-label',displayTitle(n));
@@ -107,7 +122,7 @@ function seasonCard(frame){
  card.append(heading,rows);return card;
 }
 function boardData(model,posters){
- const singles=[...model.nodes.values()].filter(n=>!n.episode);
+ const singles=[...model.nodes.values()].filter(n=>!n.episode&&!n.frameIds);
  const sizes=normalizedPosterSizes(singles,posters);
  const frames=[...model.frames.values()], embedded=new Map();
  // If a film bridges consecutive episodes, reserve its own slot under their gap.
@@ -134,7 +149,7 @@ function boardData(model,posters){
    const width=f.width+gap;
    for(const n of f.episodes){
     n.gapBefore=n===choice.hi?gap:0;
-    n.offset=36+48*n.index-width/2+(n.index>=choice.hi.index?gap:0);
+    n.offset=24+48*n.index-(48*f.episodes.length+gap)/2+(n.index>=choice.hi.index?gap:0);
    }
    const extra=Math.ceil((movieSize.height+84)/24)*24;
    embedded.set(choice.film.id,{frame:f,offset:(choice.lo.offset+choice.hi.offset)/2,extra,movieSize});
@@ -143,7 +158,7 @@ function boardData(model,posters){
  }
  const tiles=singles.concat(frames), wires=[];
  for(const e of model.edges){
-  const from=model.nodes.get(e.from),to=model.nodes.get(e.to),a=from.frameId??from.id,b=to.frameId??to.id;
+  const from=model.nodes.get(e.from),to=model.nodes.get(e.to),a=from.frameId??from.frameIds?.find(id=>model.frames.get(id).number===e.fromSeason)??from.frameIds?.at(-1)??from.id,b=to.frameId??to.frameIds?.find(id=>model.frames.get(id).number===e.toSeason)??to.frameIds?.[0]??to.id;
   if(a!==b)wires.push({edge:e,from:a,to:b,fromPort:from.episode?{axis:'bottom',offset:from.offset}:null,toPort:to.episode?{axis:'bottom',offset:to.offset}:null});
  }
  const rankTiles=tiles.filter(n=>!embedded.has(n.id));
@@ -158,7 +173,7 @@ function boardData(model,posters){
  return {tiles,sizes,wires,rankTiles,rankEdges,place};
 }
 function render(){
- visible=[...model.seriesById.values(),...model.nodes.values()];
+ visible=[...new Map([...model.seriesById,...model.nodes]).values()];
  const {tiles,sizes,wires,rankTiles,rankEdges,place}=boardData(model,posters);
  drawn=wires.map(w=>w.edge);
  $('empty').hidden=!!tiles.length;
@@ -171,7 +186,10 @@ function render(){
  for(const frame of model.frames.values()){
   const p=positions.get(frame.id);
   for(const n of frame.episodes)positions.set(n.id,{x:p.x+n.offset,y:p.y+p.height/2-34});
-  positions.set(frame.series.id,positions.get(frame.series.firstEpisode));
+  if(frame.id===frame.series.frameIds[0]){
+   if(model.nodes.has(frame.series.id))positions.set(frame.series.id,{x:p.x-p.width/2+125,y:p.y});
+   else positions.set(frame.series.id,positions.get(frame.series.firstEpisode));
+  }
  }
  drawn.forEach((e,i)=>{
   const pts=board.routes[i];if(!pts)return;
@@ -201,7 +219,7 @@ function render(){
  paint();
 }
 function paint(){
- for(const b of document.querySelectorAll('.node, .episode-row'))b.classList.toggle('selected',active===b.dataset.id);
+ for(const b of document.querySelectorAll('.node, .episode-row, .series-connections'))b.classList.toggle('selected',active===b.dataset.id);
 
 }
 function make(tag,text,cls){const d=document.createElement(tag);if(text)d.textContent=text;if(cls)d.className=cls;return d}
@@ -220,6 +238,9 @@ function select(id,move=true){
  if(n.episode)panel.append(make('p',n.seriesTitle+' · '+n.year));
  const actions=make('div',null,'actions');
  const imdb=make('a','Find on IMDb');imdb.href='https://www.imdb.com/find/?s=tt&q='+encodeURIComponent(series.title+' '+series.year.slice(0,4));imdb.target='_blank';imdb.rel='noopener';actions.append(imdb);
+ if(n.episode||series.seasons?.length){
+  const credit=make('a','Episode data: TVmaze');credit.href='https://www.tvmaze.com/';credit.target='_blank';credit.rel='noopener';actions.append(credit);
+ }
  panel.append(actions);
  const edges=around(id).filter(e=>!n.frameId||(model.nodes.get(e.from===id?e.to:e.from).frameId!==n.frameId));panel.append(make('h3','Connections · '+edges.length));const ul=make('ul');
  for(const e of edges){const other=e.from===id?e.to:e.from,li=make('li'),b=make('button',displayTitle(model.nodes.get(other)));b.onclick=()=>select(other);li.append(b,make('small',e.label));ul.append(li)}
@@ -230,7 +251,7 @@ let points=new Map(),initialDist=0;
 const map=$('map');
 document.addEventListener('click',e=>{
  const from=selector=>e.composedPath().some(el=>el.matches?.(selector));
- if(active===null||from('#detail, .node, .episode-row, .search-option, .search-go'))return;
+ if(active===null||from('#detail, .node, .episode-row, .series-connections, .search-option, .search-go'))return;
  // Releasing a drag must not count as an outside click.
  if(moved&&e.detail!==0&&from('#map')&&!from('.zoom'))return;
  dismissDetail();
