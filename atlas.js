@@ -43,7 +43,7 @@ function card(n){
   const img=document.createElement('img');
   img.draggable=false;img.referrerPolicy='no-referrer';img.src=posters[n.id].image;img.alt='';img.loading='lazy';img.decoding='async';img.onerror=()=>img.remove();art.append(img)
  }
- const label=document.createElement('span'),m=document.createElement('small');label.className='caption';m.textContent=meta(n);label.append(m,document.createTextNode(n.title));b.append(art,label);b.addEventListener('click',e=>{if(!moved||e.detail===0){select(n.id,false)}});return b;
+ const label=document.createElement('span'),m=document.createElement('small');label.className='caption';m.textContent=meta(n);label.append(m,document.createTextNode(n.title));b.append(art,label);b.addEventListener('click',e=>{if(!moved||e.detail===0){if(active===n.id)dismissDetail();else select(n.id,false)}});return b;
 }
 function render(){
  visible=[...model.nodes.values()];posterSizes=normalizedPosterSizes(visible,posters);drawn=model.edges;$('empty').hidden=!!visible.length;
@@ -76,9 +76,16 @@ function paint(){
 
 }
 function make(tag,text,cls){const d=document.createElement(tag);if(text)d.textContent=text;if(cls)d.className=cls;return d}
+function dismissDetail(){
+ if(active===null)return;
+ $('detail').hidden=true;
+ active=null;
+ history.replaceState(null,'',location.pathname+location.search);
+ paint();
+}
 function select(id,move=true){
  const n=model.nodes.get(id);if(!n)return;active=id;history.replaceState(null,'','#'+encodeURIComponent(id));
- const panel=$('detail');panel.hidden=false;panel.replaceChildren();const head=make('div',null,'detail-head'),close=make('button','×');close.id='close';close.setAttribute('aria-label','Close selected title');close.onclick=()=>{panel.hidden=true;active=null;history.replaceState(null,'',location.pathname+location.search);paint()};head.append(make('h2',n.title),close);panel.append(head,make('p',meta(n)));
+ const panel=$('detail');panel.hidden=false;panel.replaceChildren(make('h2',n.title));
  const actions=make('div',null,'actions');
  const imdb=make('a','Find on IMDb');imdb.href='https://www.imdb.com/find/?s=tt&q='+encodeURIComponent(n.title+' '+n.year.slice(0,4));imdb.target='_blank';imdb.rel='noopener';actions.append(imdb);
  panel.append(actions);
@@ -89,6 +96,18 @@ function select(id,move=true){
 }
 let points=new Map(),initialDist=0;
 const map=$('map');
+document.addEventListener('click',e=>{
+ if(active===null||e.target.closest?.('#detail, .node, .search-option, .search-go'))return;
+ // Releasing a drag must not count as an outside click.
+ if(moved&&e.detail!==0&&map.contains(e.target)&&!e.target.closest?.('.zoom'))return;
+ dismissDetail();
+});
+document.addEventListener('keydown',e=>{
+ if(e.key!=='Escape'||e.defaultPrevented||active===null)return;
+ e.preventDefault();
+ dismissDetail();
+ map.focus({preventScroll:true});
+});
 const searchDock=$('search-dock'),searchToggle=$('search-toggle'),searchQuery=$('query');
 function setSearchOpen(open){
  searchDock.classList.toggle('is-open',open);
