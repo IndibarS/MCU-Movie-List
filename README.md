@@ -2,8 +2,8 @@
 
 ## License
 
-The original website code (`index.html`, `style.css`, `atlas.js`, and
-`circuit.js`) is available under the [MIT License](LICENSE).
+The original website code (`index.html`, `style.css`, `atlas.js`,
+`circuit.js`, and `overview.js`) is available under the [MIT License](LICENSE).
 
 The MIT grant in this repository covers only that original code. It does not
 cover the Atlas data in `atlas.json`, third-party poster artwork (whether

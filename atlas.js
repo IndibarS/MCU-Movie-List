@@ -62,12 +62,13 @@ const specials=new Set(['Werewolf_by_Night_2022','Guardians_Holiday_Special_2022
 const meta=n=>[n.year,n.upcoming?'Upcoming':n.phase?'Phase '+n.phase:n.isMovie?'':specials.has(n.id)?'Special':'Series'].filter(Boolean).join(' · ');
 // Apply only the latest camera state once per display frame.
 const world=$('world');
-let viewFrame=null;
+let viewFrame=null,overviewLayer=null;
 function transform(){
  if(viewFrame!==null)return;
  viewFrame=requestAnimationFrame(()=>{
   viewFrame=null;
   world.style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.k+')';
+  overviewLayer?.update(view.k);
  });
 }
 function fit(){
@@ -313,6 +314,7 @@ function render(){
  });
  canvas.append(paths,pads);
    for(const n of tiles){const p=positions.get(n.id),b=n.episodes?seasonCard(n,portDocks):card(n);b.style.left=p.x-p.width/2+'px';b.style.top=p.y-p.height/2+'px';b.style.width=p.width+'px';b.style.height=p.height+'px';layer.append(b)}
+ overviewLayer=globalThis.AtlasOverview?.create({world,nodes:layer,lines:canvas,width:dims.w,height:dims.h,onReady:transform});
  fit();
  paint();
 }

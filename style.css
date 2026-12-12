@@ -97,3 +97,8 @@ body.map-pressed .movie-search{opacity:0;pointer-events:none}
 .season-heading small{color:var(--muted);font-size:14px;font-weight:700;line-height:1.1;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
 .season-heading strong{font-size:20px;line-height:1.1}
 .episode-guide-empty{align-self:center;color:var(--text);font-size:12px}
+
+/* At overview scale one cached texture replaces the paint work, not the hit targets. */
+.atlas-overview{position:absolute;top:0;left:0;display:none;pointer-events:none}
+#world.has-baked-overview .atlas-overview{display:block}
+#world.has-baked-overview :is(#nodes,#lines){opacity:var(--atlas-live,1);transition:opacity 90ms linear}
