@@ -62,26 +62,13 @@ const specials=new Set(['Werewolf_by_Night_2022','Guardians_Holiday_Special_2022
 const meta=n=>[n.year,n.upcoming?'Upcoming':n.phase?'Phase '+n.phase:n.isMovie?'':specials.has(n.id)?'Special':'Series'].filter(Boolean).join(' · ');
 // Apply only the latest camera state once per display frame.
 const world=$('world');
-let viewFrame=null,overview=false,motionTimer=null,motionUntil=0;
+let viewFrame=null;
 function transform(){
  if(viewFrame!==null)return;
  viewFrame=requestAnimationFrame(()=>{
   viewFrame=null;
-  const nextOverview=overview?view.k<.41:view.k<.34;
-  if(nextOverview!==overview){overview=nextOverview;world.classList.toggle('is-overview',overview)}
   world.style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.k+')';
  });
-}
-function cameraMotion(){
- motionUntil=performance.now()+150;
- if(motionTimer!==null)return;
- world.classList.add('is-moving');
- function settle(){
-  const remaining=motionUntil-performance.now();
-  if(remaining>0){motionTimer=setTimeout(settle,remaining);return}
-  motionTimer=null;world.classList.remove('is-moving');
- }
- motionTimer=setTimeout(settle,150);
 }
 function fit(){
  const el=$('map');if(!el.clientWidth)return;view.k=Math.min(1.1,Math.max(.035,Math.min((el.clientWidth-30)/dims.w,(el.clientHeight-30)/dims.h)));
@@ -92,7 +79,7 @@ function center(id,searchZoom=false){
  view.k=searchZoom?Math.min(1.45,el.clientWidth/224,el.clientHeight/264):(el.clientWidth>720?.81:.69);view.x=el.clientWidth/2-p.x*view.k;view.y=el.clientHeight/2-p.y*view.k;transform();
 }
 function zoom(f,x=$('map').clientWidth/2,y=$('map').clientHeight/2){
- const next=Math.min(2.5,Math.max(.035,view.k*f));if(next===view.k)return;cameraMotion();view.x=x-(x-view.x)*next/view.k;view.y=y-(y-view.y)*next/view.k;view.k=next;transform();
+ const next=Math.min(2.5,Math.max(.035,view.k*f));if(next===view.k)return;view.x=x-(x-view.x)*next/view.k;view.y=y-(y-view.y)*next/view.k;view.k=next;transform();
 }
 const around=id=>model.edges.filter(e=>e.from===id||e.to===id);
 const episodeTarget=id=>model.seriesById.get(id)?.firstEpisode??id;
@@ -119,6 +106,62 @@ function card(n){
  const label=document.createElement('span'),m=document.createElement('small');label.className='caption';m.textContent=meta(n);label.append(m,document.createTextNode(n.title));b.append(art,label);
  b.addEventListener('click',e=>{if(!moved||e.detail===0){if(active===n.id)dismissDetail();else select(n.id,false)}});return b;
 }
+// Make a small reusable texture per poster, then bake each frame at its own aspect ratio.
+// No pixel readback is needed, so regular cross-origin image URLs still work.
+const posterThumbnails=new Map(),backdropQueue=[];
+let bakingScheduled=false;
+function scheduleBackdrops(){
+ if(bakingScheduled||!backdropQueue.length)return;
+ bakingScheduled=true;
+ if(typeof requestIdleCallback==='function')requestIdleCallback(bakeBackdrops,{timeout:350});
+ else setTimeout(bakeBackdrops,16);
+}
+function bakeBackdrops(deadline){
+ bakingScheduled=false;
+ for(let i=0;i<4&&backdropQueue.length&&(!i||!deadline||deadline.timeRemaining()>3);i++){
+  const {art,canvas,frame}=backdropQueue.shift(),key=art.currentSrc||art.src;
+  if(!canvas.isConnected||!art.naturalWidth||!art.naturalHeight)continue;
+  let small=posterThumbnails.get(key);
+  if(!small){
+   small=document.createElement('canvas');
+   const scale=64/Math.max(art.naturalWidth,art.naturalHeight);
+   small.width=Math.max(1,Math.round(art.naturalWidth*scale));
+   small.height=Math.max(1,Math.round(art.naturalHeight*scale));
+   const thumb=small.getContext('2d');
+   if(!thumb)continue;
+   thumb.imageSmoothingQuality='high';
+   thumb.drawImage(art,0,0,small.width,small.height);
+   posterThumbnails.set(key,small);
+  }
+  const layout=positions.get(frame.id);
+  const scale=Math.min(1/2,240/layout.width,112/layout.height);
+  canvas.width=Math.max(1,Math.round(layout.width*scale));
+  canvas.height=Math.max(1,Math.round(layout.height*scale));
+  const ctx=canvas.getContext('2d',{alpha:false});
+  if(!ctx)continue;
+  const w=canvas.width,h=canvas.height,overscan=6;
+  const fill=Math.max((w+2*overscan)/small.width,(h+2*overscan)/small.height);
+  const sw=small.width*fill,sh=small.height*fill;
+  ctx.imageSmoothingQuality='high';
+  ctx.filter='blur(1.6px)';
+  ctx.drawImage(small,(w-sw)/2,(h-sh)*.38,sw,sh);
+  ctx.filter='none';
+  const shade=ctx.createLinearGradient(0,0,w,0);
+  shade.addColorStop(0,'#100d1768');
+  shade.addColorStop(.52,'#100d17bd');
+  shade.addColorStop(1,'#100d17dd');
+  ctx.fillStyle=shade;ctx.fillRect(0,0,w,h);
+  canvas.dataset.baked='true';
+ }
+ scheduleBackdrops();
+}
+function queueBackdrop(art,canvas,frame){
+ const enqueue=()=>{
+  backdropQueue.push({art,canvas,frame});scheduleBackdrops();
+ };
+ if(art.complete&&art.naturalWidth)enqueue();
+ else art.addEventListener('load',enqueue,{once:true});
+}
 function seasonCard(frame,portDocks){
  const {series,number,episodes}=frame, card=make('section',null,'season-frame'),poster=frame.poster??posters[series.id]?.image;
  card.style.setProperty('--ink',color(series));
@@ -127,17 +170,19 @@ function seasonCard(frame,portDocks){
  const name=series.title.replace(/\s+Seasons? \d+.*$/,'');
  card.setAttribute('aria-label',name+' · Season '+number);
  // Punch a small opening in the decorative outline under each wired chip.
- const width=positions.get(frame.id).width,stops=['#000 0px'];
+ const width=positions.get(frame.id).width,stops=['var(--ink) 0px'];
  for(const episode of episodes){
   const offsets=portDocks.get(episode.id);
   if(!offsets?.length)continue;
   const left=width/2+Math.min(...offsets)-7,right=width/2+Math.max(...offsets)+7;
-  stops.push('#000 '+left+'px','transparent '+left+'px','transparent '+right+'px','#000 '+right+'px');
+  stops.push('var(--ink) '+left+'px','transparent '+left+'px','transparent '+right+'px','var(--ink) '+right+'px');
  }
- if(stops.length>1)card.style.setProperty('--dock-mask','linear-gradient(to right,'+stops.join(',')+',#000 100%)');
+ if(stops.length>1)card.style.setProperty('--dock-line','linear-gradient(to right,'+stops.join(',')+',var(--ink) 100%)');
  if(poster){
-  const art=make('img',null,'season-art');art.src=poster;art.alt='';art.decoding='async';art.draggable=false;art.referrerPolicy='no-referrer';card.style.setProperty('--season-art','url('+JSON.stringify(poster)+')');
-  art.onerror=()=>art.remove();card.append(art);
+  const aside=make('canvas',null,'season-backdrop');aside.setAttribute('aria-hidden','true');
+  const art=make('img',null,'season-art');art.alt='';art.decoding='async';art.draggable=false;art.referrerPolicy='no-referrer';
+  art.onerror=()=>{art.remove();aside.remove()};art.src=poster;
+  card.append(aside,art);queueBackdrop(art,aside,frame);
  }
  const heading=make('header',null,'season-heading');
  heading.append(make('small',name),make('strong','Season '+number));
@@ -376,7 +421,7 @@ map.addEventListener('pointermove',e=>{
  const dx=e.clientX-old[0],dy=e.clientY-old[1];if(!moved&&points.size===1&&Math.hypot(dx,dy)<5)return;
  points.set(e.pointerId,[e.clientX,e.clientY]);moved=true;map.classList.add('drag');if(!map.hasPointerCapture(e.pointerId))map.setPointerCapture(e.pointerId);
  if(points.size===2){const [a,b]=[...points.values()],dist=Math.hypot(a[0]-b[0],a[1]-b[1]),r=map.getBoundingClientRect();if(initialDist>0&&dist>0)zoom(dist/initialDist,(a[0]+b[0])/2-r.left,(a[1]+b[1])/2-r.top);initialDist=dist}
- else{cameraMotion();view.x+=dx;view.y+=dy;transform()}
+ else{view.x+=dx;view.y+=dy;transform()}
 });
 // Keep a drag from turning into a click at release. The next press resets it.
 function releasePointer(e){
