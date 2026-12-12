@@ -56,11 +56,11 @@ function create({world,nodes,lines,width,height,onReady}){
   ctx.strokeStyle=ink;ctx.lineWidth=4.6;rect(ctx,x,y,w,h,5);ctx.stroke();ctx.restore();
  }
  const strokePaths=new WeakMap();
- function paintWire(ctx,el){
+ function paintWire(ctx,el,level){
   if(el.localName==='path'){
    let path=strokePaths.get(el);
    if(!path){path=new Path2D(el.getAttribute('d'));strokePaths.set(el,path)}
-   ctx.strokeStyle=el.getAttribute('stroke');ctx.lineWidth=2.3;ctx.stroke(path);
+   ctx.strokeStyle=el.getAttribute('stroke');ctx.lineWidth=Math.max(2.3,1.5/level);ctx.stroke(path);
   }else if(el.localName==='rect'){
    ctx.fillStyle=el.getAttribute('fill');
    ctx.fillRect(+el.getAttribute('x'),+el.getAttribute('y'),+el.getAttribute('width'),+el.getAttribute('height'));
@@ -120,7 +120,7 @@ function create({world,nodes,lines,width,height,onReady}){
   ctx.setTransform(level,0,0,level,GUTTER-x*level,GUTTER-y*level);ctx.imageSmoothingQuality='high';
   for(const item of scene){
    if(item.x>=x+w+g||item.r<=x-g||item.y>=y+h+g||item.b<=y-g)continue;
-   if(item.wire)paintWire(ctx,item.el);else paintCard(ctx,item.el);
+   if(item.wire)paintWire(ctx,item.el,level);else paintCard(ctx,item.el);
   }
   cell.append(pic);cache.set(tile.id,{cell,tick:++clock});
  }
@@ -169,7 +169,7 @@ function create({world,nodes,lines,width,height,onReady}){
     idle(ready);
    });
    if(nodes.querySelector('.season-backdrop:not([data-baked="true"])'))return;
-   scene=[...frameIds().map(el=>index(el,false)),...[...lines.children].map(el=>index(el,true))];
+   scene=[...frameIds().map(el=>index(el,false)),...[...lines.querySelectorAll('.circuit-wire, .circuit-start, .circuit-arrow')].map(el=>index(el,true))];
    schedule();
   }catch(e){disabled=true;console.warn('Atlas tiles could not be prepared',e)}
   finally{building=false}
