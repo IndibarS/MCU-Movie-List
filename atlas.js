@@ -41,9 +41,9 @@ function card(n){
  const art=document.createElement('span');art.className='art';const mon=document.createElement('span');mon.className='monogram';mon.textContent=n.title.split(/\s+/).slice(0,3).map(w=>w[0]).join('');mon.setAttribute('aria-hidden','true');art.append(mon);
  if(posters[n.id]?.image){
   const img=document.createElement('img');
-  img.referrerPolicy='no-referrer';img.src=posters[n.id].image;img.alt='';img.loading='lazy';img.decoding='async';img.onerror=()=>img.remove();art.append(img)
+  img.draggable=false;img.referrerPolicy='no-referrer';img.src=posters[n.id].image;img.alt='';img.loading='lazy';img.decoding='async';img.onerror=()=>img.remove();art.append(img)
  }
- const label=document.createElement('span'),m=document.createElement('small');label.className='caption';m.textContent=meta(n);label.append(m,document.createTextNode(n.title));b.append(art,label);b.addEventListener('click',()=>{if(!moved){select(n.id,false);if(innerWidth<=760)$('detail').scrollIntoView({block:'nearest'})}});return b;
+ const label=document.createElement('span'),m=document.createElement('small');label.className='caption';m.textContent=meta(n);label.append(m,document.createTextNode(n.title));b.append(art,label);b.addEventListener('click',e=>{if(!moved||e.detail===0){select(n.id,false);if(innerWidth<=760)$('detail').scrollIntoView({block:'nearest'})}});return b;
 }
 function render(){
  visible=[...model.nodes.values()];posterSizes=normalizedPosterSizes(visible,posters);drawn=model.edges;$('empty').hidden=!!visible.length;
@@ -90,7 +90,8 @@ function select(id,move=true){
 }
 let points=new Map(),initialDist=0;
 const map=$('map');
-map.addEventListener('pointerdown',e=>{if(e.target.closest('.zoom'))return;if(!points.size)moved=false;points.set(e.pointerId,[e.clientX,e.clientY]);if(points.size===2){const [a,b]=[...points.values()];initialDist=Math.hypot(a[0]-b[0],a[1]-b[1])}},true);
+map.addEventListener('dragstart',e=>e.preventDefault());
+map.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('.zoom'))return;if(!points.size)moved=false;points.set(e.pointerId,[e.clientX,e.clientY]);if(points.size===2){moved=true;const [a,b]=[...points.values()];initialDist=Math.hypot(a[0]-b[0],a[1]-b[1])}},true);
 map.addEventListener('pointermove',e=>{
  const old=points.get(e.pointerId);if(!old)return;
  const dx=e.clientX-old[0],dy=e.clientY-old[1];if(!moved&&points.size===1&&Math.hypot(dx,dy)<5)return;
@@ -98,8 +99,9 @@ map.addEventListener('pointermove',e=>{
  if(points.size===2){const [a,b]=[...points.values()],dist=Math.hypot(a[0]-b[0],a[1]-b[1]),r=map.getBoundingClientRect();if(initialDist>0&&dist>0)zoom(dist/initialDist,(a[0]+b[0])/2-r.left,(a[1]+b[1])/2-r.top);initialDist=dist}
  else{view.x+=dx;view.y+=dy;transform()}
 });
-window.addEventListener('pointerup',e=>{points.delete(e.pointerId);if(!points.size){map.classList.remove('drag');setTimeout(()=>{if(!points.size)moved=false},25)}});
-window.addEventListener('pointercancel',e=>{points.delete(e.pointerId);map.classList.remove('drag')});
+// Keep a drag from turning into a click at release. The next press resets it.
+window.addEventListener('pointerup',e=>{if(points.delete(e.pointerId)&&!points.size)map.classList.remove('drag')});
+window.addEventListener('pointercancel',e=>{if(points.delete(e.pointerId)){moved=true;if(!points.size)map.classList.remove('drag')}});
 map.addEventListener('wheel',e=>{if(e.target.closest('.zoom'))return;e.preventDefault();const r=map.getBoundingClientRect();zoom(Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
 map.addEventListener('keydown',e=>{if(e.target!==map)return;const delta={ArrowLeft:[55,0],ArrowRight:[-55,0],ArrowUp:[0,55],ArrowDown:[0,-55]}[e.key];if(delta){e.preventDefault();view.x+=delta[0];view.y+=delta[1];transform()}else if(e.key==='+')zoom(1.25);else if(e.key==='-')zoom(.8)});
 $('plus').onclick=()=>zoom(1.25);$('minus').onclick=()=>zoom(.8);$('fit').onclick=fit;
