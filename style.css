@@ -76,3 +76,12 @@ body.map-pressed .movie-search{opacity:0;pointer-events:none}
 .search-year,.search-empty{color:var(--muted);font-size:.75rem}
 .search-year{white-space:nowrap;font-variant-numeric:tabular-nums}
 .search-empty{margin:0;padding:.65rem .55rem}
+
+/* Episode cards share their parent series’ accent, not its poster. */
+.episode-node{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;padding:7px 10px;text-align:left;color:var(--text)}
+.episode-series,.episode-code{font-size:.62rem;font-weight:750;line-height:1.2}
+.episode-series{color:var(--muted)}
+.episode-code{color:var(--ink)}
+.episode-name{font-size:.76rem;font-weight:760;line-height:1.1}
+#detail .episode-list{list-style:none;padding:0;margin:0}
+#detail .episode-list [aria-current=true]{color:var(--text);text-decoration:underline;text-underline-offset:.2em}

@@ -624,7 +624,34 @@
       "year": "2013–2020",
       "phase": 0,
       "upcoming": false,
-      "isMovie": false
+      "isMovie": false,
+      "episodes": [
+        {
+          "key": "S1E08",
+          "title": "The Well",
+          "year": "2013"
+        },
+        {
+          "key": "S1E17",
+          "title": "Turn, Turn, Turn",
+          "year": "2014"
+        },
+        {
+          "key": "S2E19",
+          "title": "The Dirty Half Dozen",
+          "year": "2015"
+        },
+        {
+          "key": "S2E20",
+          "title": "Scars",
+          "year": "2015"
+        },
+        {
+          "key": "S3E11",
+          "title": "Bouncing Back",
+          "year": "2016"
+        }
+      ]
     },
     {
       "id": "Agent_Carter_2015",
@@ -1032,7 +1059,7 @@
     },
     {
       "from": "Thor_The_Dark_World_2013",
-      "to": "Agents_of_SHIELD_2013",
+      "to": "Agents_of_SHIELD_2013_S1E08",
       "label": "Coulson's team handles the aftermath of the Greenwich battle in S1E8, “The Well”"
     },
     {
@@ -1437,11 +1464,11 @@
     },
     {
       "from": "Captain_America_The_Winter_Soldier_2014",
-      "to": "Agents_of_SHIELD_2013",
+      "to": "Agents_of_SHIELD_2013_S1E17",
       "label": "HYDRA's exposure plays out in the 2014 episode Turn, Turn, Turn"
     },
     {
-      "from": "Agents_of_SHIELD_2013",
+      "from": "Agents_of_SHIELD_2013_S3E11",
       "to": "Slingshot_2016",
       "label": "Yo-Yo Rodriguez's standalone mission revisits her early S.H.I.E.L.D. service"
     },
@@ -1864,6 +1891,36 @@
       "from": "Ultimate_Spider_Man_2012",
       "to": "Spider_Man_Across_the_Spider_Verse_2023",
       "label": "Spider Society cameo: the animated series’ Peter Parker is among the Spider-People who surround Miles before his escape"
+    },
+    {
+      "from": "Agents_of_SHIELD_2013",
+      "to": "Agents_of_SHIELD_2013_S1E08",
+      "label": "Continue Agents of S.H.I.E.L.D. from its premiere through S1E8."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E08",
+      "to": "Agents_of_SHIELD_2013_S1E17",
+      "label": "Continue Agents of S.H.I.E.L.D. through S1E17."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E17",
+      "to": "Agents_of_SHIELD_2013_S2E19",
+      "label": "Continue Agents of S.H.I.E.L.D. through S2E19."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E19",
+      "to": "Avengers_Age_of_Ultron_2015",
+      "label": "Coulson tells Maria Hill where to find Strucker and Loki’s scepter, setting up the Avengers’ opening raid."
+    },
+    {
+      "from": "Avengers_Age_of_Ultron_2015",
+      "to": "Agents_of_SHIELD_2013_S2E20",
+      "label": "Resume the series with “Scars”: Theta Protocol explains how Fury got the helicarrier used to evacuate Sokovia."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E20",
+      "to": "Agents_of_SHIELD_2013_S3E11",
+      "label": "Continue Agents of S.H.I.E.L.D. through S3E11, which introduces Yo-Yo Rodriguez."
     }
   ],
   "posters": {

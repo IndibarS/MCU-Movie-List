@@ -5,12 +5,44 @@ let model, posters={}, posterSizes=new Map(), visible=[], drawn=[], active=null,
 function readAtlas(data){
  if(data?.schemaVersion!==1||!Array.isArray(data.titles)||!Array.isArray(data.connections))throw Error('Invalid Atlas data');
  const {titles,connections}=data;
- const nodes=new Map(titles.map(n=>[n.id,n]));
- if(!nodes.size||nodes.size!==titles.length||!connections.length||connections.some(e=>!nodes.has(e.from)||!nodes.has(e.to)||typeof e.label!=='string'))throw Error('Invalid Atlas graph');
- return {nodes,edges:connections};
+ const nodes=new Map(), episodesBySeries=new Map();
+ function add(node){
+  if(!node?.id||nodes.has(node.id))throw Error('Duplicate or missing Atlas node ID');
+  nodes.set(node.id,node);
+ }
+ for(const series of titles){
+  add(series);
+  if(series.episodes===undefined)continue;
+  if(!Array.isArray(series.episodes)||series.isMovie)throw Error('Invalid Atlas series');
+  const episodes=series.episodes.map(({key,title,year})=>{
+   if(!/^S\d+E\d+$/.test(key)||typeof title!=='string'||typeof year!=='string')throw Error('Invalid Atlas episode');
+   const node={id:series.id+'_'+key,title,year,episode:key,seriesId:series.id,seriesTitle:series.title};
+   add(node);
+   return node;
+  });
+  episodesBySeries.set(series.id,episodes);
+ }
+ if(!nodes.size||!connections.length||connections.some(e=>!nodes.has(e.from)||!nodes.has(e.to)||typeof e.label!=='string'))throw Error('Invalid Atlas graph');
+ const outgoing=new Map([...nodes.keys()].map(id=>[id,new Set()]));
+ const indegree=new Map([...nodes.keys()].map(id=>[id,0]));
+ for(const {from,to} of connections){
+  if(outgoing.get(from).has(to))throw Error('Duplicate Atlas connection');
+  outgoing.get(from).add(to);
+  indegree.set(to,indegree.get(to)+1);
+ }
+ const ready=[...nodes.keys()].filter(id=>indegree.get(id)===0);
+ for(let i=0;i<ready.length;i++){
+  for(const next of outgoing.get(ready[i])){
+   indegree.set(next,indegree.get(next)-1);
+   if(indegree.get(next)===0)ready.push(next);
+  }
+ }
+ if(ready.length!==nodes.size)throw Error('Atlas connections contain a cycle');
+ return {nodes,edges:connections,episodesBySeries,titleCount:titles.length};
 }
 const fallColor=n=>palette[n.phase ? (n.phase-1)%6 : [...n.id].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
-const color=n=>posters[n.id]?.accent||fallColor(n);
+const color=n=>posters[n.seriesId??n.id]?.accent||fallColor(model.nodes.get(n.seriesId)??n);
+const displayTitle=n=>n.episode?n.episode+' · '+n.title:n.title;
 const specials=new Set(['Werewolf_by_Night_2022','Guardians_Holiday_Special_2022','Punisher_One_Last_Kill_2026','All_Hail_The_King_2014']);
 const meta=n=>[n.year,n.upcoming?'Upcoming':n.phase?'Phase '+n.phase:n.isMovie?'':specials.has(n.id)?'Special':'Series'].filter(Boolean).join(' · ');
 function transform(){ $('world').style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.k+')' }
@@ -38,16 +70,23 @@ function normalizedPosterSizes(nodes,assets,area=12000){
 
 function card(n){
  const b=document.createElement('button');b.className='node';b.type='button';b.dataset.id=n.id;b.style.setProperty('--ink',color(n));b.setAttribute('aria-label',n.title+', '+meta(n));b.title=n.title;
+ if(n.episode){
+  b.classList.add('episode-node');b.setAttribute('aria-label',n.seriesTitle+', '+displayTitle(n));b.title=n.seriesTitle+' · '+displayTitle(n);
+  b.append(make('span',n.seriesTitle,'episode-series'),make('span',n.episode,'episode-code'),make('span',n.title,'episode-name'));
+ }else{
  const art=document.createElement('span');art.className='art';const mon=document.createElement('span');mon.className='monogram';mon.textContent=n.title.split(/\s+/).slice(0,3).map(w=>w[0]).join('');mon.setAttribute('aria-hidden','true');art.append(mon);
  if(posters[n.id]?.image){
   const img=document.createElement('img');
   img.draggable=false;img.referrerPolicy='no-referrer';img.src=posters[n.id].image;img.alt='';img.loading='lazy';img.decoding='async';img.onerror=()=>img.remove();art.append(img)
  }
- const label=document.createElement('span'),m=document.createElement('small');label.className='caption';m.textContent=meta(n);label.append(m,document.createTextNode(n.title));b.append(art,label);b.addEventListener('click',e=>{if(!moved||e.detail===0){if(active===n.id)dismissDetail();else select(n.id,false)}});return b;
+ const label=document.createElement('span'),m=document.createElement('small');label.className='caption';m.textContent=meta(n);label.append(m,document.createTextNode(n.title));b.append(art,label);
+ }
+ b.addEventListener('click',e=>{if(!moved||e.detail===0){if(active===n.id)dismissDetail();else select(n.id,false)}});return b;
 }
 function render(){
  visible=[...model.nodes.values()];posterSizes=normalizedPosterSizes(visible,posters);drawn=model.edges;$('empty').hidden=!!visible.length;
- $('titles').textContent=visible.length;$('links').textContent=drawn.length;
+ for(const n of visible)if(n.episode)posterSizes.set(n.id,{width:144,height:88});
+ $('titles').textContent=model.titleCount;$('links').textContent=drawn.length;
 
  const board=CircuitRoutes.layoutGraph(dagre,visible,drawn,posterSizes);
  dims={w:board.width,h:board.height};positions=board.cards;
@@ -85,12 +124,25 @@ function dismissDetail(){
 }
 function select(id,move=true){
  const n=model.nodes.get(id);if(!n)return;active=id;history.replaceState(null,'','#'+encodeURIComponent(id));
- const panel=$('detail');panel.hidden=false;panel.replaceChildren(make('h2',n.title));
+ const panel=$('detail');panel.hidden=false;panel.replaceChildren(make('h2',displayTitle(n)));
+ const series=model.nodes.get(n.seriesId??id);
+ if(n.episode)panel.append(make('p',n.seriesTitle+' · '+n.year));
  const actions=make('div',null,'actions');
- const imdb=make('a','Find on IMDb');imdb.href='https://www.imdb.com/find/?s=tt&q='+encodeURIComponent(n.title+' '+n.year.slice(0,4));imdb.target='_blank';imdb.rel='noopener';actions.append(imdb);
+ const imdb=make('a','Find on IMDb');imdb.href='https://www.imdb.com/find/?s=tt&q='+encodeURIComponent(series.title+' '+series.year.slice(0,4));imdb.target='_blank';imdb.rel='noopener';actions.append(imdb);
  panel.append(actions);
+ const episodes=model.episodesBySeries.get(series.id);
+ if(episodes?.length){
+  panel.append(make('h3','Featured episodes'));
+  const order=make('ol',null,'episode-list');
+  for(const entry of [series,...episodes]){
+   const li=make('li'),link=make('button',entry.episode?displayTitle(entry):'Series overview');
+   if(entry.id===id)link.setAttribute('aria-current','true');
+   link.onclick=()=>select(entry.id);li.append(link);order.append(li);
+  }
+  panel.append(order);
+ }
  const edges=around(id);panel.append(make('h3','Connections · '+edges.length));const ul=make('ul');
- for(const e of edges){const other=e.from===id?e.to:e.from,li=make('li'),b=make('button',model.nodes.get(other).title);b.onclick=()=>select(other);li.append(b,make('small',e.label));ul.append(li)}
+ for(const e of edges){const other=e.from===id?e.to:e.from,li=make('li'),b=make('button',displayTitle(model.nodes.get(other)));b.onclick=()=>select(other);li.append(b,make('small',e.label));ul.append(li)}
  if(!edges.length)panel.append(make('p','No connections are listed for this title yet.'));else panel.append(ul);
  if(move)center(id);paint();
 }
@@ -193,7 +245,7 @@ const normalize=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,
 const searchMenu=$('search-menu'),searchResults=$('search-results'),searchEmpty=$('search-empty'),searchClear=$('search-clear');
 let matches=[],highlighted=-1;
 function searchRank(n,q){
- const title=normalize(n.title),label=normalize(n.title+' '+n.year);
+ const title=normalize(n.title),label=normalize([n.seriesTitle,n.episode,n.title,n.year].filter(Boolean).join(' '));
  if(q===title||q===label)return 0;
  if(title.startsWith(q))return 1;
  if(title.includes(' '+q))return 2;
@@ -229,7 +281,7 @@ function refreshMatches(){
   const option=make('li',null,'search-option');
   option.id='result-'+i;option.setAttribute('role','option');
   option.style.setProperty('--ink',color(n));
-  option.append(make('span',null,'search-dot'),make('span',n.title,'search-title'),make('span',n.year,'search-year'));
+  option.append(make('span',null,'search-dot'),make('span',displayTitle(n),'search-title'),make('span',n.episode?n.seriesTitle:n.year,'search-year'));
   option.addEventListener('pointerenter',()=>highlightMatch(i));
   option.addEventListener('pointerdown',e=>e.preventDefault());
   option.addEventListener('click',()=>jumpTo(n));
@@ -243,7 +295,7 @@ function refreshMatches(){
 function jumpTo(n){
  select(n.id,false);
  center(n.id,true);
- searchQuery.value=n.title;
+ searchQuery.value=displayTitle(n);
  searchClear.hidden=false;
  hideMatches();
  setSearchOpen(false);
