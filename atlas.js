@@ -1,5 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id), svgNS='http://www.w3.org/2000/svg';
+// The chip bottom sits 16 board pixels above the season frame’s bottom edge.
+const EPISODE_DOCK_INSET=16;
 const palette=['#ff687d','#7cc8ed','#ffb16c','#67d6bb','#c69df6','#f1ca62'];
 let model, posters={}, visible=[], drawn=[], active=null, dims={w:1,h:1}, view={k:1,x:0,y:0}, positions=new Map(), moved=false;
 function readAtlas(data){
@@ -92,11 +94,20 @@ function card(n){
  const label=document.createElement('span'),m=document.createElement('small');label.className='caption';m.textContent=meta(n);label.append(m,document.createTextNode(n.title));b.append(art,label);
  b.addEventListener('click',e=>{if(!moved||e.detail===0){if(active===n.id)dismissDetail();else select(n.id,false)}});return b;
 }
-function seasonCard(frame){
+function seasonCard(frame,portDocks){
  const {series,number,episodes}=frame, card=make('section',null,'season-frame'),poster=frame.poster??posters[series.id]?.image;
  card.style.setProperty('--ink',color(series));
  const name=series.title.replace(/\s+Seasons? \d+.*$/,'');
  card.setAttribute('aria-label',name+' · Season '+number);
+ // Punch a small opening in the decorative outline under each wired chip.
+ const width=positions.get(frame.id).width,stops=['#000 0px'];
+ for(const episode of episodes){
+  const offsets=portDocks.get(episode.id);
+  if(!offsets?.length)continue;
+  const left=width/2+Math.min(...offsets)-7,right=width/2+Math.max(...offsets)+7;
+  stops.push('#000 '+left+'px','transparent '+left+'px','transparent '+right+'px','#000 '+right+'px');
+ }
+ if(stops.length>1)card.style.setProperty('--dock-mask','linear-gradient(to right,'+stops.join(',')+',#000 100%)');
  if(poster){
   const art=make('img',null,'season-art');art.src=poster;art.alt='';art.draggable=false;art.referrerPolicy='no-referrer';card.style.setProperty('--season-art','url('+JSON.stringify(poster)+')');
   art.onerror=()=>art.remove();card.append(art);
@@ -156,6 +167,21 @@ function boardData(model,posters){
   const from=model.nodes.get(e.from),to=model.nodes.get(e.to),a=from.frameId??from.id,b=to.frameId??to.id;
   if(a!==b)wires.push({edge:e,from:a,to:b,fromPort:from.episode?{axis:'bottom',offset:from.offset}:null,toPort:to.episode?{axis:'bottom',offset:to.offset}:null});
  }
+ // Fan incoming and outgoing wires into separate contacts on the same chip.
+ const contacts=new Map(),portDocks=new Map();
+ function register(id,port,incoming){
+  if(!port)return;
+  if(!contacts.has(id))contacts.set(id,{incoming:[],outgoing:[]});
+  contacts.get(id)[incoming?'incoming':'outgoing'].push(port);
+ }
+ for(const wire of wires){
+  register(wire.edge.from,wire.fromPort,false);register(wire.edge.to,wire.toPort,true);
+ }
+ for(const [id,{incoming,outgoing}] of contacts){
+  const group=[...incoming,...outgoing],count=group.length;
+  if(count>1)group.forEach((port,i)=>port.offset+=12*(Math.round(2*i/(count-1))-1));
+  portDocks.set(id,group.map(p=>p.offset));
+ }
  const rankTiles=tiles.filter(n=>!embedded.has(n.id));
  const rankEdges=wires.map(w=>({from:embedded.get(w.from)?.frame.id??w.from,to:embedded.get(w.to)?.frame.id??w.to})).filter(e=>e.from!==e.to);
  const place=locations=>{
@@ -165,11 +191,11 @@ function boardData(model,posters){
    locations.set(id,{x:p.x+offset,y:p.y+p.height/2+60+movieSize.height/2,...movieSize});
   }
  };
- return {tiles,sizes,wires,rankTiles,rankEdges,place};
+ return {tiles,sizes,wires,rankTiles,rankEdges,place,portDocks};
 }
 function render(){
  visible=[...new Map([...model.seriesById,...model.nodes]).values()];
- const {tiles,sizes,wires,rankTiles,rankEdges,place}=boardData(model,posters);
+ const {tiles,sizes,wires,rankTiles,rankEdges,place,portDocks}=boardData(model,posters);
  drawn=wires.map(w=>w.edge);
  $('empty').hidden=!!tiles.length;
  $('titles').textContent=model.titleCount;$('links').textContent=drawn.length;
@@ -185,28 +211,33 @@ function render(){
    positions.set(frame.series.id,positions.get(frame.series.firstEpisode));
   }
  }
- drawn.forEach((e,i)=>{
-  const pts=board.routes[i];if(!pts)return;
-  const path=pts.map((p,j)=>(j?'L':'M')+p.x+' '+p.y).join(' ');
-  const ink=color(model.nodes.get(e.from)), wire=document.createElementNS(svgNS,'path');
-  wire.setAttribute('d',path);wire.setAttribute('class','circuit-wire');wire.setAttribute('stroke',ink);
-  wire.dataset.from=e.from;wire.dataset.to=e.to;
-  paths.append(wire);
-  // Every connection uses the same source pad and destination arrow.
-  const start=pts[0],tip=pts.at(-1),prev=pts.at(-2);
-  const pad=document.createElementNS(svgNS,'rect');
-  pad.setAttribute('class','circuit-start');pad.setAttribute('x',start.x-3.5);pad.setAttribute('y',start.y-3.5);
-  pad.setAttribute('width',7);pad.setAttribute('height',7);pad.setAttribute('fill',ink);pads.append(pad);
+ wires.forEach(({edge:e,fromPort,toPort},i)=>{
+  const route=board.routes[i];if(!route||route.length<2)return;
+  const pts=route.map(p=>({...p})),start=pts[0],next=pts[1],tip=pts.at(-1),prev=pts.at(-2);
+  // Pass through the open frame border and meet the actual episode button.
+  if(fromPort)start.y-=EPISODE_DOCK_INSET;
+  if(toPort)tip.y-=EPISODE_DOCK_INSET;
   const d=Math.hypot(tip.x-prev.x,tip.y-prev.y);
-  if(d>0){
-   const x=(tip.x-prev.x)/d,y=(tip.y-prev.y)/d,l=Math.min(8,d);
-   const arrow=document.createElementNS(svgNS,'polygon');arrow.setAttribute('class','circuit-arrow');
-   arrow.setAttribute('points',tip.x+','+tip.y+' '+(tip.x-l*x+5*y)+','+(tip.y-l*y-5*x)+' '+(tip.x-l*x-5*y)+','+(tip.y-l*y+5*x));
-   arrow.setAttribute('fill',ink);pads.append(arrow);
-  }
+  if(!d)return;
+  const x=(tip.x-prev.x)/d,y=(tip.y-prev.y)/d,l=Math.min(9,d);
+  const bx=tip.x-l*x,by=tip.y-l*y;
+  const shaft=pts.slice(0,-1).concat({x:bx+.15*x,y:by+.15*y});
+  const path=shaft.map((p,j)=>(j?'L':'M')+p.x+' '+p.y).join(' ');
+  const ink=color(model.nodes.get(e.from)),wire=document.createElementNS(svgNS,'path');
+  wire.setAttribute('d',path);wire.setAttribute('class','circuit-wire');wire.setAttribute('stroke',ink);
+  wire.dataset.from=e.from;wire.dataset.to=e.to;paths.append(wire);
+  const size=7,sd=Math.hypot(next.x-start.x,next.y-start.y)||1;
+  const sx=start.x+(next.x-start.x)/sd*size/2,sy=start.y+(next.y-start.y)/sd*size/2;
+  const pad=document.createElementNS(svgNS,'rect');
+  pad.setAttribute('class','circuit-start');pad.setAttribute('x',sx-size/2);pad.setAttribute('y',sy-size/2);
+  pad.setAttribute('width',size);pad.setAttribute('height',size);pad.setAttribute('fill',ink);pads.append(pad);
+  const arrow=document.createElementNS(svgNS,'polygon');arrow.setAttribute('class','circuit-arrow');
+  arrow.dataset.from=e.from;arrow.dataset.to=e.to;
+  arrow.setAttribute('points',tip.x+','+tip.y+' '+(bx+4.5*y)+','+(by-4.5*x)+' '+(bx-4.5*y)+','+(by+4.5*x));
+  arrow.setAttribute('fill',ink);pads.append(arrow);
  });
  canvas.append(paths,pads);
-   for(const n of tiles){const p=positions.get(n.id),b=n.episodes?seasonCard(n):card(n);b.style.left=p.x-p.width/2+'px';b.style.top=p.y-p.height/2+'px';b.style.width=p.width+'px';b.style.height=p.height+'px';layer.append(b)}
+   for(const n of tiles){const p=positions.get(n.id),b=n.episodes?seasonCard(n,portDocks):card(n);b.style.left=p.x-p.width/2+'px';b.style.top=p.y-p.height/2+'px';b.style.width=p.width+'px';b.style.height=p.height+'px';layer.append(b)}
  fit();
  paint();
 }
