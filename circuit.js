@@ -46,7 +46,7 @@ function routeGraph(input,edges){
  const groups=new Map(), pairs=edges.map((e,i)=>{
   const a=cards.get(e.from),b=cards.get(e.to);
   const side=a.x<=b.x?1:-1,otherSide=a.x===b.x?side:-side;
-  const from={node:a,other:b,side,i},to={node:b,other:a,side:otherSide,i};
+  const from={node:a,other:b,side,i,offset:e.fromOffset},to={node:b,other:a,side:otherSide,i,offset:e.toOffset};
   for(const p of [from,to]){
    const key=p.node.id+':'+p.side;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(p);
   }
@@ -57,7 +57,7 @@ function routeGraph(input,edges){
   const available=Math.max(0,Math.floor((group[0].node.height/2-12)/STEP));
   group.forEach((p,j)=>{
    const n=p.node,k=group.length,offset=k<2?0:k<=2*available+1?j-Math.floor(k/2):Math.round(-available+2*available*j/(k-1));
-   p.x=n.x+p.side*n.width/2;p.y=n.y+offset*STEP;
+   p.x=n.x+p.side*n.width/2;p.y=n.y+(p.offset??offset*STEP);
    p.gx=p.side>0?Math.ceil((p.x+CLEAR+1)/STEP):Math.floor((p.x-CLEAR-1)/STEP);
    p.gy=p.y/STEP;p.index=p.gy*cols+p.gx;
   });
@@ -104,7 +104,21 @@ function layoutGraph(dagre,nodes,edges,cardSizes=new Map()){
   .setGraph({rankdir:'LR',ranksep:108,nodesep:60,edgesep:18,marginx:60,marginy:60})
   .setDefaultEdgeLabel(()=>({}));
  for(const n of nodes)graph.setNode(n.id,cardSizes.get(n.id)??{width:90,height:135});
- edges.forEach((e,i)=>graph.setEdge(e.from,e.to,{weight:2},String(i)));
+ // A season can send and receive separate episode wires to the same movie.
+ // Keep rank constraints acyclic, while routing every real wire below.
+ const next=new Map(nodes.map(n=>[n.id,new Set()]));
+ function reaches(from,to){
+  const seen=new Set(),queue=[from];
+  for(let i=0;i<queue.length;i++){
+   const id=queue[i];if(id===to)return true;
+   for(const n of next.get(id))if(!seen.has(n)){seen.add(n);queue.push(n)}
+  }
+  return false;
+ }
+ edges.forEach((e,i)=>{
+  if(reaches(e.to,e.from))return;
+  graph.setEdge(e.from,e.to,{weight:2},String(i));next.get(e.from).add(e.to);
+ });
  dagre.layout(graph);
  return routeGraph(new Map(graph.nodes().map(id=>[id,graph.node(id)])),edges);
 }

@@ -625,31 +625,592 @@
       "phase": 0,
       "upcoming": false,
       "isMovie": false,
-      "episodes": [
+      "seasons": [
         {
-          "key": "S1E08",
-          "title": "The Well",
-          "year": "2013"
+          "number": 1,
+          "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/60847.jpg",
+          "episodes": [
+            {
+              "title": "Pilot",
+              "year": "2013"
+            },
+            {
+              "title": "0-8-4",
+              "year": "2013"
+            },
+            {
+              "title": "The Asset",
+              "year": "2013"
+            },
+            {
+              "title": "Eye Spy",
+              "year": "2013"
+            },
+            {
+              "title": "Girl in the Flower Dress",
+              "year": "2013"
+            },
+            {
+              "title": "FZZT",
+              "year": "2013"
+            },
+            {
+              "title": "The Hub",
+              "year": "2013"
+            },
+            {
+              "title": "The Well",
+              "year": "2013"
+            },
+            {
+              "title": "Repairs",
+              "year": "2013"
+            },
+            {
+              "title": "The Bridge",
+              "year": "2013"
+            },
+            {
+              "title": "The Magical Place",
+              "year": "2014"
+            },
+            {
+              "title": "Seeds",
+              "year": "2014"
+            },
+            {
+              "title": "T.R.A.C.K.S.",
+              "year": "2014"
+            },
+            {
+              "title": "T.A.H.I.T.I.",
+              "year": "2014"
+            },
+            {
+              "title": "Yes Men",
+              "year": "2014"
+            },
+            {
+              "title": "End of the Beginning",
+              "year": "2014"
+            },
+            {
+              "title": "Turn, Turn, Turn",
+              "year": "2014"
+            },
+            {
+              "title": "Providence",
+              "year": "2014"
+            },
+            {
+              "title": "The Only Light in the Darkness",
+              "year": "2014"
+            },
+            {
+              "title": "Nothing Personal",
+              "year": "2014"
+            },
+            {
+              "title": "Ragtag",
+              "year": "2014"
+            },
+            {
+              "title": "Beginning of the End",
+              "year": "2014"
+            }
+          ]
         },
         {
-          "key": "S1E17",
-          "title": "Turn, Turn, Turn",
-          "year": "2014"
+          "number": 2,
+          "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/60848.jpg",
+          "episodes": [
+            {
+              "title": "Shadows",
+              "year": "2014"
+            },
+            {
+              "title": "Heavy Is the Head",
+              "year": "2014"
+            },
+            {
+              "title": "Making Friends and Influencing People",
+              "year": "2014"
+            },
+            {
+              "title": "Face My Enemy",
+              "year": "2014"
+            },
+            {
+              "title": "A Hen in the Wolf House",
+              "year": "2014"
+            },
+            {
+              "title": "A Fractured House",
+              "year": "2014"
+            },
+            {
+              "title": "The Writing on the Wall",
+              "year": "2014"
+            },
+            {
+              "title": "The Things We Bury",
+              "year": "2014"
+            },
+            {
+              "title": "...Ye Who Enter Here",
+              "year": "2014"
+            },
+            {
+              "title": "What They Become",
+              "year": "2014"
+            },
+            {
+              "title": "Aftershocks",
+              "year": "2015"
+            },
+            {
+              "title": "Who You Really Are",
+              "year": "2015"
+            },
+            {
+              "title": "One of Us",
+              "year": "2015"
+            },
+            {
+              "title": "Love in the Time of HYDRA",
+              "year": "2015"
+            },
+            {
+              "title": "One Door Closes",
+              "year": "2015"
+            },
+            {
+              "title": "Afterlife",
+              "year": "2015"
+            },
+            {
+              "title": "Melinda",
+              "year": "2015"
+            },
+            {
+              "title": "The Frenemy of My Enemy",
+              "year": "2015"
+            },
+            {
+              "title": "The Dirty Half Dozen",
+              "year": "2015"
+            },
+            {
+              "title": "Scars",
+              "year": "2015"
+            },
+            {
+              "title": "S.O.S.: Part 1",
+              "year": "2015"
+            },
+            {
+              "title": "S.O.S.: Part 2",
+              "year": "2015"
+            }
+          ]
         },
         {
-          "key": "S2E19",
-          "title": "The Dirty Half Dozen",
-          "year": "2015"
+          "number": 3,
+          "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/60849.jpg",
+          "episodes": [
+            {
+              "title": "Laws of Nature",
+              "year": "2015"
+            },
+            {
+              "title": "Purpose in the Machine",
+              "year": "2015"
+            },
+            {
+              "title": "A Wanted (Inhu)man",
+              "year": "2015"
+            },
+            {
+              "title": "Devils You Know",
+              "year": "2015"
+            },
+            {
+              "title": "4,722 Hours",
+              "year": "2015"
+            },
+            {
+              "title": "Among Us Hide…",
+              "year": "2015"
+            },
+            {
+              "title": "Chaos Theory",
+              "year": "2015"
+            },
+            {
+              "title": "Many Heads, One Tale",
+              "year": "2015"
+            },
+            {
+              "title": "Closure",
+              "year": "2015"
+            },
+            {
+              "title": "Maveth",
+              "year": "2015"
+            },
+            {
+              "title": "Bouncing Back",
+              "year": "2016"
+            },
+            {
+              "title": "The Inside Man",
+              "year": "2016"
+            },
+            {
+              "title": "Parting Shot",
+              "year": "2016"
+            },
+            {
+              "title": "Watchdogs",
+              "year": "2016"
+            },
+            {
+              "title": "Spacetime",
+              "year": "2016"
+            },
+            {
+              "title": "Paradise Lost",
+              "year": "2016"
+            },
+            {
+              "title": "The Team",
+              "year": "2016"
+            },
+            {
+              "title": "The Singularity",
+              "year": "2016"
+            },
+            {
+              "title": "Failed Experiments",
+              "year": "2016"
+            },
+            {
+              "title": "Emancipation",
+              "year": "2016"
+            },
+            {
+              "title": "Absolution",
+              "year": "2016"
+            },
+            {
+              "title": "Ascension",
+              "year": "2016"
+            }
+          ]
         },
         {
-          "key": "S2E20",
-          "title": "Scars",
-          "year": "2015"
+          "number": 4,
+          "poster": "https://static.tvmaze.com/uploads/images/original_untouched/92/231215.jpg",
+          "episodes": [
+            {
+              "title": "The Ghost",
+              "year": "2016"
+            },
+            {
+              "title": "Meet the New Boss",
+              "year": "2016"
+            },
+            {
+              "title": "Uprising",
+              "year": "2016"
+            },
+            {
+              "title": "Let Me Stand Next to Your Fire",
+              "year": "2016"
+            },
+            {
+              "title": "Lockup",
+              "year": "2016"
+            },
+            {
+              "title": "The Good Samaritan",
+              "year": "2016"
+            },
+            {
+              "title": "Deals with Our Devils",
+              "year": "2016"
+            },
+            {
+              "title": "The Laws of Inferno Dynamics",
+              "year": "2016"
+            },
+            {
+              "title": "Broken Promises",
+              "year": "2017"
+            },
+            {
+              "title": "The Patriot",
+              "year": "2017"
+            },
+            {
+              "title": "Wake Up",
+              "year": "2017"
+            },
+            {
+              "title": "Hot Potato Soup",
+              "year": "2017"
+            },
+            {
+              "title": "BOOM",
+              "year": "2017"
+            },
+            {
+              "title": "The Man Behind the Shield",
+              "year": "2017"
+            },
+            {
+              "title": "Self Control",
+              "year": "2017"
+            },
+            {
+              "title": "What If...",
+              "year": "2017"
+            },
+            {
+              "title": "Identity and Change",
+              "year": "2017"
+            },
+            {
+              "title": "No Regrets",
+              "year": "2017"
+            },
+            {
+              "title": "All the Madame's Men",
+              "year": "2017"
+            },
+            {
+              "title": "Farewell, Cruel World!",
+              "year": "2017"
+            },
+            {
+              "title": "The Return",
+              "year": "2017"
+            },
+            {
+              "title": "World's End",
+              "year": "2017"
+            }
+          ]
         },
         {
-          "key": "S3E11",
-          "title": "Bouncing Back",
-          "year": "2016"
+          "number": 5,
+          "poster": "https://static.tvmaze.com/uploads/images/original_untouched/129/322938.jpg",
+          "episodes": [
+            {
+              "title": "Orientation (Part One)",
+              "year": "2017"
+            },
+            {
+              "title": "Orientation (Part Two)",
+              "year": "2017"
+            },
+            {
+              "title": "A Life Spent",
+              "year": "2017"
+            },
+            {
+              "title": "A Life Earned",
+              "year": "2017"
+            },
+            {
+              "title": "Rewind",
+              "year": "2017"
+            },
+            {
+              "title": "Fun & Games",
+              "year": "2018"
+            },
+            {
+              "title": "Together or Not at All",
+              "year": "2018"
+            },
+            {
+              "title": "The Last Day",
+              "year": "2018"
+            },
+            {
+              "title": "Best Laid Plans",
+              "year": "2018"
+            },
+            {
+              "title": "Past Life",
+              "year": "2018"
+            },
+            {
+              "title": "All the Comforts of Home",
+              "year": "2018"
+            },
+            {
+              "title": "The Real Deal",
+              "year": "2018"
+            },
+            {
+              "title": "Principia",
+              "year": "2018"
+            },
+            {
+              "title": "The Devil Complex",
+              "year": "2018"
+            },
+            {
+              "title": "Rise and Shine",
+              "year": "2018"
+            },
+            {
+              "title": "Inside Voices",
+              "year": "2018"
+            },
+            {
+              "title": "The Honeymoon",
+              "year": "2018"
+            },
+            {
+              "title": "All Roads Lead…",
+              "year": "2018"
+            },
+            {
+              "title": "Option Two",
+              "year": "2018"
+            },
+            {
+              "title": "The One Who Will Save Us All",
+              "year": "2018"
+            },
+            {
+              "title": "The Force of Gravity",
+              "year": "2018"
+            },
+            {
+              "title": "The End",
+              "year": "2018"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "poster": "https://static.tvmaze.com/uploads/images/original_untouched/214/536291.jpg",
+          "episodes": [
+            {
+              "title": "Missing Pieces",
+              "year": "2019"
+            },
+            {
+              "title": "Window of Opportunity",
+              "year": "2019"
+            },
+            {
+              "title": "Fear and Loathing on the Planet of Kitson",
+              "year": "2019"
+            },
+            {
+              "title": "Code Yellow",
+              "year": "2019"
+            },
+            {
+              "title": "The Other Thing",
+              "year": "2019"
+            },
+            {
+              "title": "Inescapable",
+              "year": "2019"
+            },
+            {
+              "title": "Toldja",
+              "year": "2019"
+            },
+            {
+              "title": "Collision Course (Part I)",
+              "year": "2019"
+            },
+            {
+              "title": "Collision Course (Part II)",
+              "year": "2019"
+            },
+            {
+              "title": "Leap",
+              "year": "2019"
+            },
+            {
+              "title": "From the Ashes",
+              "year": "2019"
+            },
+            {
+              "title": "The Sign",
+              "year": "2019"
+            },
+            {
+              "title": "New Life",
+              "year": "2019"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "poster": "https://static.tvmaze.com/uploads/images/original_untouched/253/634140.jpg",
+          "episodes": [
+            {
+              "title": "The New Deal",
+              "year": "2020"
+            },
+            {
+              "title": "Know Your Onions",
+              "year": "2020"
+            },
+            {
+              "title": "Alien Commies from the Future!",
+              "year": "2020"
+            },
+            {
+              "title": "Out of the Past",
+              "year": "2020"
+            },
+            {
+              "title": "A Trout in the Milk",
+              "year": "2020"
+            },
+            {
+              "title": "Adapt or Die",
+              "year": "2020"
+            },
+            {
+              "title": "The Totally Excellent Adventures of Mack and the D",
+              "year": "2020"
+            },
+            {
+              "title": "After, Before",
+              "year": "2020"
+            },
+            {
+              "title": "As I Have Always Been",
+              "year": "2020"
+            },
+            {
+              "title": "Stolen",
+              "year": "2020"
+            },
+            {
+              "title": "Brand New Day",
+              "year": "2020"
+            },
+            {
+              "title": "The End Is at Hand",
+              "year": "2020"
+            },
+            {
+              "title": "What We're Fighting For",
+              "year": "2020"
+            }
+          ]
         }
       ]
     },
@@ -1059,11 +1620,6 @@
     },
     {
       "from": "Thor_The_Dark_World_2013",
-      "to": "Agents_of_SHIELD_2013_S1E08",
-      "label": "Coulson's team handles the aftermath of the Greenwich battle in S1E8, “The Well”"
-    },
-    {
-      "from": "Thor_The_Dark_World_2013",
       "to": "Thor_Ragnarok_2017",
       "label": "Loki's impersonation of Odin is exposed"
     },
@@ -1463,16 +2019,6 @@
       "label": "Peggy and Howard Stark return in the postwar SSR"
     },
     {
-      "from": "Captain_America_The_Winter_Soldier_2014",
-      "to": "Agents_of_SHIELD_2013_S1E17",
-      "label": "HYDRA's exposure plays out in the 2014 episode Turn, Turn, Turn"
-    },
-    {
-      "from": "Agents_of_SHIELD_2013_S3E11",
-      "to": "Slingshot_2016",
-      "label": "Yo-Yo Rodriguez's standalone mission revisits her early S.H.I.E.L.D. service"
-    },
-    {
       "from": "Jessica_Jones_2015",
       "to": "Luke_Cage_2016",
       "label": "Luke gets his own series after his debut in Jessica Jones"
@@ -1656,11 +2202,6 @@
       "from": "Incredible_Hulk_2008",
       "to": "Captain_America_Brave_New_World_2025",
       "label": "Samuel Sterns returns as the Leader"
-    },
-    {
-      "from": "Avengers_2012",
-      "to": "Agents_of_SHIELD_2013",
-      "label": "Coulson’s death sets up his return and the Season 1 mystery"
     },
     {
       "from": "Spider_Man_2_2004",
@@ -1893,19 +2434,24 @@
       "label": "Spider Society cameo: the animated series’ Peter Parker is among the Spider-People who surround Miles before his escape"
     },
     {
-      "from": "Agents_of_SHIELD_2013",
+      "from": "Thor_The_Dark_World_2013",
       "to": "Agents_of_SHIELD_2013_S1E08",
-      "label": "Continue Agents of S.H.I.E.L.D. from its premiere through S1E8."
+      "label": "Coulson's team handles the aftermath of the Greenwich battle in S1E8, “The Well”"
     },
     {
-      "from": "Agents_of_SHIELD_2013_S1E08",
+      "from": "Captain_America_The_Winter_Soldier_2014",
       "to": "Agents_of_SHIELD_2013_S1E17",
-      "label": "Continue Agents of S.H.I.E.L.D. through S1E17."
+      "label": "HYDRA's exposure plays out in the 2014 episode Turn, Turn, Turn"
     },
     {
-      "from": "Agents_of_SHIELD_2013_S1E17",
-      "to": "Agents_of_SHIELD_2013_S2E19",
-      "label": "Continue Agents of S.H.I.E.L.D. through S2E19."
+      "from": "Agents_of_SHIELD_2013_S3E11",
+      "to": "Slingshot_2016",
+      "label": "Yo-Yo Rodriguez's standalone mission revisits her early S.H.I.E.L.D. service"
+    },
+    {
+      "from": "Avengers_2012",
+      "to": "Agents_of_SHIELD_2013_S1E01",
+      "label": "Coulson’s death sets up his return and the Season 1 mystery"
     },
     {
       "from": "Agents_of_SHIELD_2013_S2E19",
@@ -1918,9 +2464,674 @@
       "label": "Resume the series with “Scars”: Theta Protocol explains how Fury got the helicarrier used to evacuate Sokovia."
     },
     {
+      "from": "Agents_of_SHIELD_2013_S1E01",
+      "to": "Agents_of_SHIELD_2013_S1E02",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E02",
+      "to": "Agents_of_SHIELD_2013_S1E03",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E03",
+      "to": "Agents_of_SHIELD_2013_S1E04",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E04",
+      "to": "Agents_of_SHIELD_2013_S1E05",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E05",
+      "to": "Agents_of_SHIELD_2013_S1E06",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E06",
+      "to": "Agents_of_SHIELD_2013_S1E07",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E07",
+      "to": "Agents_of_SHIELD_2013_S1E08",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E08",
+      "to": "Agents_of_SHIELD_2013_S1E09",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E09",
+      "to": "Agents_of_SHIELD_2013_S1E10",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E10",
+      "to": "Agents_of_SHIELD_2013_S1E11",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E11",
+      "to": "Agents_of_SHIELD_2013_S1E12",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E12",
+      "to": "Agents_of_SHIELD_2013_S1E13",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E13",
+      "to": "Agents_of_SHIELD_2013_S1E14",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E14",
+      "to": "Agents_of_SHIELD_2013_S1E15",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E15",
+      "to": "Agents_of_SHIELD_2013_S1E16",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E16",
+      "to": "Agents_of_SHIELD_2013_S1E17",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E17",
+      "to": "Agents_of_SHIELD_2013_S1E18",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E18",
+      "to": "Agents_of_SHIELD_2013_S1E19",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E19",
+      "to": "Agents_of_SHIELD_2013_S1E20",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E20",
+      "to": "Agents_of_SHIELD_2013_S1E21",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E21",
+      "to": "Agents_of_SHIELD_2013_S1E22",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S1E22",
+      "to": "Agents_of_SHIELD_2013_S2E01",
+      "label": "Continue with the next season."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E01",
+      "to": "Agents_of_SHIELD_2013_S2E02",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E02",
+      "to": "Agents_of_SHIELD_2013_S2E03",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E03",
+      "to": "Agents_of_SHIELD_2013_S2E04",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E04",
+      "to": "Agents_of_SHIELD_2013_S2E05",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E05",
+      "to": "Agents_of_SHIELD_2013_S2E06",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E06",
+      "to": "Agents_of_SHIELD_2013_S2E07",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E07",
+      "to": "Agents_of_SHIELD_2013_S2E08",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E08",
+      "to": "Agents_of_SHIELD_2013_S2E09",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E09",
+      "to": "Agents_of_SHIELD_2013_S2E10",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E10",
+      "to": "Agents_of_SHIELD_2013_S2E11",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E11",
+      "to": "Agents_of_SHIELD_2013_S2E12",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E12",
+      "to": "Agents_of_SHIELD_2013_S2E13",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E13",
+      "to": "Agents_of_SHIELD_2013_S2E14",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E14",
+      "to": "Agents_of_SHIELD_2013_S2E15",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E15",
+      "to": "Agents_of_SHIELD_2013_S2E16",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E16",
+      "to": "Agents_of_SHIELD_2013_S2E17",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E17",
+      "to": "Agents_of_SHIELD_2013_S2E18",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E18",
+      "to": "Agents_of_SHIELD_2013_S2E19",
+      "label": "Continue with the next episode."
+    },
+    {
       "from": "Agents_of_SHIELD_2013_S2E20",
+      "to": "Agents_of_SHIELD_2013_S2E21",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E21",
+      "to": "Agents_of_SHIELD_2013_S2E22",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S2E22",
+      "to": "Agents_of_SHIELD_2013_S3E01",
+      "label": "Continue with the next season."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E01",
+      "to": "Agents_of_SHIELD_2013_S3E02",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E02",
+      "to": "Agents_of_SHIELD_2013_S3E03",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E03",
+      "to": "Agents_of_SHIELD_2013_S3E04",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E04",
+      "to": "Agents_of_SHIELD_2013_S3E05",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E05",
+      "to": "Agents_of_SHIELD_2013_S3E06",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E06",
+      "to": "Agents_of_SHIELD_2013_S3E07",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E07",
+      "to": "Agents_of_SHIELD_2013_S3E08",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E08",
+      "to": "Agents_of_SHIELD_2013_S3E09",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E09",
+      "to": "Agents_of_SHIELD_2013_S3E10",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E10",
       "to": "Agents_of_SHIELD_2013_S3E11",
-      "label": "Continue Agents of S.H.I.E.L.D. through S3E11, which introduces Yo-Yo Rodriguez."
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E11",
+      "to": "Agents_of_SHIELD_2013_S3E12",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E12",
+      "to": "Agents_of_SHIELD_2013_S3E13",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E13",
+      "to": "Agents_of_SHIELD_2013_S3E14",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E14",
+      "to": "Agents_of_SHIELD_2013_S3E15",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E15",
+      "to": "Agents_of_SHIELD_2013_S3E16",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E16",
+      "to": "Agents_of_SHIELD_2013_S3E17",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E17",
+      "to": "Agents_of_SHIELD_2013_S3E18",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E18",
+      "to": "Agents_of_SHIELD_2013_S3E19",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E19",
+      "to": "Agents_of_SHIELD_2013_S3E20",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E20",
+      "to": "Agents_of_SHIELD_2013_S3E21",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E21",
+      "to": "Agents_of_SHIELD_2013_S3E22",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S3E22",
+      "to": "Agents_of_SHIELD_2013_S4E01",
+      "label": "Continue with the next season."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E01",
+      "to": "Agents_of_SHIELD_2013_S4E02",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E02",
+      "to": "Agents_of_SHIELD_2013_S4E03",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E03",
+      "to": "Agents_of_SHIELD_2013_S4E04",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E04",
+      "to": "Agents_of_SHIELD_2013_S4E05",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E05",
+      "to": "Agents_of_SHIELD_2013_S4E06",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E06",
+      "to": "Agents_of_SHIELD_2013_S4E07",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E07",
+      "to": "Agents_of_SHIELD_2013_S4E08",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E08",
+      "to": "Agents_of_SHIELD_2013_S4E09",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E09",
+      "to": "Agents_of_SHIELD_2013_S4E10",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E10",
+      "to": "Agents_of_SHIELD_2013_S4E11",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E11",
+      "to": "Agents_of_SHIELD_2013_S4E12",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E12",
+      "to": "Agents_of_SHIELD_2013_S4E13",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E13",
+      "to": "Agents_of_SHIELD_2013_S4E14",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E14",
+      "to": "Agents_of_SHIELD_2013_S4E15",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E15",
+      "to": "Agents_of_SHIELD_2013_S4E16",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E16",
+      "to": "Agents_of_SHIELD_2013_S4E17",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E17",
+      "to": "Agents_of_SHIELD_2013_S4E18",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E18",
+      "to": "Agents_of_SHIELD_2013_S4E19",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E19",
+      "to": "Agents_of_SHIELD_2013_S4E20",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E20",
+      "to": "Agents_of_SHIELD_2013_S4E21",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E21",
+      "to": "Agents_of_SHIELD_2013_S4E22",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S4E22",
+      "to": "Agents_of_SHIELD_2013_S5E01",
+      "label": "Continue with the next season."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E01",
+      "to": "Agents_of_SHIELD_2013_S5E02",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E02",
+      "to": "Agents_of_SHIELD_2013_S5E03",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E03",
+      "to": "Agents_of_SHIELD_2013_S5E04",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E04",
+      "to": "Agents_of_SHIELD_2013_S5E05",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E05",
+      "to": "Agents_of_SHIELD_2013_S5E06",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E06",
+      "to": "Agents_of_SHIELD_2013_S5E07",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E07",
+      "to": "Agents_of_SHIELD_2013_S5E08",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E08",
+      "to": "Agents_of_SHIELD_2013_S5E09",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E09",
+      "to": "Agents_of_SHIELD_2013_S5E10",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E10",
+      "to": "Agents_of_SHIELD_2013_S5E11",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E11",
+      "to": "Agents_of_SHIELD_2013_S5E12",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E12",
+      "to": "Agents_of_SHIELD_2013_S5E13",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E13",
+      "to": "Agents_of_SHIELD_2013_S5E14",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E14",
+      "to": "Agents_of_SHIELD_2013_S5E15",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E15",
+      "to": "Agents_of_SHIELD_2013_S5E16",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E16",
+      "to": "Agents_of_SHIELD_2013_S5E17",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E17",
+      "to": "Agents_of_SHIELD_2013_S5E18",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E18",
+      "to": "Agents_of_SHIELD_2013_S5E19",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E19",
+      "to": "Agents_of_SHIELD_2013_S5E20",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E20",
+      "to": "Agents_of_SHIELD_2013_S5E21",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E21",
+      "to": "Agents_of_SHIELD_2013_S5E22",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S5E22",
+      "to": "Agents_of_SHIELD_2013_S6E01",
+      "label": "Continue with the next season."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E01",
+      "to": "Agents_of_SHIELD_2013_S6E02",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E02",
+      "to": "Agents_of_SHIELD_2013_S6E03",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E03",
+      "to": "Agents_of_SHIELD_2013_S6E04",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E04",
+      "to": "Agents_of_SHIELD_2013_S6E05",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E05",
+      "to": "Agents_of_SHIELD_2013_S6E06",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E06",
+      "to": "Agents_of_SHIELD_2013_S6E07",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E07",
+      "to": "Agents_of_SHIELD_2013_S6E08",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E08",
+      "to": "Agents_of_SHIELD_2013_S6E09",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E09",
+      "to": "Agents_of_SHIELD_2013_S6E10",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E10",
+      "to": "Agents_of_SHIELD_2013_S6E11",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E11",
+      "to": "Agents_of_SHIELD_2013_S6E12",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E12",
+      "to": "Agents_of_SHIELD_2013_S6E13",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S6E13",
+      "to": "Agents_of_SHIELD_2013_S7E01",
+      "label": "Continue with the next season."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E01",
+      "to": "Agents_of_SHIELD_2013_S7E02",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E02",
+      "to": "Agents_of_SHIELD_2013_S7E03",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E03",
+      "to": "Agents_of_SHIELD_2013_S7E04",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E04",
+      "to": "Agents_of_SHIELD_2013_S7E05",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E05",
+      "to": "Agents_of_SHIELD_2013_S7E06",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E06",
+      "to": "Agents_of_SHIELD_2013_S7E07",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E07",
+      "to": "Agents_of_SHIELD_2013_S7E08",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E08",
+      "to": "Agents_of_SHIELD_2013_S7E09",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E09",
+      "to": "Agents_of_SHIELD_2013_S7E10",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E10",
+      "to": "Agents_of_SHIELD_2013_S7E11",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E11",
+      "to": "Agents_of_SHIELD_2013_S7E12",
+      "label": "Continue with the next episode."
+    },
+    {
+      "from": "Agents_of_SHIELD_2013_S7E12",
+      "to": "Agents_of_SHIELD_2013_S7E13",
+      "label": "Continue with the next episode."
     }
   ],
   "posters": {

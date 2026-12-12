@@ -77,11 +77,19 @@ body.map-pressed .movie-search{opacity:0;pointer-events:none}
 .search-year{white-space:nowrap;font-variant-numeric:tabular-nums}
 .search-empty{margin:0;padding:.65rem .55rem}
 
-/* Episode cards share their parent series’ accent, not its poster. */
-.episode-node{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;padding:7px 10px;text-align:left;color:var(--text)}
-.episode-series,.episode-code{font-size:.62rem;font-weight:750;line-height:1.2}
-.episode-series{color:var(--muted)}
-.episode-code{color:var(--ink)}
-.episode-name{font-size:.76rem;font-weight:760;line-height:1.1}
-#detail .episode-list{list-style:none;padding:0;margin:0}
-#detail .episode-list [aria-current=true]{color:var(--text);text-decoration:underline;text-underline-offset:.2em}
+/* Each season is one board tile; the 24px rows line up with its wire ports. */
+.season-frame{position:absolute;isolation:isolate;overflow:hidden;border-radius:5px;background:#201928;color:var(--text);box-shadow:0 4px 14px #0007;text-align:left}
+.season-frame::before,.season-frame::after,.season-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.season-art{object-fit:cover;object-position:center top;z-index:-2}
+.season-frame::before{content:'';background:linear-gradient(90deg,#100d17e8 2%,#100d17cc 52%,#100d1780 100%),linear-gradient(0deg,#100d17a6,transparent 48%);z-index:-1}
+.season-frame::after{content:'';border-radius:inherit;box-shadow:inset 0 0 0 var(--trace-width) var(--ink)}
+.season-heading{height:60px;padding:9px 12px 6px;display:grid;align-content:center;gap:1px}
+.season-heading small{color:var(--muted);font-size:11px;font-weight:700}
+.season-heading strong{font-size:21px;line-height:1.1}
+.episode-row{display:flex;align-items:center;gap:9px;width:100%;height:24px;background:none;border:0;border-top:1px solid #ffffff12;padding:0 12px;text-align:left;color:var(--text);cursor:pointer}
+.episode-row:hover,.episode-row:focus-visible,.episode-row.selected{background:#100d17cf;outline:none}
+.episode-row:focus-visible,.episode-row.selected{box-shadow:inset 3px 0 var(--ink),inset -3px 0 var(--ink)}
+.episode-row .episode-code{flex:0 0 25px;color:var(--muted);font:bold 11px ui-monospace,monospace}
+.episode-row .episode-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px}
+.episode-row.has-wire .episode-code{color:var(--ink)}
+.episode-row.has-wire .episode-name{font-weight:750}
