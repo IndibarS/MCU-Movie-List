@@ -105,6 +105,19 @@ document.addEventListener('pointermove',e=>{
  searchDock.classList.toggle('near-top',e.clientY<=48);
 });
 document.documentElement.addEventListener('pointerleave',()=>searchDock.classList.remove('near-top'));
+document.addEventListener('keydown',e=>{
+ if(e.defaultPrevented||e.isComposing||e.ctrlKey||e.altKey||e.metaKey||points.size)return;
+ if([...e.key].length!==1||!e.key.trim()||['+','-'].includes(e.key))return;
+ const target=e.target;
+ if(target?.isContentEditable||target?.closest?.('input, textarea, select, [role="textbox"]'))return;
+ e.preventDefault();
+ if(getComputedStyle(searchToggle).display!=='none')setSearchOpen(true);
+ searchQuery.focus({preventScroll:true});
+ // The first key was pressed outside the input, so put it there ourselves.
+ searchQuery.value=e.key;
+ searchQuery.setSelectionRange(e.key.length,e.key.length);
+ searchQuery.dispatchEvent(new Event('input',{bubbles:true}));
+});
 searchDock.addEventListener('keydown',e=>{
  if(e.key!=='Escape')return;
  e.preventDefault();
