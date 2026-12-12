@@ -144,8 +144,48 @@ function snugX(locations,edges,pull=320){
  }
  for(let i=0;i<3;i++){sweep(boxes);sweep([...boxes].reverse())}
 }
+
+ // Compact the vertical lanes locally, not just the horizontal ranks.
+ // Boxes are still in their original up/down order where their columns overlap.
+ function snugY(locations,edges){
+  const corridor=2*CLEAR+4*STEP;
+  const boxes=[...locations].map(([id,p])=>({id,p,y:p.y,lo:[],hi:[],near:[]}))
+   .sort((a,b)=>a.y-b.y||a.p.x-b.p.x);
+  const byId=new Map(boxes.map(a=>[a.id,a]));
+  for(let i=0;i<boxes.length;i++){
+   const a=boxes[i];
+   for(let j=i+1;j<boxes.length;j++){
+    const b=boxes[j];
+    if(Math.abs(a.p.x-b.p.x)>=(a.p.width+b.p.width)/2+corridor)continue;
+    const d=(a.p.height+b.p.height)/2+corridor;
+    a.hi.push([b,d]);b.lo.push([a,d]);
+   }
+   a.p.y=Math.max(MARGIN+a.p.height/2,...a.lo.map(([b,d])=>b.p.y+d));
+  }
+  for(const {v,w} of edges){
+   const a=byId.get(v),b=byId.get(w);
+   if(!a.near.includes(b))a.near.push(b);
+   if(!b.near.includes(a))b.near.push(a);
+  }
+  const bottom=Math.max(MARGIN,...boxes.map(a=>a.p.y+a.p.height/2));
+  const originalBottom=Math.max(MARGIN,...boxes.map(a=>a.y+a.p.height/2));
+  if(bottom>=originalBottom){for(const a of boxes)a.p.y=a.y;return}
+  function sweep(order){
+   for(const a of order){
+    if(!a.near.length)continue;
+    const lo=Math.max(MARGIN+a.p.height/2,...a.lo.map(([b,d])=>b.p.y+d));
+    const hi=Math.min(bottom-a.p.height/2,...a.hi.map(([b,d])=>b.p.y-d));
+    const ys=a.near.map(b=>b.p.y).sort((a,b)=>a-b);
+    const target=(ys[Math.floor(ys.length/2)]+ys[Math.floor((ys.length-1)/2)])/2;
+    a.p.y=Math.min(hi,Math.max(lo,target));
+   }
+  }
+  const reverse=[...boxes].reverse();
+  for(let i=0;i<4;i++){sweep(reverse);sweep(boxes)}
+ }
+
 function layoutGraph(dagre,nodes,edges,cardSizes=new Map(),{rankEdges=edges,place}={}){
- function arrange(tight){
+ function arrange(tight,compactLanes=false){
  const graph=new dagre.graphlib.Graph({multigraph:true})
   .setGraph({rankdir:'LR',ranksep:tight?60:108,nodesep:tight?48:60,edgesep:tight?12:18,marginx:60,marginy:60})
   .setDefaultEdgeLabel(()=>({}));
@@ -168,12 +208,16 @@ function layoutGraph(dagre,nodes,edges,cardSizes=new Map(),{rankEdges=edges,plac
  dagre.layout(graph);
  const locations=new Map(graph.nodes().map(id=>[id,graph.node(id)]));
  if(tight)snugX(locations,graph.edges());
+ if(compactLanes)snugY(locations,graph.edges());
  if(place)place(locations);
  return routeGraph(locations,edges);
  }
- const compact=arrange(true);
- // Leave extra clearance if a denser placement cannot carry every wire forward.
- return compact.routes.every(p=>p&&p[0].x<p.at(-1).x)?compact:arrange(false);
+ const valid=board=>board.routes.every(p=>p&&p[0].x<p.at(-1).x);
+ const compact=arrange(true,true);
+ if(valid(compact))return compact;
+ // Retry the original lane placement, then the spacious layout if needed.
+ const original=arrange(true);
+ return valid(original)?original:arrange(false);
 }
 const api={routeGraph,layoutGraph};
 
