@@ -16,10 +16,10 @@ function readAtlas(data){
   if(!series.seasons?.length){add(series);continue}
   seriesById.set(series.id,series);
   series.firstEpisode=null;series.frameIds=[];
-   for(const {number,poster,episodes} of series.seasons){
+   for(const {number,poster,posterSize,episodes} of series.seasons){
    const id=series.id+'_S'+String(number).padStart(2,'0');
    if(frames.has(id)||!Array.isArray(episodes))throw Error('Invalid Atlas season');
-   const frame={id,series,number,poster,width:Math.max(288,24+48*episodes.length),height:228,episodes:[]};
+   const frame={id,series,number,poster,posterSize,episodes:[]};
    frames.set(id,frame);series.frameIds.push(id);
    for(const [i,{title,year,episodeNumber}] of episodes.entries()){
     const key='S'+number+'E'+String(episodeNumber??i+1).padStart(2,'0');
@@ -74,16 +74,19 @@ function zoom(f,x=$('map').clientWidth/2,y=$('map').clientHeight/2){
 }
 const around=id=>model.edges.filter(e=>e.from===id||e.to===id);
 const episodeTarget=id=>model.seriesById.get(id)?.firstEpisode??id;
-// Equal visible artwork area, with no shared frame or forced aspect ratio.
-function normalizedPosterSizes(nodes,assets,area=12000){
- const ratios=new Map();
- for(const n of nodes){
-  const p=assets[n.id], ratio=p?.width/p?.height;
-  if(p?.image&&Number.isFinite(ratio)&&ratio>0)ratios.set(n.id,ratio);
- }
- return new Map([...ratios].map(([id,r])=>[id,{width:Math.sqrt(area*r),height:Math.sqrt(area/r)}]));
+// Movies and seasons share the same visible artwork area at their native ratios.
+function normalizedPosterSize(asset){
+ const ratio=asset?.width/asset?.height,area=12000;
+ return Number.isFinite(ratio)&&ratio>0?{width:Math.sqrt(area*ratio),height:Math.sqrt(area/ratio)}:null;
 }
-
+function normalizedPosterSizes(nodes,assets){
+ const sizes=new Map();
+ for(const n of nodes){
+  const asset=assets[n.id],size=asset?.image&&normalizedPosterSize(asset);
+  if(size)sizes.set(n.id,size);
+ }
+ return sizes;
+}
 function card(n){
  const b=document.createElement('button');b.className='node';b.type='button';b.dataset.id=n.id;b.style.setProperty('--ink',color(n));b.setAttribute('aria-label',n.title+', '+meta(n));b.title=n.title;
  const art=document.createElement('span');art.className='art';const mon=document.createElement('span');mon.className='monogram';mon.textContent=n.title.split(/\s+/).slice(0,3).map(w=>w[0]).join('');mon.setAttribute('aria-hidden','true');art.append(mon);
@@ -97,6 +100,8 @@ function card(n){
 function seasonCard(frame,portDocks){
  const {series,number,episodes}=frame, card=make('section',null,'season-frame'),poster=frame.poster??posters[series.id]?.image;
  card.style.setProperty('--ink',color(series));
+ card.style.setProperty('--poster-w',frame.art.width+'px');
+ card.style.setProperty('--poster-h',frame.art.height+'px');
  const name=series.title.replace(/\s+Seasons? \d+.*$/,'');
  card.setAttribute('aria-label',name+' · Season '+number);
  // Punch a small opening in the decorative outline under each wired chip.
@@ -148,6 +153,9 @@ function boardData(model,posters){
   }
  }
  for(const f of frames){
+  f.art=normalizedPosterSize(f.poster?f.posterSize:posters[f.series.id])??normalizedPosterSize({width:2,height:3});
+  f.width=Math.max(288,24+48*f.episodes.length,Math.ceil((f.art.width+148)/12)*12);
+  f.height=12*Math.ceil((Math.max(110,f.art.height+20)+54)/12);
   const options=candidates.get(f.id)??[], choice=options.length===1?options[0]:null;
   if(choice&&!embedded.has(choice.film.id)){
    const movieSize=sizes.get(choice.film.id)??{width:90,height:135};

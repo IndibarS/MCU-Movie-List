@@ -453,6 +453,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/394/985739.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Filmed Before a Live Studio Audience", "year": "2021", "episodeNumber": 1 },
             { "title": "Don't Touch That Dial", "year": "2021", "episodeNumber": 2 },
@@ -500,6 +501,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/363/909018.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Glorious Purpose", "year": "2021", "episodeNumber": 1 },
             { "title": "The Variant", "year": "2021", "episodeNumber": 2 },
@@ -522,6 +524,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/477/1193470.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Ouroboros", "year": "2023", "episodeNumber": 1 },
             { "title": "Breaking Brad", "year": "2023", "episodeNumber": 2 },
@@ -544,6 +547,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/363/909034.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "What If… Captain Carter Were the First Avenger?", "year": "2021", "episodeNumber": 1 },
             { "title": "What If… T'Challa Became a Star-Lord?", "year": "2021", "episodeNumber": 2 },
@@ -569,6 +573,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/487/1217726.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "What If... Nebula Joined the Nova Corps?", "year": "2023", "episodeNumber": 1 },
             { "title": "What If... Peter Quill Attacked Earth's Mightiest Heroes?", "year": "2023", "episodeNumber": 2 },
@@ -594,6 +599,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/369/922967.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Never Meet Your Heroes", "year": "2021", "episodeNumber": 1 },
             { "title": "Hide and Seek", "year": "2021", "episodeNumber": 2 },
@@ -616,6 +622,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/396/990441.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "The Goldfish Problem", "year": "2022", "episodeNumber": 1 },
             { "title": "Summon the Suit", "year": "2022", "episodeNumber": 2 },
@@ -638,6 +645,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/412/1030958.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Generation Why", "year": "2022", "episodeNumber": 1 },
             { "title": "Crushed", "year": "2022", "episodeNumber": 2 },
@@ -660,6 +668,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/416/1042189.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "A Normal Amount of Rage", "year": "2022", "episodeNumber": 1 },
             { "title": "Superhuman Law", "year": "2022", "episodeNumber": 2 },
@@ -693,6 +702,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/426/1067116.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Resurrection", "year": "2023", "episodeNumber": 1 },
             { "title": "Promises", "year": "2023", "episodeNumber": 2 },
@@ -715,6 +725,7 @@
         {
           "number": 1,
           "poster": "https://m.media-amazon.com/images/M/MV5BZWI5NDZiNTYtYjI5Yy00MTNlLWI2ZjktMWFlNDMyYmQ5YTE3XkEyXkFqcGc%40._V1_.jpg",
+          "posterSize": { "width": 1879, "height": 2818 },
           "episodes": [
             { "title": "Groot's First Steps", "year": "2022", "episodeNumber": 1 }
           ]
@@ -732,6 +743,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/416/1041836.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "The Little Guy", "year": "2022", "episodeNumber": 2 },
             { "title": "Groot's Pursuit", "year": "2022", "episodeNumber": 3 },
@@ -742,6 +754,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/472/1182458.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Are You My Groot?", "year": "2023", "episodeNumber": 1 },
             { "title": "Groot Noses Around", "year": "2023", "episodeNumber": 2 },
@@ -763,6 +776,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/485/1213825.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Chafa", "year": "2024", "episodeNumber": 1 },
             { "title": "Lowak", "year": "2024", "episodeNumber": 2 },
@@ -784,6 +798,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/24/60850.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Into the Ring", "year": "2015", "episodeNumber": 1 },
             { "title": "Cut Man", "year": "2015", "episodeNumber": 2 },
@@ -803,6 +818,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/49/123156.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Bang", "year": "2016", "episodeNumber": 1 },
             { "title": "Dogs to a Gunfight", "year": "2016", "episodeNumber": 2 },
@@ -832,6 +848,7 @@
         {
           "number": 3,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536297.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Resurrection", "year": "2018", "episodeNumber": 1 },
             { "title": "Please", "year": "2018", "episodeNumber": 2 },
@@ -861,6 +878,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536287.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "3AM", "year": "2017", "episodeNumber": 1 },
             { "title": "Two Dead Men", "year": "2017", "episodeNumber": 2 },
@@ -880,6 +898,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536288.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Roadhouse Blues", "year": "2019", "episodeNumber": 1 },
             { "title": "Fight or Flight", "year": "2019", "episodeNumber": 2 },
@@ -909,6 +928,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/552/1380878.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Heaven’s Half Hour", "year": "2025", "episodeNumber": 1 },
             { "title": "Optics", "year": "2025", "episodeNumber": 2 },
@@ -958,6 +978,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/60847.jpg",
+          "posterSize": { "width": 1000, "height": 1426 },
           "episodes": [
             {
               "title": "Pilot",
@@ -1052,6 +1073,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/60848.jpg",
+          "posterSize": { "width": 1000, "height": 1426 },
           "episodes": [
             {
               "title": "Shadows",
@@ -1146,6 +1168,7 @@
         {
           "number": 3,
           "poster": "https://static.tvmaze.com/uploads/images/original_untouched/24/60849.jpg",
+          "posterSize": { "width": 1000, "height": 1426 },
           "episodes": [
             {
               "title": "Laws of Nature",
@@ -1240,6 +1263,7 @@
         {
           "number": 4,
           "poster": "https://static.tvmaze.com/uploads/images/original_untouched/92/231215.jpg",
+          "posterSize": { "width": 718, "height": 1078 },
           "episodes": [
             {
               "title": "The Ghost",
@@ -1334,6 +1358,7 @@
         {
           "number": 5,
           "poster": "https://static.tvmaze.com/uploads/images/original_untouched/129/322938.jpg",
+          "posterSize": { "width": 691, "height": 1024 },
           "episodes": [
             {
               "title": "Orientation (Part One)",
@@ -1428,6 +1453,7 @@
         {
           "number": 6,
           "poster": "https://static.tvmaze.com/uploads/images/original_untouched/214/536291.jpg",
+          "posterSize": { "width": 680, "height": 1000 },
           "episodes": [
             {
               "title": "Missing Pieces",
@@ -1486,6 +1512,7 @@
         {
           "number": 7,
           "poster": "https://static.tvmaze.com/uploads/images/original_untouched/253/634140.jpg",
+          "posterSize": { "width": 1944, "height": 2880 },
           "episodes": [
             {
               "title": "The New Deal",
@@ -1554,6 +1581,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/24/60845.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Now Is Not the End", "year": "2015", "episodeNumber": 1 },
             { "title": "Bridge and Tunnel", "year": "2015", "episodeNumber": 2 },
@@ -1568,6 +1596,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/40/100824.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "The Lady in the Lake", "year": "2016", "episodeNumber": 1 },
             { "title": "A View in the Dark", "year": "2016", "episodeNumber": 2 },
@@ -1594,6 +1623,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/48/120767.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "AKA Ladies Night", "year": "2015", "episodeNumber": 1 },
             { "title": "AKA Crush Syndrome", "year": "2015", "episodeNumber": 2 },
@@ -1623,6 +1653,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/159/397945.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Moment of Truth", "year": "2016", "episodeNumber": 1 },
             { "title": "Code of the Streets", "year": "2016", "episodeNumber": 2 },
@@ -1674,6 +1705,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/162/407337.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Snow Gives Way", "year": "2017", "episodeNumber": 1 },
             { "title": "Shadow Hawk Takes Flight", "year": "2017", "episodeNumber": 2 },
@@ -1693,6 +1725,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/166/417191.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "The Fury of Iron Fist", "year": "2018", "episodeNumber": 1 },
             { "title": "The City's Not for Burning", "year": "2018", "episodeNumber": 2 },
@@ -1719,6 +1752,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536213.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "The H Word", "year": "2017", "episodeNumber": 1 },
             { "title": "Mean Right Hook", "year": "2017", "episodeNumber": 2 },
@@ -1743,6 +1777,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/394/985757.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Behold... The Inhumans", "year": "2017", "episodeNumber": 1 },
             { "title": "Those Who Would Destroy Us", "year": "2017", "episodeNumber": 2 },
@@ -1767,6 +1802,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/213/534660.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Reunion", "year": "2017", "episodeNumber": 1 },
             { "title": "Rewind", "year": "2017", "episodeNumber": 2 },
@@ -1783,6 +1819,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/213/534661.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Gimme Shelter", "year": "2018", "episodeNumber": 1 },
             { "title": "Radio On", "year": "2018", "episodeNumber": 2 },
@@ -1828,6 +1865,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536293.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "First Light", "year": "2018", "episodeNumber": 1 },
             { "title": "Suicide Sprints", "year": "2018", "episodeNumber": 2 },
@@ -1844,6 +1882,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536294.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Restless Energy", "year": "2019", "episodeNumber": 1 },
             { "title": "White Lines", "year": "2019", "episodeNumber": 2 },
@@ -1986,6 +2025,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/504/1261028.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "To Me, My X-Men", "year": "2024", "episodeNumber": 1 },
             { "title": "Mutant Liberation Begins", "year": "2024", "episodeNumber": 2 },
@@ -2002,6 +2042,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/630/1576862.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Days of Past Future", "year": "2026", "episodeNumber": 1 },
             { "title": "A Force to be Reckoned With", "year": "2026", "episodeNumber": 2 },
@@ -2027,6 +2068,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/536/1341492.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Seekest Thou the Road", "year": "2024", "episodeNumber": 1 },
             { "title": "Circle Sewn with Fate Unlock Thy Hidden Gate", "year": "2024", "episodeNumber": 2 },
@@ -2052,6 +2094,7 @@
         {
           "number": 3,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/543/1358423.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "What If... The Hulk Fought the Mech Avengers?", "year": "2024", "episodeNumber": 1 },
             { "title": "What If... Agatha Went to Hollywood?", "year": "2024", "episodeNumber": 2 },
@@ -2076,6 +2119,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/549/1374263.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Amazing Fantasy", "year": "2025", "episodeNumber": 1 },
             { "title": "The Parker Luck", "year": "2025", "episodeNumber": 2 },
@@ -2102,6 +2146,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/571/1428207.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Take Me Home", "year": "2025", "episodeNumber": 1 },
             { "title": "Will the Real Natalie Please Stand Up?", "year": "2025", "episodeNumber": 2 },
@@ -2124,6 +2169,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/580/1451377.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Into the Lion's Den", "year": "2025", "episodeNumber": 1 },
             { "title": "Legends and Lies", "year": "2025", "episodeNumber": 2 },
@@ -2144,6 +2190,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/586/1466485.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Episode 1", "year": "2025", "episodeNumber": 1 },
             { "title": "Episode 2", "year": "2025", "episodeNumber": 2 },
@@ -2164,6 +2211,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/619/1547685.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Matinee", "year": "2026", "episodeNumber": 1 },
             { "title": "Self-Tape", "year": "2026", "episodeNumber": 2 },
@@ -2188,6 +2236,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/637/1592620.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "No Strings", "year": "2026", "episodeNumber": 1 },
             { "title": "Theseus", "year": "2026", "episodeNumber": 2 },
@@ -2244,6 +2293,7 @@
         {
           "number": 1,
           "poster": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_Daily_Bugle_%28web_series%29_logo.jpeg",
+          "posterSize": { "width": 316, "height": 316 },
           "episodes": [
             { "title": "Spider-Man Responsible for Death of Mysterio", "year": "2019", "episodeNumber": 1 },
             { "title": "Amateur Footage from Tower Bridge Attack", "year": "2019", "episodeNumber": 2 },
@@ -2256,6 +2306,7 @@
         {
           "number": 2,
           "poster": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_Daily_Bugle_%28web_series%29_logo.jpeg",
+          "posterSize": { "width": 316, "height": 316 },
           "episodes": [
             { "title": "The Daily Bugle Joins TikTok", "year": "2021", "episodeNumber": 1 },
             { "title": "Tell Us You Hate Spider-Man...", "year": "2021", "episodeNumber": 2 },
@@ -2275,6 +2326,7 @@
         {
           "number": 3,
           "poster": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_Daily_Bugle_%28web_series%29_logo.jpeg",
+          "posterSize": { "width": 316, "height": 316 },
           "episodes": [
             { "title": "BREAKING NEWS about Dr. Michael Morbius from our NEW Social Correspondent", "year": "2022", "episodeNumber": 1 },
             { "title": "Dr. Michael Morbius is missing!", "year": "2022", "episodeNumber": 2 },
@@ -2285,6 +2337,7 @@
         {
           "number": 4,
           "poster": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_Daily_Bugle_%28web_series%29_logo.jpeg",
+          "posterSize": { "width": 316, "height": 316 },
           "episodes": [
             { "title": "Spider-Man's Web of Lies...", "year": "2022", "episodeNumber": 1 },
             { "title": "Spider Sycophant Revealed", "year": "2022", "episodeNumber": 2 },
@@ -2419,6 +2472,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536295.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "AKA Start at the Beginning", "year": "2018", "episodeNumber": 1 },
             { "title": "AKA Freak Accident", "year": "2018", "episodeNumber": 2 },
@@ -2448,6 +2502,7 @@
         {
           "number": 3,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536296.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "A.K.A The Perfect Burger", "year": "2019", "episodeNumber": 1 },
             { "title": "A.K.A You're Welcome", "year": "2019", "episodeNumber": 2 },
@@ -2477,6 +2532,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/159/397944.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Soul Brother #1", "year": "2018", "episodeNumber": 1 },
             { "title": "Straighten It Out", "year": "2018", "episodeNumber": 2 },
@@ -2506,6 +2562,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/611/1528800.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "The Northern Star", "year": "2026", "episodeNumber": 1 },
             { "title": "Shoot the Moon", "year": "2026", "episodeNumber": 2 },
@@ -2674,6 +2731,7 @@
         {
           "number": 1,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536298.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Great Power", "year": "2012", "episodeNumber": 1 },
             { "title": "Great Responsibility", "year": "2012", "episodeNumber": 2 },
@@ -2706,6 +2764,7 @@
         {
           "number": 2,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536299.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "The Lizard", "year": "2013", "episodeNumber": 1 },
             { "title": "Electro", "year": "2013", "episodeNumber": 2 },
@@ -2738,6 +2797,7 @@
         {
           "number": 3,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536300.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "The Return of the Guardians of the Galaxy", "year": "2014", "episodeNumber": 1 },
             { "title": "The Avenging Spider-Man, Part One", "year": "2014", "episodeNumber": 2 },
@@ -2770,6 +2830,7 @@
         {
           "number": 4,
           "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/214/536301.jpg",
+          "posterSize": { "width": 210, "height": 295 },
           "episodes": [
             { "title": "Hydra Attacks - Part 1", "year": "2016", "episodeNumber": 1 },
             { "title": "Hydra Attacks - Part 2", "year": "2016", "episodeNumber": 2 },
