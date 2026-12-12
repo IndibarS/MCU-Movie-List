@@ -77,7 +77,7 @@ function routeGraph(input,edges){
   touched=[];
   const start=s.index*2+s.axis,heap=new MinHeap();costs[start]=0;parents[start]=-1;touched.push(start);
   // Favor forward progress across the large board; obstacle and lane costs still apply.
-  const estimate=(x,y)=>(Math.abs(x-t.gx)+Math.abs(y-t.gy))*STEP*1.75;
+  const estimate=(x,y)=>(Math.abs(x-t.gx)+Math.abs(y-t.gy))*STEP*1.55;
   heap.push(start,estimate(s.gx,s.gy),0);
   while(heap.size){
    const [state,g]=heap.pop();if(costs[state]!==g)continue;
@@ -111,9 +111,43 @@ function routeGraph(input,edges){
  return {cards,routes,width:(cols-1)*STEP,height:(rows-1)*STEP};
 }
 
+// Tighten rank slack while retaining graph direction and clearance.
+function snugX(locations,edges,pull=320){
+ const boxes=[...locations].map(([id,p])=>({id,p,x:p.x,y:p.y,w:p.width,h:p.height,ins:[],outs:[],flow:0}))
+  .sort((a,b)=>a.x-b.x||a.y-b.y);
+ const byId=new Map(boxes.map(b=>[b.id,b]));
+ function keepApart(a,b,gap){
+  const distance=Math.min(b.x-a.x,(a.w+b.w)/2+gap);
+  a.outs.push([b,distance]);b.ins.push([a,distance]);
+ }
+ for(let i=0;i<boxes.length;i++){
+  const a=boxes[i];
+  for(let k=i+1;k<boxes.length;k++){
+   const b=boxes[k];
+   if(Math.abs(a.y-b.y)<(a.h+b.h)/2+32)keepApart(a,b,42);
+  }
+ }
+ for(const {v,w} of edges){
+  const a=byId.get(v),b=byId.get(w);
+  if(a.x>=b.x)continue;
+  keepApart(a,b,45);
+  a.flow++;b.flow--;
+ }
+ const worldEnd=Math.max(...boxes.map(b=>b.x+b.w/2));
+ function sweep(order){
+  for(const a of order){
+   let lo=MARGIN+a.w/2,hi=worldEnd-a.w/2;
+   for(const [b,d] of a.ins)lo=Math.max(lo,b.p.x+d);
+   for(const [b,d] of a.outs)hi=Math.min(hi,b.p.x-d);
+   if(lo<=hi)a.p.x=Math.min(hi,Math.max(lo,a.x+pull*a.flow));
+  }
+ }
+ for(let i=0;i<3;i++){sweep(boxes);sweep([...boxes].reverse())}
+}
 function layoutGraph(dagre,nodes,edges,cardSizes=new Map(),{rankEdges=edges,place}={}){
+ function arrange(tight){
  const graph=new dagre.graphlib.Graph({multigraph:true})
-  .setGraph({rankdir:'LR',ranksep:108,nodesep:60,edgesep:18,marginx:60,marginy:60})
+  .setGraph({rankdir:'LR',ranksep:tight?60:108,nodesep:tight?48:60,edgesep:tight?12:18,marginx:60,marginy:60})
   .setDefaultEdgeLabel(()=>({}));
  for(const n of nodes)graph.setNode(n.id,cardSizes.get(n.id)??{width:90,height:135});
  // A season can send and receive separate episode wires to the same movie.
@@ -133,8 +167,13 @@ function layoutGraph(dagre,nodes,edges,cardSizes=new Map(),{rankEdges=edges,plac
  });
  dagre.layout(graph);
  const locations=new Map(graph.nodes().map(id=>[id,graph.node(id)]));
+ if(tight)snugX(locations,graph.edges());
  if(place)place(locations);
  return routeGraph(locations,edges);
+ }
+ const compact=arrange(true);
+ // Leave extra clearance if a denser placement cannot carry every wire forward.
+ return compact.routes.every(p=>p&&p[0].x<p.at(-1).x)?compact:arrange(false);
 }
 const api={routeGraph,layoutGraph};
 
