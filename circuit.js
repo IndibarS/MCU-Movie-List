@@ -184,8 +184,72 @@ function snugX(locations,edges,pull=320){
   for(let i=0;i<4;i++){sweep(reverse);sweep(boxes)}
  }
 
+
+ // Post-compaction with separation constraints. A film nested under a
+ // season moves with it so its episode ports keep their relative positions.
+ function packColumns(locations,edges){
+  const blocks=new Map(),corridor=2*(CLEAR+2*STEP);
+  const cards=[...locations].map(([id,p])=>{
+   const group=p.layoutGroup??id, origin=locations.get(group).x;
+   if(!blocks.has(group))blocks.set(group,{origin,x:-Infinity,arcs:new Map()});
+   const block=blocks.get(group),dx=p.x-origin;
+   block.x=Math.max(block.x,MARGIN+p.width/2-dx);
+   return {id,p,block,dx};
+  }).sort((a,b)=>a.p.x-b.p.x);
+  const byId=new Map(cards.map(c=>[c.id,c]));
+  function separate(a,b,gap){
+   if(a.block===b.block)return;
+   const needed=Math.min(b.p.x-a.p.x,gap)+a.dx-b.dx;
+   a.block.arcs.set(b.block,Math.max(needed,a.block.arcs.get(b.block)??-Infinity));
+  }
+  for(let i=0;i<cards.length;i++)for(let j=i+1;j<cards.length;j++){
+   const a=cards[i],b=cards[j];
+   if(Math.abs(a.p.y-b.p.y)<(a.p.height+b.p.height)/2+corridor)
+    separate(a,b,(a.p.width+b.p.width)/2+corridor);
+  }
+  for(const e of edges){
+   const a=byId.get(e.from),b=byId.get(e.to);
+   // Source exit and destination entry must not trade places when compressed.
+   const out=e.fromPort?.offset??a.p.width/2;
+   const entry=e.toPort?.offset??-b.p.width/2;
+   separate(a,b,out-entry+corridor);
+  }
+  // Bounds are feasible at the original coordinates; relaxation finds the
+  // earliest positions that satisfy all the constraints, even across groups.
+  const all=[...blocks.values()];
+  for(const b of all)b.floor=b.x;
+  for(let pass=0;pass<all.length;pass++){
+   let changed=false;
+   for(const a of all)for(const [b,d] of a.arcs){
+    if(a.x+d>b.x+.001){b.x=a.x+d;changed=true}
+   }
+   if(!changed)break;
+  }
+
+  const edge=Math.max(...cards.map(a=>a.block.x+a.dx+a.p.width/2));
+  for(const b of all){b.ceil=Infinity;b.ins=[];b.flow=0}
+  for(const a of cards)a.block.ceil=Math.min(a.block.ceil,edge-a.dx-a.p.width/2);
+  for(const a of all)for(const [b,d] of a.arcs)b.ins.push([a,d]);
+  for(const e of edges){
+   const a=byId.get(e.from).block,b=byId.get(e.to).block;
+   if(a!==b){a.flow++;b.flow--}
+  }
+  const reverse=[...all].reverse();
+  function align(order){
+   for(const a of order){
+    if(a.flow>0)a.x=Math.min(a.ceil,...[...a.arcs].map(([b,d])=>b.x-d));
+    if(a.flow<0)a.x=Math.max(a.floor,...a.ins.map(([b,d])=>b.x+d));
+   }
+  }
+  for(let pass=0;pass<4;pass++){align(reverse);align(all)}
+  const before=Math.max(...cards.map(a=>a.p.x+a.p.width/2));
+  if(edge+STEP>=before)return false;
+  for(const a of cards)a.p.x=a.block.x+a.dx;
+  return true;
+ }
+
 function layoutGraph(dagre,nodes,edges,cardSizes=new Map(),{rankEdges=edges,place}={}){
- function arrange(tight,compactLanes=false){
+ function arrange(tight,compactLanes=false,pack=false){
  const graph=new dagre.graphlib.Graph({multigraph:true})
   .setGraph({rankdir:'LR',ranksep:tight?60:108,nodesep:tight?48:60,edgesep:tight?12:18,marginx:60,marginy:60})
   .setDefaultEdgeLabel(()=>({}));
@@ -210,9 +274,20 @@ function layoutGraph(dagre,nodes,edges,cardSizes=new Map(),{rankEdges=edges,plac
  if(tight)snugX(locations,graph.edges());
  if(compactLanes)snugY(locations,graph.edges());
  if(place)place(locations);
+ if(pack&&!packColumns(locations,edges))return null;
  return routeGraph(locations,edges);
  }
- const valid=board=>board.routes.every(p=>p&&p[0].x<p.at(-1).x);
+ function valid(board){
+  if(!board||!board.routes.every(p=>p&&p[0].x<p.at(-1).x))return false;
+  const cards=[...board.cards.values()];
+  for(let i=0;i<cards.length;i++)for(let j=0;j<i;j++){
+   const a=cards[i],b=cards[j];
+   if(Math.abs(a.x-b.x)<(a.width+b.width)/2&&Math.abs(a.y-b.y)<(a.height+b.height)/2)return false;
+  }
+  return true;
+ }
+ const packed=arrange(true,true,true);
+ if(valid(packed))return packed;
  const compact=arrange(true,true);
  if(valid(compact))return compact;
  // Retry the original lane placement, then the spacious layout if needed.

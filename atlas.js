@@ -269,7 +269,7 @@ function boardData(model,posters){
   for(const [id,{frame,offset,extra,movieSize}] of embedded){
    const p=locations.get(frame.id);
    p.height=frame.height;p.y-=extra/2;
-   locations.set(id,{x:p.x+offset,y:p.y+p.height/2+60+movieSize.height/2,...movieSize});
+   locations.set(id,{x:p.x+offset,y:p.y+p.height/2+60+movieSize.height/2,...movieSize,layoutGroup:frame.id});
   }
  };
  return {tiles,sizes,wires,rankTiles,rankEdges,place,portDocks};
