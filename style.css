@@ -24,16 +24,15 @@ button:hover{background:#483251;border-color:#a278b4}
 .caption{position:absolute;inset:auto 0 4px;line-height:1.1;padding:0 3px;font-size:.69rem;font-weight:760}
 .caption small{display:block;color:#d7cadd;margin-bottom:.23rem;font-weight:620;font-size:.66rem}
 .stats,.search-dock,.zoom,#detail,#empty{position:absolute;z-index:2}
-.stats,.movie-search,.zoom,#detail,#empty{background:var(--panel);border:1px solid var(--line);border-radius:.65rem;box-shadow:0 5px 20px #0006}
+.stats,.zoom,#detail,#empty{background:var(--panel);border:1px solid var(--line);border-radius:.65rem;box-shadow:0 5px 20px #0006}
 .stats{top:var(--top);right:var(--right);display:flex;gap:.75rem;padding:.34rem .63rem;color:var(--muted);font-size:.75rem;white-space:nowrap;pointer-events:none}
 .stats b{color:var(--text);font-variant-numeric:tabular-nums}
 .zoom{bottom:var(--bottom);right:var(--right);display:flex;gap:.25rem;padding:.23rem;cursor:default}
 .zoom button{min-width:42px;min-height:42px}
-.search-dock{top:var(--top);left:50%;transform:translateX(-50%);width:min(30rem,calc(100% - 22rem));pointer-events:none}
-.movie-search{display:flex;gap:.38rem;padding:.28rem;opacity:0;pointer-events:none;transition:opacity .12s}
+.search-dock{z-index:3;top:var(--top);left:50%;transform:translateX(-50%);width:min(30rem,calc(100% - 22rem));pointer-events:none}
+.movie-search{position:relative;display:flex;opacity:0;pointer-events:none;transition:opacity .12s}
 .search-dock.near-top .movie-search,.movie-search:hover,.movie-search:focus-within,.search-dock.is-open .movie-search{opacity:1;pointer-events:auto}
 body.map-pressed .movie-search{opacity:0;pointer-events:none}
-.movie-search input{min-width:0;flex:1;color:var(--text);background:#201929;border:1px solid #493c56;border-radius:.5rem;padding:.4rem .65rem}
 .movie-search input::placeholder{color:var(--muted)}
 #search-toggle{display:none}
 #detail{top:calc(var(--top) + 2.75rem);right:var(--right);width:min(20rem,calc(100% - 1.5rem));max-height:calc(100% - var(--top) - var(--bottom) - 6.5rem);overflow:auto;overscroll-behavior:contain;padding:.8rem}
@@ -60,3 +59,22 @@ body.map-pressed .movie-search{opacity:0;pointer-events:none}
  .search-dock{z-index:3}
 }
 @media(prefers-reduced-motion:reduce){.movie-search{transition:none}}
+.search-field{display:flex;align-items:center;width:100%;gap:.4rem;padding:.28rem .3rem .28rem .7rem;background:#1e1827;border:1px solid #51405d;border-radius:.72rem;box-shadow:0 6px 24px #0008}
+.search-field:focus-within{border-color:#a682bc;box-shadow:0 0 0 2px #7f5a934d,0 8px 28px #0008}
+.search-glyph{flex:none;color:#cbb2db}
+.movie-search .search-field input{width:100%;min-width:0;min-height:36px;padding:.28rem .15rem;border:0;border-radius:0;background:transparent;outline:0}
+.movie-search input::-webkit-search-cancel-button{-webkit-appearance:none}
+.movie-search #search-clear,.movie-search .search-go{border-radius:.44rem;padding:.12rem .4rem;min-width:32px;min-height:32px;line-height:1.1;flex:none}
+.movie-search #search-clear{border-color:transparent;background:transparent;color:var(--muted);font-size:1.2rem}
+.movie-search #search-clear:hover{background:#382944;color:var(--text)}
+.movie-search .search-go{color:#e5c9f3;background:#30243c;border-color:#50405e;font-size:1.18rem}
+.movie-search .search-go:hover{background:#4a3458}
+.search-menu{position:absolute;top:calc(100% + .35rem);left:0;right:0;max-height:min(24rem,calc(100dvh - 8rem));overflow:auto;overscroll-behavior:contain;touch-action:pan-y;background:#1e1827;border:1px solid #51405d;border-radius:.72rem;box-shadow:0 12px 28px #000a;padding:.27rem}
+#search-results{list-style:none;margin:0;padding:0}
+.search-option{display:grid;grid-template-columns:8px minmax(0,1fr) auto;gap:.65rem;align-items:center;min-height:2.65rem;border-radius:.45rem;padding:.34rem .54rem;cursor:pointer}
+.search-option[aria-selected=true]{background:#362743;color:#fff}
+.search-dot{width:7px;height:7px;border-radius:50%;background:var(--ink,var(--violet))}
+.search-title{font-size:.875rem;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.search-year,.search-empty{color:var(--muted);font-size:.75rem}
+.search-year{white-space:nowrap;font-variant-numeric:tabular-nums}
+.search-empty{margin:0;padding:.65rem .55rem}

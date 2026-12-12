@@ -48,7 +48,6 @@ function card(n){
 function render(){
  visible=[...model.nodes.values()];posterSizes=normalizedPosterSizes(visible,posters);drawn=model.edges;$('empty').hidden=!!visible.length;
  $('titles').textContent=visible.length;$('links').textContent=drawn.length;
- $('movie-titles').replaceChildren(...[...visible].sort((a,b)=>a.title.localeCompare(b.title)).map(n=>{const o=document.createElement('option');o.value=searchLabel(n);return o}));
 
  const board=CircuitRoutes.layoutGraph(dagre,visible,drawn,posterSizes);
  dims={w:board.width,h:board.height};positions=board.cards;
@@ -121,6 +120,7 @@ document.addEventListener('keydown',e=>{
 searchDock.addEventListener('keydown',e=>{
  if(e.key!=='Escape')return;
  e.preventDefault();
+ hideMatches();
  setSearchOpen(false);
  searchDock.classList.remove('near-top');
  if(getComputedStyle(searchToggle).display!=='none')searchToggle.focus();
@@ -152,25 +152,88 @@ map.addEventListener('wheel',e=>{if(e.target.closest('.zoom'))return;e.preventDe
 map.addEventListener('keydown',e=>{if(e.target!==map)return;const delta={ArrowLeft:[55,0],ArrowRight:[-55,0],ArrowUp:[0,55],ArrowDown:[0,-55]}[e.key];if(delta){e.preventDefault();view.x+=delta[0];view.y+=delta[1];transform()}else if(e.key==='+')zoom(1.25);else if(e.key==='-')zoom(.8)});
 $('plus').onclick=()=>zoom(1.25);$('minus').onclick=()=>zoom(.8);$('fit').onclick=fit;
 
-const searchLabel=n=>n.year?n.title+' ('+n.year+')':n.title;
 const normalize=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const searchMenu=$('search-menu'),searchResults=$('search-results'),searchEmpty=$('search-empty'),searchClear=$('search-clear');
+let matches=[],highlighted=-1;
+function searchRank(n,q){
+ const title=normalize(n.title),label=normalize(n.title+' '+n.year);
+ if(q===title||q===label)return 0;
+ if(title.startsWith(q))return 1;
+ if(title.includes(' '+q))return 2;
+ if(title.includes(q))return 3;
+ if(label.includes(q))return 4;
+ if(q.split(' ').every(word=>label.includes(word)))return 5;
+ return Infinity;
+}
+function highlightMatch(next,scroll=false){
+ highlighted=next;
+ for(const option of searchResults.children)option.setAttribute('aria-selected',String(option.id==='result-'+next));
+ if(next<0){searchQuery.removeAttribute('aria-activedescendant');return}
+ const option=searchResults.children[next];
+ searchQuery.setAttribute('aria-activedescendant',option.id);
+ if(scroll)option.scrollIntoView({block:'nearest'});
+}
+function hideMatches(){
+ searchMenu.hidden=true;
+ searchQuery.setAttribute('aria-expanded','false');
+ highlightMatch(-1);
+}
+function refreshMatches(){
+ const q=normalize(searchQuery.value);
+ searchClear.hidden=!searchQuery.value;
+ searchResults.replaceChildren();
+ if(!q){
+  matches=[];hideMatches();$('search-status').textContent='';return;
+ }
+ matches=visible.map(n=>({n,rank:searchRank(n,q)})).filter(item=>Number.isFinite(item.rank))
+  .sort((a,b)=>a.rank-b.rank||a.n.title.localeCompare(b.n.title)||a.n.year.localeCompare(b.n.year))
+  .slice(0,6).map(item=>item.n);
+ for(const [i,n] of matches.entries()){
+  const option=make('li',null,'search-option');
+  option.id='result-'+i;option.setAttribute('role','option');
+  option.style.setProperty('--ink',color(n));
+  option.append(make('span',null,'search-dot'),make('span',n.title,'search-title'),make('span',n.year,'search-year'));
+  option.addEventListener('pointerenter',()=>highlightMatch(i));
+  option.addEventListener('pointerdown',e=>e.preventDefault());
+  option.addEventListener('click',()=>jumpTo(n));
+  searchResults.append(option);
+ }
+ searchMenu.hidden=false;searchEmpty.hidden=matches.length>0;
+ searchQuery.setAttribute('aria-expanded',String(matches.length>0));
+ highlightMatch(matches.length?0:-1);
+ $('search-status').textContent=matches.length===0?'No matching titles.':matches.length+' matching titles.';
+}
 function jumpTo(n){
  select(n.id,false);
  center(n.id,true);
+ searchQuery.value=n.title;
+ searchClear.hidden=false;
+ hideMatches();
+ setSearchOpen(false);
+ searchDock.classList.remove('near-top');
+ map.focus({preventScroll:true});
  $('search-status').textContent='Centered on '+n.title+'.';
 }
-$('query').addEventListener('input',()=>{
- $('search-status').textContent='';
- const exact=visible.find(n=>searchLabel(n)===$('query').value);
- if(exact)jumpTo(exact);
+searchQuery.addEventListener('focus',refreshMatches);
+searchQuery.addEventListener('input',refreshMatches);
+searchQuery.addEventListener('keydown',e=>{
+ if(e.isComposing||!['ArrowDown','ArrowUp'].includes(e.key))return;
+ if(searchMenu.hidden)refreshMatches();
+ if(!matches.length)return;
+ e.preventDefault();
+ const delta=e.key==='ArrowDown'?1:-1;
+ highlightMatch((highlighted+delta+matches.length)%matches.length,true);
 });
+searchClear.onclick=()=>{
+ searchQuery.value='';searchQuery.focus({preventScroll:true});refreshMatches();
+};
+document.addEventListener('pointerdown',e=>{if(!searchDock.contains(e.target))hideMatches()});
+searchDock.addEventListener('focusout',e=>{if(!searchDock.contains(e.relatedTarget))hideMatches()});
 $('findmovie').addEventListener('submit',e=>{
  e.preventDefault();
- const q=normalize($('query').value);if(!q)return;
- const title=n=>normalize(n.title), label=n=>normalize(searchLabel(n));
- const n=visible.find(n=>label(n)===q)||visible.find(n=>title(n)===q)||visible.find(n=>title(n).startsWith(q))||visible.find(n=>title(n).includes(q));
- if(!n){$('search-status').textContent='No title found.';return}
- jumpTo(n);
+ if(!normalize(searchQuery.value))return;
+ if(searchMenu.hidden)refreshMatches();
+ if(matches.length)jumpTo(matches[Math.max(0,highlighted)]);
 });
 (async()=>{
  try{
@@ -181,6 +244,7 @@ $('findmovie').addEventListener('submit',e=>{
   const target=location.hash.slice(1);const deepLink=model.nodes.has(target);
   if(deepLink)$('detail').hidden=false;
   render();
+  if(document.activeElement===searchQuery)refreshMatches();
   if(deepLink)select(target,true);else center('Spider_Man_Brand_New_Day_2026');
  }catch(e){$('empty').textContent='The atlas could not load. Reload to try again.';$('empty').hidden=false;console.error(e)}
 })();

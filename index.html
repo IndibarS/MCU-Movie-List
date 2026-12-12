@@ -18,10 +18,17 @@
    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/></svg>
   </button>
   <form class="movie-search" id="findmovie">
-   <label for="query" class="sr-only">Find a movie or series</label>
-   <input id="query" type="search" list="movie-titles" placeholder="Find a movie or series…" autocomplete="off">
-   <datalist id="movie-titles"></datalist>
-   <button type="submit">Find</button>
+   <div class="search-field">
+    <svg class="search-glyph" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/></svg>
+    <label for="query" class="sr-only">Find a movie or series</label>
+    <input id="query" type="search" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" placeholder="Find a movie or series…" autocomplete="off" spellcheck="false">
+    <button id="search-clear" type="button" aria-label="Clear search" hidden>×</button>
+    <button class="search-go" type="submit" aria-label="Find" title="Jump to title"><span aria-hidden="true">↵</span></button>
+   </div>
+   <div class="search-menu" id="search-menu" hidden>
+    <ul id="search-results" role="listbox" aria-label="Matching titles"></ul>
+    <p class="search-empty" id="search-empty" hidden>No matching titles</p>
+   </div>
    <span id="search-status" class="sr-only" role="status"></span>
   </form>
  </div>
