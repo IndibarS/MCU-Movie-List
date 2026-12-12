@@ -1027,13 +1027,23 @@
     },
     {
       "from": "Thor_The_Dark_World_2013",
+      "to": "Avengers_Age_of_Ultron_2015",
+      "label": "Thor reunites with Erik Selvig to investigate his Infinity Stones vision"
+    },
+    {
+      "from": "Thor_The_Dark_World_2013",
+      "to": "Agents_of_SHIELD_2013",
+      "label": "Coulson's team handles the aftermath of the Greenwich battle in S1E8, “The Well”"
+    },
+    {
+      "from": "Thor_The_Dark_World_2013",
       "to": "Thor_Ragnarok_2017",
       "label": "Loki's impersonation of Odin is exposed"
     },
     {
       "from": "Avengers_Age_of_Ultron_2015",
       "to": "Thor_Ragnarok_2017",
-      "label": "Hulk returns after leaving Earth in the Quinjet"
+      "label": "Hulk returns after leaving Earth in the Quinjet, and Thor returns from his Infinity Stones search"
     },
     {
       "from": "Doctor_Strange_2016",
