@@ -45,10 +45,11 @@ function routeGraph(input,edges){
  }
  const groups=new Map(), pairs=edges.map((e,i)=>{
   const a=cards.get(e.from),b=cards.get(e.to);
-  const side=a.x<=b.x?1:-1,otherSide=a.x===b.x?side:-side;
-  const from={node:a,other:b,side,i,offset:e.fromOffset},to={node:b,other:a,side:otherSide,i,offset:e.toOffset};
+  const ax=a.x+(e.fromPort?.offset??0),bx=b.x+(e.toPort?.offset??0);
+  const side=ax<=bx?1:-1,otherSide=ax===bx?side:-side;
+  const from={node:a,other:b,side,i,port:e.fromPort},to={node:b,other:a,side:otherSide,i,port:e.toPort};
   for(const p of [from,to]){
-   const key=p.node.id+':'+p.side;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(p);
+   const key=p.node.id+':'+(p.port?.axis??p.side);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(p);
   }
   return {from,to,i,length:Math.abs(a.x-b.x)+Math.abs(a.y-b.y)};
  });
@@ -57,15 +58,21 @@ function routeGraph(input,edges){
   const available=Math.max(0,Math.floor((group[0].node.height/2-12)/STEP));
   group.forEach((p,j)=>{
    const n=p.node,k=group.length,offset=k<2?0:k<=2*available+1?j-Math.floor(k/2):Math.round(-available+2*available*j/(k-1));
-   p.x=n.x+p.side*n.width/2;p.y=n.y+(p.offset??offset*STEP);
-   p.gx=p.side>0?Math.ceil((p.x+CLEAR+1)/STEP):Math.floor((p.x-CLEAR-1)/STEP);
-   p.gy=p.y/STEP;p.index=p.gy*cols+p.gx;
+   const bottom=p.port?.axis==='bottom';
+   if(bottom){
+    p.x=n.x+p.port.offset;p.y=n.y+n.height/2;
+    p.gx=p.x/STEP;p.gy=Math.ceil((p.y+CLEAR+1)/STEP);
+   }else{
+    p.x=n.x+p.side*n.width/2;p.y=n.y+offset*STEP;
+    p.gx=p.side>0?Math.ceil((p.x+CLEAR+1)/STEP):Math.floor((p.x-CLEAR-1)/STEP);p.gy=p.y/STEP;
+   }
+   p.axis=bottom?1:0;p.index=p.gy*cols+p.gx;
   });
  }
  function search(s,t){
   if(s.gx<0||t.gx<0||blocked[s.index]||blocked[t.index])return null;
   costs.fill(Infinity);parents.fill(-1);
-  const start=s.index*2,heap=new MinHeap();costs[start]=0;
+  const start=s.index*2+s.axis,heap=new MinHeap();costs[start]=0;
   const estimate=(x,y)=>(Math.abs(x-t.gx)+Math.abs(y-t.gy))*STEP;
   heap.push(start,estimate(s.gx,s.gy),0);
   while(heap.size){
@@ -84,7 +91,7 @@ function routeGraph(input,edges){
     const n=ny*cols+nx;if(blocked[n])continue;
     const dir=k<2?0:1,next=n*2+dir;
     const shared=lanes[dir][n]+lanes[dir][at], crossing=lanes[1-dir][n];
-    const ng=g+STEP+(ori!==dir?33:0)+(n===t.index&&dir===1?33:0)+shared*17+crossing*7;
+    const ng=g+STEP+(ori!==dir?33:0)+(n===t.index&&dir!==t.axis?33:0)+shared*17+crossing*7;
     if(ng>=costs[next])continue;
     costs[next]=ng;parents[next]=state;heap.push(next,ng+estimate(nx,ny),ng);
    }
@@ -99,7 +106,7 @@ function routeGraph(input,edges){
  return {cards,routes,width:(cols-1)*STEP,height:(rows-1)*STEP};
 }
 
-function layoutGraph(dagre,nodes,edges,cardSizes=new Map()){
+function layoutGraph(dagre,nodes,edges,cardSizes=new Map(),{rankEdges=edges,place}={}){
  const graph=new dagre.graphlib.Graph({multigraph:true})
   .setGraph({rankdir:'LR',ranksep:108,nodesep:60,edgesep:18,marginx:60,marginy:60})
   .setDefaultEdgeLabel(()=>({}));
@@ -115,12 +122,14 @@ function layoutGraph(dagre,nodes,edges,cardSizes=new Map()){
   }
   return false;
  }
- edges.forEach((e,i)=>{
+ rankEdges.forEach((e,i)=>{
   if(reaches(e.to,e.from))return;
   graph.setEdge(e.from,e.to,{weight:2},String(i));next.get(e.from).add(e.to);
  });
  dagre.layout(graph);
- return routeGraph(new Map(graph.nodes().map(id=>[id,graph.node(id)])),edges);
+ const locations=new Map(graph.nodes().map(id=>[id,graph.node(id)]));
+ if(place)place(locations);
+ return routeGraph(locations,edges);
 }
 const api={routeGraph,layoutGraph};
 

@@ -17,11 +17,11 @@ function readAtlas(data){
   for(const {number,poster,episodes} of series.seasons){
    const id=series.id+'_S'+String(number).padStart(2,'0');
    if(frames.has(id)||!episodes.length)throw Error('Invalid Atlas season');
-   const frame={id,series,number,poster,width:336,height:72+24*episodes.length,episodes:[]};
+   const frame={id,series,number,poster,width:24+48*episodes.length,height:228,episodes:[]};
    frames.set(id,frame);
    for(const [i,{title,year}] of episodes.entries()){
     const key='S'+number+'E'+String(i+1).padStart(2,'0');
-    const episode={id:series.id+'_'+key,title,year,episode:key,seriesId:series.id,seriesTitle:series.title,frameId:id,offset:72+24*i-frame.height/2};
+    const episode={id:series.id+'_'+key,title,year,episode:key,seriesId:series.id,seriesTitle:series.title,frameId:id,index:i,offset:36+48*i-frame.width/2};
     add(episode);frame.episodes.push(episode);
     series.firstEpisode??=episode.id;
    }
@@ -89,7 +89,7 @@ function seasonCard(frame){
  card.style.setProperty('--ink',color(series));
  card.setAttribute('aria-label',series.title+' · Season '+number);
  if(poster){
-  const art=make('img',null,'season-art');art.src=poster;art.alt='';art.draggable=false;art.referrerPolicy='no-referrer';
+  const art=make('img',null,'season-art');art.src=poster;art.alt='';art.draggable=false;art.referrerPolicy='no-referrer';card.style.setProperty('--season-art','url('+JSON.stringify(poster)+')');
   art.onerror=()=>art.remove();card.append(art);
  }
  const heading=make('header',null,'season-heading');
@@ -97,7 +97,9 @@ function seasonCard(frame){
  const rows=make('div',null,'season-episodes');
  for(const n of episodes){
   const b=make('button',null,'episode-row');b.type='button';b.title=displayTitle(n);b.dataset.id=n.id;
-  b.append(make('span',n.episode.slice(n.episode.indexOf('E')),'episode-code'),make('span',n.title,'episode-name'));
+  b.setAttribute('aria-label',displayTitle(n));
+  if(n.gapBefore)b.style.marginLeft=n.gapBefore+'px';
+  b.append(make('span',n.episode.slice(n.episode.indexOf('E')),'episode-code'));
   if(drawn.some(e=>e.from===n.id||e.to===n.id))b.classList.add('has-wire');
   b.addEventListener('click',e=>{if(!moved||e.detail===0){if(active===n.id)dismissDetail();else select(n.id,false)}});
   rows.append(b);
@@ -105,30 +107,70 @@ function seasonCard(frame){
  card.append(heading,rows);return card;
 }
 function boardData(model,posters){
- const tiles=[...model.nodes.values()].filter(n=>!n.episode).concat([...model.frames.values()]);
- const sizes=normalizedPosterSizes(tiles,posters);
- for(const f of model.frames.values())sizes.set(f.id,{width:f.width,height:f.height});
- const wires=[];
+ const singles=[...model.nodes.values()].filter(n=>!n.episode);
+ const sizes=normalizedPosterSizes(singles,posters);
+ const frames=[...model.frames.values()], embedded=new Map();
+ // If a film bridges consecutive episodes, reserve its own slot under their gap.
+ const incoming=new Map(),outgoing=new Map();
+ for(const e of model.edges){
+  if(!incoming.has(e.to))incoming.set(e.to,[]);
+  if(!outgoing.has(e.from))outgoing.set(e.from,[]);
+  incoming.get(e.to).push(e.from);outgoing.get(e.from).push(e.to);
+ }
+ const candidates=new Map();
+ for(const film of singles.filter(n=>n.isMovie)){
+  for(const a of incoming.get(film.id)??[])for(const b of outgoing.get(film.id)??[]){
+   const lo=model.nodes.get(a),hi=model.nodes.get(b);
+   if(!lo.frameId||lo.frameId!==hi.frameId||hi.index!==lo.index+1||(outgoing.get(a)??[]).includes(b))continue;
+   if(!candidates.has(lo.frameId))candidates.set(lo.frameId,[]);
+   candidates.get(lo.frameId).push({film,lo,hi});
+  }
+ }
+ for(const f of frames){
+  const options=candidates.get(f.id)??[], choice=options.length===1?options[0]:null;
+  if(choice&&!embedded.has(choice.film.id)){
+   const movieSize=sizes.get(choice.film.id)??{width:90,height:135};
+   const gap=48*Math.ceil(Math.max(144,movieSize.width+62)/48);
+   const width=f.width+gap;
+   for(const n of f.episodes){
+    n.gapBefore=n===choice.hi?gap:0;
+    n.offset=36+48*n.index-width/2+(n.index>=choice.hi.index?gap:0);
+   }
+   const extra=Math.ceil((movieSize.height+84)/24)*24;
+   embedded.set(choice.film.id,{frame:f,offset:(choice.lo.offset+choice.hi.offset)/2,extra,movieSize});
+   sizes.set(f.id,{width,height:f.height+extra});
+  }else sizes.set(f.id,{width:f.width,height:f.height});
+ }
+ const tiles=singles.concat(frames), wires=[];
  for(const e of model.edges){
   const from=model.nodes.get(e.from),to=model.nodes.get(e.to),a=from.frameId??from.id,b=to.frameId??to.id;
-  if(a!==b)wires.push({edge:e,from:a,to:b,fromOffset:from.offset,toOffset:to.offset});
+  if(a!==b)wires.push({edge:e,from:a,to:b,fromPort:from.episode?{axis:'bottom',offset:from.offset}:null,toPort:to.episode?{axis:'bottom',offset:to.offset}:null});
  }
- return {tiles,sizes,wires};
+ const rankTiles=tiles.filter(n=>!embedded.has(n.id));
+ const rankEdges=wires.map(w=>({from:embedded.get(w.from)?.frame.id??w.from,to:embedded.get(w.to)?.frame.id??w.to})).filter(e=>e.from!==e.to);
+ const place=locations=>{
+  for(const [id,{frame,offset,extra,movieSize}] of embedded){
+   const p=locations.get(frame.id);
+   p.height=frame.height;p.y-=extra/2;
+   locations.set(id,{x:p.x+offset,y:p.y+p.height/2+60+movieSize.height/2,...movieSize});
+  }
+ };
+ return {tiles,sizes,wires,rankTiles,rankEdges,place};
 }
 function render(){
  visible=[...model.seriesById.values(),...model.nodes.values()];
- const {tiles,sizes,wires}=boardData(model,posters);
+ const {tiles,sizes,wires,rankTiles,rankEdges,place}=boardData(model,posters);
  drawn=wires.map(w=>w.edge);
  $('empty').hidden=!!tiles.length;
  $('titles').textContent=model.titleCount;$('links').textContent=drawn.length;
- const board=CircuitRoutes.layoutGraph(dagre,tiles,wires,sizes);
+ const board=CircuitRoutes.layoutGraph(dagre,rankTiles,wires,sizes,{rankEdges,place});
  dims={w:board.width,h:board.height};positions=board.cards;
  const canvas=$('lines');canvas.setAttribute('width',dims.w);canvas.setAttribute('height',dims.h);
  const layer=$('nodes');canvas.replaceChildren();layer.replaceChildren();
  const paths=document.createDocumentFragment(),pads=document.createDocumentFragment();
  for(const frame of model.frames.values()){
   const p=positions.get(frame.id);
-  for(const n of frame.episodes)positions.set(n.id,{x:p.x,y:p.y+n.offset});
+  for(const n of frame.episodes)positions.set(n.id,{x:p.x+n.offset,y:p.y+p.height/2-34});
   positions.set(frame.series.id,positions.get(frame.series.firstEpisode));
  }
  drawn.forEach((e,i)=>{
